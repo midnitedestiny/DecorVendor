@@ -1,11 +1,26 @@
 # Decor Vendor Changelog
 
+### Version 2.30.1
+
+* **Fixed: Slash Command Taint:** Removed a line in the localization loader that assigned to Blizzard's `SlashCmdList` global (`SlashCmdList = SlashCmdList or {}`), which could taint slash command handling. The `/dvlocale` command itself is unchanged and works exactly as before.
+
+### Version 2.30
+
+* **Patch 12.1.7 Decor Is Here:** New Midnight decor from patch 12.1.7 is now tracked — vendors, drops, quests, and Lorewalking rewards — and it appears automatically once the patch is live. On the current live build those items stay hidden instead of showing as "?" cards.
+* **Greatfeather Pepe:** The Winter Veil Pepe (item 288769) is now listed as a drop from the Smokywood Pastures carts in Ironforge and Orgrimmar, with the right city shown for your faction.
+* **Garrison Vendors — No Waypoint:** The 15 garrison building vendors (Frostwall / Lunarfall, e.g. Ayada the White) no longer get a waypoint pin at the top-left corner of the map. Their cards show no waypoint button, and right-clicking one says no waypoint was found instead.
+* **Gallery "Location Varies" Button:** The button on vendors with no fixed spot is now clickable — it prints the vendor's own note in chat (e.g. "Ayada the White: Inside your Garrison (building-dependent location)") instead of sitting greyed out.
+* **Vendor Details Reorganized:** The vendor-purchase data is now grouped into labelled blocks by vendor, so it's easier to find and edit. No items, prices, or vendors changed in the reorganization.
+* **Winter Veil Gifts Held Back:** The  new Winter Veil gifts from Holly Twinklebright and Jolli Maxiboom stay hidden until the Feast of Winter Veil begins.
+* **Coming Soon:** Working on updating all prices and reagent amounts.
+
 ### Version 2.29
 
 * **Tips & Helpful Info Refreshed:** The Tips panel in Settings got a cleanup. The Vendor Decor tip now correctly says clicking an item shows its 3D model in the preview pane, and the Active/Inactive tip now explains that a vendor with no waypoint shows no status at all — it used to wrongly say it shows as Inactive.
 * **Two New Tips:** Preview Decor on Click and Merchant Checkmarks now have their own sections, so the preview toggle and the collected-item checkmarks are explained in one place.
 * **4 New Phrases for Translators:** Four new interface phrases were added for the new tips, bringing the total to 277. They'll appear on the CurseForge Localization page with this upload for anyone who wants to translate them.
 * **Rexxar Wild Pack Moved:** The Zhevraskin Rug is no longer listed under Promos — the Champion of the Wilds promo ended, but the rug can still be bought in the in-game shop for 100 Hearthsteel, so it's now listed under Shop Decor instead.
+* **Code Cleanup:** A number of internal helper functions that were global are now local to their own file, and a few dead compatibility wrappers were removed. No player-visible change — same features, same behavior.
 
 ### Version 2.28.1
 

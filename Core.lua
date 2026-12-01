@@ -99,9 +99,6 @@ DVD.waitingForMarketData = false
 DVD.catalogReady = false
 DVD.currentTab = DVD.currentTab or "vendors"
 
-vendorFilteredItems = vendorFilteredItems or {}
-currentVendorPage = currentVendorPage or 1
-
 DVD.activeWowheadBox = DVD.activeWowheadBox or nil
 DVD.collapsedHeaders = DVD.collapsedHeaders or {}
 DVD.activeWidgets = DVD.activeWidgets or {}
@@ -134,10 +131,6 @@ function DVD.UpdateEscBehavior()
     if vendorSettings and vendorSettings.closeOnEsc then
         table.insert(UISpecialFrames, frameName)
     end
-end
-
-function UpdateEscBehavior()
-    return DVD.UpdateEscBehavior()
 end
 
 -------------------------------------------------

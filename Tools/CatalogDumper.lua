@@ -12,7 +12,7 @@ local Dumper = DVD.CatalogDumper
 -- Persistent dump storage
 -------------------------------------------------
 
-DV_DumpLog = DV_DumpLog or {}
+local DV_DumpLog = DV_DumpLog or {}
 -------------------------------------------------------------------------------
 -- Configuration
 -------------------------------------------------------------------------------

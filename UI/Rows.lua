@@ -51,8 +51,6 @@ DVD.activeWidgets = DVD.activeWidgets or {}
 local function RefreshCurrentList()
     if DVD.BuildVendorUI then
         DVD.BuildVendorUI()
-    elseif BuildVendorUI then
-        BuildVendorUI()
     end
 end
 
@@ -878,7 +876,15 @@ if DVD.modelTitle then
 
             if not waypoint then
                 if waypointState == "inactive" then
-                    print("|cffffd100Decor Vendor:|r " .. tostring(vendor.title or vendor.name or "This vendor") .. " is not active in this neighborhood.")
+                    -- DVD_ROWS_INACTIVE_EVENT_V1: an event-gated vendor (Jack,
+                    -- Cordula, Echo, Spew) is not "in a neighborhood" -- name
+                    -- the event, same wording as the Gallery. Endeavor
+                    -- vendors keep the neighborhood line.
+                    if vendor.worldEventID and DVD.IsWorldEventActive and DVD.IsWorldEventActive(vendor.worldEventID, vendor.eventName) ~= true then
+                        print("|cffffd100Decor Vendor:|r " .. tostring(vendor.title or vendor.name or "This vendor") .. " is not currently active — " .. tostring(vendor.eventName or "this event") .. ".")
+                    else
+                        print("|cffffd100Decor Vendor:|r " .. tostring(vendor.title or vendor.name or "This vendor") .. " is not active in this neighborhood.")
+                    end
                 elseif waypointState == "loading" then
                     print("|cffffd100Decor Vendor:|r Neighborhood Endeavor information is still loading. Try again in a moment.")
                 elseif waypointState == "missingInitiative" then
@@ -2771,6 +2777,26 @@ local function PopulateBossDropCard(card, itemData)
                 actionKey
                 and RareEvents[actionKey]
 
+            -- DVD_GREATFEATHER_PEPE_V1: prefer locations matching the player's
+            -- faction (Greatfeather Pepe: Ironforge for Alliance, Orgrimmar
+            -- for Horde). Locations without a faction tag pass through, so
+            -- existing actions are unaffected. Falls back to the full list
+            -- if nothing matches.
+            do
+                local playerFaction = UnitFactionGroup and UnitFactionGroup("player")
+                playerFaction = playerFaction and playerFaction:lower()
+                if playerFaction and rares and #rares > 0 then
+                    local factionRares = {}
+                    for _, rare in ipairs(rares) do
+                        local rf = rare.faction and tostring(rare.faction):lower()
+                        if not rf or rf == "neutral" or rf == playerFaction then
+                            factionRares[#factionRares + 1] = rare
+                        end
+                    end
+                    if #factionRares > 0 then rares = factionRares end
+                end
+            end
+
             if rares and #rares > 0 then
                 if TomTom and TomTom.AddWaypoint then
                     for _, rare in ipairs(rares) do
@@ -3287,7 +3313,7 @@ end
 -------------------------------------------------
 -- Professions
 -------------------------------------------------
-function BuildProfessionList()
+local function BuildProfessionList()
     DVD.ClearWidgets()
 
     local query = GetSearchQuery()
@@ -3427,7 +3453,7 @@ end
 -------------------------------------------------
 -- Quests
 -------------------------------------------------
-function BuildQuestList()
+local function BuildQuestList()
     DVD.ClearWidgets()
 
     if DVD.ResetQuestGridCards then
@@ -3578,7 +3604,7 @@ end
 -------------------------------------------------
 -- Achievements
 -------------------------------------------------
-function BuildAchievementList()
+local function BuildAchievementList()
     DVD.ClearWidgets()
 
     if DVD.ResetAchievementGridCards then
@@ -3842,7 +3868,7 @@ end
 end
 ]]
 
-function BuildBossDropList()
+local function BuildBossDropList()
     DVD.ClearWidgets()
 
     if DVD.ResetBossDropGridCards then
@@ -3987,7 +4013,7 @@ end
 -------------------------------------------------
 -- Vendors
 -------------------------------------------------
-function BuildVendorList()
+local function BuildVendorList()
     DVD.ClearWidgets()
 
     if DVD.ResetVendorGridCards then
@@ -4203,11 +4229,6 @@ function DVD.BuildVendorUI()
     DVD.filtersJustChanged = false
 end
 
--- Compatibility wrapper.
--- Older DecorVendor code still calls BuildVendorUI() directly.
-function BuildVendorUI()
-    return DVD.BuildVendorUI()
-end
 end)(...);
 
 -- ------------------------------------------------------------
@@ -4358,8 +4379,6 @@ function DVD.CreateOptionsPanel()
             vendorSettings.closeOnEsc = checked
             if DVD.UpdateEscBehavior then
                 DVD.UpdateEscBehavior()
-            elseif UpdateEscBehavior then
-                UpdateEscBehavior()
             end
         end
     )
@@ -4508,8 +4527,6 @@ function DVD.CreateOptionsPanel()
             if not checked then
                 if DVD.HideMerchantCheckmarks then
                     DVD.HideMerchantCheckmarks()
-                elseif HideMerchantCheckmarks then
-                    HideMerchantCheckmarks()
                 end
             end
             if MerchantFrame and MerchantFrame:IsShown() then
@@ -4607,21 +4624,21 @@ local rootCategory = Settings.RegisterCanvasLayoutCategory(configFrame, "Decor V
    y = y - Sizing.EventsInitialGap
 
     local eventHeader = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontNormal")
-    eventHeader:SetPoint("TOPLEFT", Sizing.PageInset, y)
-   -- eventHeader:SetText("Current Twitch Drop Event")
+    --eventHeader:SetPoint("TOPLEFT", Sizing.PageInset, y)
+    eventHeader:SetText("Current Twitch Drop Event")
 	eventHeader:SetText(DVD.L["TWITCH_DROPS_SOON"])
     eventHeader:SetTextColor(unpack(C.COLORS.TEXT_PRIMARY))
 
     y = y - Sizing.EventsHeaderGap
 
-  --[[ local startText = eventsFrame:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+   local startText = eventsFrame:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
     startText:SetPoint("TOPLEFT", 16, y)
     startText:SetText("Start Time:")
     startText:SetTextColor(1, 0.82, 0)
 
     local startValue = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontHighlight")
     startValue:SetPoint("LEFT", startText, "RIGHT", 6, 0)
-    startValue:SetText("October 13, 8:00 am PDT")
+    startValue:SetText("December 1, 10:00 am PDT")
     startValue:SetTextColor(0.3, 1, 0.3)
 
     y = y - 20
@@ -4633,7 +4650,7 @@ local rootCategory = Settings.RegisterCanvasLayoutCategory(configFrame, "Decor V
 
     local endValue = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontHighlight")
     endValue:SetPoint("LEFT", endText, "RIGHT", 6, 0)
-    endValue:SetText("November 3, 9:00 am PDT")
+    endValue:SetText("December 29, 10:00 am PDT")
     endValue:SetTextColor(0.3, 1, 0.3)
 
     y = y - 30
@@ -4646,9 +4663,9 @@ local rootCategory = Settings.RegisterCanvasLayoutCategory(configFrame, "Decor V
     descEvents:SetWordWrap(true)
     descEvents:SetText(
         "Watch |cff00ccff4 hours|r of eligible World of Warcraft Blizzcon content on Twitch while Drops are active " ..
-        "to earn the |cffe4c562Cuddly Gold Grrgle|r housing decor item."
+        "to earn the |cffe4c562Cuddly Seafoam Grrgle|r housing decor item."
     )
-]]
+
     
     local eventsCategory = Settings.RegisterCanvasLayoutSubcategory(
         rootCategory,
@@ -5375,7 +5392,4 @@ Settings.RegisterAddOnCategory(tipsCategory)
     Settings.RegisterAddOnCategory(aboutCategory)
 end
 
-function CreateOptionsPanel()
-    return DVD.CreateOptionsPanel()
-end
 end)(...);

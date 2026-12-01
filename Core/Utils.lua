@@ -252,10 +252,6 @@ local function RefreshFromSidebar()
 
 if DVD.BuildVendorUI then
     DVD.BuildVendorUI()
-
-elseif type(BuildVendorUI) == "function" then
-    -- Temporary legacy fallback.
-    BuildVendorUI()
 end
 end
 
@@ -1412,8 +1408,6 @@ function DVD.ToggleAccordionHeader(tab, openKey)
         DVD.RequestUpdate()
     elseif DVD.BuildVendorUI then
         DVD.BuildVendorUI()
-    elseif type(BuildVendorUI) == "function" then
-        BuildVendorUI()
     end
 end
 

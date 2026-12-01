@@ -30,7 +30,7 @@ if vendorSettings and vendorSettings.testLocale and vendorSettings.testLocale ~=
 end
 
 SLASH_DVLOCALE1 = "/dvlocale"
-SlashCmdList = SlashCmdList or {}
+-- DVD_SLASHCMDLIST_TAINT_V1: removed 'SlashCmdList = SlashCmdList or {}' — assigning to the Blizzard global taints SlashCmdList. It already exists; just index into it below.
 SlashCmdList.DVLOCALE = function(msg)
     msg = (msg or ""):gsub("^%s+", ""):gsub("%s+$", ""):lower()
     vendorSettings = vendorSettings or {}

@@ -727,8 +727,9 @@ SlashCmdList["DVGFORCESWEEP"] = function()
     table.insert(lines, "============================================================")
     table.insert(lines, "")
 
-    -- Scan extended range up to 6000 to catch anything added deep in the PTR build tables
-    for testDecorID = 1, 6000 do
+    -- DVD_DVGFORCESWEEP_RANGE_V1: scan to 35000. Her files reach decorID 32494;
+    -- the old 6000 cap was blind to every item above it, including all new 12.1.7 decor.
+    for testDecorID = 1, 35000 do
         local ok, info = pcall(C_HousingCatalog.GetCatalogEntryInfoByRecordID, 1, testDecorID, true)
         
         if ok and info and info.name and info.name ~= "" then
@@ -765,7 +766,11 @@ SlashCmdList["DVGFORCESWEEP"] = function()
             print(table.concat(lines, "\n"))
         end
     else
-        print("|cff00ff66DVG Sweep Complete:|r Cache fully synchronized, but zero new items detected. Try opening the default catalog frame first.")
+        if totalFound == 0 then
+            print("|cff00ff66DVG Sweep Complete:|r Catalog API returned no records. Try opening the Housing Dashboard first, then run /dvgforcesweep again.")
+        else
+            print("|cff00ff66DVG Sweep Complete:|r Scanned " .. tostring(totalFound) .. " catalog records, zero new items detected.")
+        end
     end
 end
 

@@ -164,6 +164,17 @@ DVD.SOURCE_L_KEYS = DVD.SOURCE_L_KEYS or {
     drop = "SOURCE_DROP", promo = "SOURCE_PROMO", holiday = "SOURCE_HOLIDAY",
     brewfest = "SOURCE_BREWFEST", halloween = "SOURCE_HALLOWEEN",
     winterveil = "SOURCE_WINTERVEIL", catalog = "SOURCE_CATALOG",
+    -- DVD_TIMEWALKING_SOURCES_V1
+    classic = "SOURCE_CLASSIC",
+    burningcrusade = "SOURCE_BURNINGCRUSADE",
+    wrath = "SOURCE_WRATH",
+    cataclysm = "SOURCE_CATACLYSM",
+    mists = "SOURCE_MISTS",
+    warlords = "SOURCE_WARLORDS",
+    legion = "SOURCE_LEGION",
+    battleforazeroth = "SOURCE_BATTLEFORAZEROTH",
+    shadowlands = "SOURCE_SHADOWLANDS",
+    dragonflight = "SOURCE_DRAGONFLIGHT",
     unreleased = "SOURCE_UNRELEASED", collab = "SOURCE_COLLAB",
     expiredcollab = "SOURCE_EXPIREDCOLLAB", expireddecor = "SOURCE_EXPIREDDECOR",
     patch125 = "SOURCE_PATCH125", patch127 = "SOURCE_PATCH127",
@@ -176,6 +187,7 @@ DVD.SOURCE_L_KEYS = DVD.SOURCE_L_KEYS or {
 DVD.FILTER_SECTION_L_KEYS = DVD.FILTER_SECTION_L_KEYS or {
     collection = "FILTER_MY_COLLECTION", source_standard = "FILTER_SOURCE",
     source_holiday = "SOURCE_HOLIDAY", source_profession = "FILTER_PROFESSION",
+    source_timewalking = "SOURCE_TIMEWALKING",
     source_achievement = "SOURCE_ACHIEVEMENT",
     source_prepurchase = "FILTER_EXPANSION_PREPURCHASE",
     source_promos = "FILTER_PROMOS", source_shop = "FILTER_SHOP_DECOR",
@@ -2639,6 +2651,11 @@ local function GetVendorByIDSafe(vendorID, detail, soldByEntry)
         variableLocation = false,
         noWaypoint = noWaypoint,
         sourceAction = detail.sourceAction or meta.sourceAction or exactVendor.sourceAction,
+        -- DVD_HOLIDAY_NOTACTIVE_V1: carry the event through so the
+        -- waypoint click can say "not currently active" instead of
+        -- the generic no-waypoint message.
+        worldEventID = eventID,
+        eventName = eventName,
     }
 end
 
@@ -2859,6 +2876,9 @@ if mapID then
             world = true,
         }
     )
+    -- DVD_HOLIDAY_NOTACTIVE_V2: print like right-click does, so the
+    -- button gives the same chat feedback as right-clicking the card.
+    print("|cff00ccffDecor Vendor:|r TomTom waypoint added for " .. title .. ".")
 
     return true
 end
@@ -2888,6 +2908,8 @@ end
                     C_SuperTrack.SetSuperTrackedUserWaypoint(true)
                 end
                 if C_Map.OpenWorldMap then C_Map.OpenWorldMap(mapID) end
+                -- DVD_HOLIDAY_NOTACTIVE_V2: print like right-click does.
+                print("|cff00ccffDecor Vendor:|r Map waypoint added for " .. title .. ".")
                 return true
             end
         end
@@ -3122,6 +3144,16 @@ end
     -------------------------------------------------
 
     if #vendors > 0 then
+        -- DVD_HOLIDAY_NOTACTIVE_V1: an event vendor whose event is not
+        -- running says so, instead of the generic no-waypoint message.
+        -- (~= true covers the empty-calendar day, when the check
+        -- returns nil instead of false, same as the Gallery button.)
+        for _, vendor in ipairs(vendors) do
+            if vendor.worldEventID and DVD.IsWorldEventActive(vendor.worldEventID, vendor.eventName) ~= true then
+                print("|cffffd100Decor Vendor Gallery:|r " .. (vendor.title or vendor.name or "This vendor") .. " is not currently active — " .. (vendor.eventName or "this event") .. ".")
+                return false
+            end
+        end
         print("|cffffd100Decor Vendor Gallery:|r This vendor has no fixed waypoint location.")
         return false
     end
@@ -3535,6 +3567,25 @@ local rares =
     and RARE_EVENTS
     and RARE_EVENTS[eventKey]
 
+        -- DVD_GREATFEATHER_PEPE_V1: prefer locations matching the player's
+        -- faction (Greatfeather Pepe: Ironforge for Alliance, Orgrimmar
+        -- for Horde). Locations without a faction tag pass through, so
+        -- existing actions are unaffected. Falls back to the full list
+        -- if nothing matches.
+        do
+            local playerFaction = Gallery.GetPlayerFaction and Gallery.GetPlayerFaction()
+            if playerFaction and type(rares) == "table" and #rares > 0 then
+                local factionRares = {}
+                for _, rare in ipairs(rares) do
+                    local rf = rare.faction and tostring(rare.faction):lower()
+                    if not rf or rf == "neutral" or rf == playerFaction then
+                        factionRares[#factionRares + 1] = rare
+                    end
+                end
+                if #factionRares > 0 then rares = factionRares end
+            end
+        end
+
         if type(rares) == "table" then
             actionTitle =
                 row.bossevent
@@ -3583,6 +3634,7 @@ local rares =
             title = (parentAction and parentAction.label) or actionTitle or itemDetails.dropName or data.dropName or "Decor Locations",
             locations = allLocations,
             openMapID = openMapID,
+            forceOpenMap = parentAction and parentAction.forceOpenMap or nil, -- DVD_GREATFEATHER_PEPE_V1
         }
     end
 
@@ -4780,14 +4832,6 @@ function DVD.OpenGalleryAddon()
     if DVD.frame and DVD.frame:IsShown() then DVD.frame:Hide() end
     Gallery.frame:Show()
     Gallery_RefreshAfterOpen()
-end
-
-function DecorVendorGallery_Open()
-    if DVD.ShowGallery then
-        DVD.ShowGallery()
-        return
-    end
-    print("|cffffcc00Decor Vendor:|r Gallery open function was not found.")
 end
 
 function Gallery.CreateFrame()
@@ -6358,9 +6402,38 @@ function Gallery.UpdateActionButton(item)
 
     if #vendors > 0 then
         preview.actionButton:SetText(DVD.L["LOCATION_VARIES"])
-        preview.actionButton:Disable()
-        preview.actionButton:SetAlpha(0.55)
-        preview.actionButton:SetScript("OnClick", nil)
+        preview.actionButton:Enable()
+        preview.actionButton:SetAlpha(1)
+        -- "Location Varies" vendors have no fixed waypoint (e.g. garrison
+        -- building vendors). Make the button explain why instead of
+        -- sitting disabled. (DVD_GALLERY_LOCATION_VARIES_V1)
+        local varyTitle, varyNote
+        for _, vendor in ipairs(vendors) do
+            local exact = vendor and vendor.id and DVD.npcs and (DVD.npcs[tonumber(vendor.id)] or DVD.npcs[tostring(vendor.id)])
+            local note = (exact and exact.note) or vendor.note
+            local title = (exact and (exact.title or exact.name)) or vendor.title or vendor.name
+            if note and note ~= "" then
+                varyTitle, varyNote = title, note
+                break
+            end
+            if not varyTitle then varyTitle = title end
+        end
+        varyTitle = varyTitle or "This vendor"
+        preview.actionButton:SetScript("OnClick", function()
+            -- DVD_HOLIDAY_NOTACTIVE_V1: an event vendor whose event is not
+            -- running says so, instead of the generic no-waypoint message.
+            for _, vendor in ipairs(vendors) do
+                if vendor.worldEventID and DVD.IsWorldEventActive(vendor.worldEventID, vendor.eventName) ~= true then
+                    print("|cffffd100Decor Vendor Gallery:|r " .. (vendor.title or vendor.name or varyTitle) .. " is not currently active — " .. (vendor.eventName or "this event") .. ".")
+                    return
+                end
+            end
+            if varyNote and varyNote ~= "" then
+                print("|cffffd100Decor Vendor Gallery:|r " .. varyTitle .. ": " .. varyNote)
+            else
+                print("|cffffd100Decor Vendor Gallery:|r " .. varyTitle .. " has no fixed waypoint location.")
+            end
+        end)
         return
     end
 

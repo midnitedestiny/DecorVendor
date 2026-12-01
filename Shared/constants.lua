@@ -159,7 +159,7 @@ Gallery.Shared = Shared
 
 C.ADDON_PREFIX = C.ADDON_PREFIX or "|cff00ccff[Decor Vendor]|r "
 C.VERSION_TEXT = C.VERSION_TEXT or "Current Version %s"
-C.VERSION = C.VERSION or "2.29"
+C.VERSION = C.VERSION or "2.30.1"
 ------------------------------------------------
 -- Command Configuration
 -------------------------------------------------
@@ -170,6 +170,7 @@ C.SLASH_COMMANDS = C.SLASH_COMMANDS or {
     "/dv",
     "/decorvendor",
 }
+
 -------------------------------------------------
 -- Client Availability
 -- Hide only unreleased/hidden items
@@ -199,6 +200,11 @@ function DVD.IsDataAvailableForClient(data)
             or sourceKey
     end
 
+    -- NEW: hide items that need a newer build than the one running
+    if data.minBuild and (select(4, GetBuildInfo()) or 0) < data.minBuild then
+        return false
+    end
+
     if data.unreleased == true
     or data.hiddenOnLive == true
     or source == "unreleased" then
@@ -207,6 +213,7 @@ function DVD.IsDataAvailableForClient(data)
 
     return true
 end
+
 
 function DVD.IsItemAvailableForClient(itemID)
     if itemID == nil then
@@ -1158,6 +1165,18 @@ end
 -------------------------------------------------
 C.SOURCE_ACTIONS = C.SOURCE_ACTIONS or {}
 
+C.SOURCE_ACTIONS["Greatfeather Pepe"] = C.SOURCE_ACTIONS["Greatfeather Pepe"] or {
+    type = "map",
+    label = "Greatfeather Pepe",
+    zone = "Ironforge / Orgrimmar",
+    worldEventID = 141,
+    eventName = "Winter Veil",
+    forceOpenMap = true,
+    locations = {
+        { title = "Greatfeather Pepe", zone = "Ironforge", mapID = 87, x = 34.5, y = 69.0, faction = "alliance" },
+        { title = "Greatfeather Pepe", zone = "Orgrimmar", mapID = 85, x = 52.2, y = 77.8, faction = "horde" },
+    },
+}
 
 
 C.SOURCE_ACTIONS["Dreamsurge Event"] = C.SOURCE_ACTIONS["Dreamsurge Event"] or {
@@ -1448,6 +1467,7 @@ local function BuildRareEventsFromSourceActions()
                     mapID = loc.mapID or action.mapID,
                     x = loc.x,
                     y = loc.y,
+					faction = loc.faction,
                 }
             end
 
@@ -1671,7 +1691,6 @@ C.NEIGHBORHOOD_ENDEAVORS[12] = {
     title = "Candle Culture",
 }
 
-
 C.SOURCE_ACTIONS["Taifa"] = {
     type = "map",
     label = "Taifa",
@@ -1761,8 +1780,8 @@ C.SOURCE_ACTIONS["Timicky"] = {
             title = "Timicky",
             zone = "Razorwind Shores",
             mapID = 2351,
-            x = 54.2,
-            y = 56.0,
+            x = 54.8,
+            y = 57.2,
             faction = "horde",
         },
         {
@@ -2298,6 +2317,16 @@ C.LabelColors.Sources = {
 brewfest = "FFAA44",
 halloween = "dc2f02",
 winterveil = "8FB8FF",
+classic = "FFD100",
+burningcrusade = "00FF66",
+wrath = "66B2FF",
+cataclysm = "FF6B35",
+mists = "00D9A0",
+warlords = "D2691E",
+legion = "BF5AF2",
+battleforazeroth = "FF8844",
+shadowlands = "7A5CFF",
+dragonflight = "00C8FF",
     profession = "E67E22",
     Alchemy = "00FA9A",
     Blacksmithing = "B0C4DE",
@@ -2321,7 +2350,6 @@ winterveil = "8FB8FF",
     treasure = "CD7F32",
     boss = "A0522D",
     collab = "FF70A6",
-	dnd = "E63329",
 	expiredcollab = "f06272",
 	expireddecor = "ec6b76",
     patch121 = "FF9770",
@@ -2397,7 +2425,6 @@ C.LabelColors.VendorCategories = {
     unknown = "888888",
 }
 
-
 -------------------------------------------------
 -- Expansion Colors
 -------------------------------------------------
@@ -2452,6 +2479,7 @@ C.CURRENCY_ICONS = C.CURRENCY_ICONS or {
 	[37829] = 133784,
 	[33226] = 236546,
 	[3361] = 2744751,
+	[264162] = 135849,
 }
 
 C.CurrencyIcons = C.CURRENCY_ICONS
@@ -2465,34 +2493,6 @@ C.GALLERY_FACTION_ICONS = C.GALLERY_FACTION_ICONS or {
     horde = "Interface\\AddOns\\DecorVendor\\Assets\\red",
     neutral = "Interface\\AddOns\\DecorVendor\\Assets\\neutral",
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 end)(...);
 
@@ -2527,7 +2527,6 @@ C.GALLERY_FILTER_SECTIONS = C.GALLERY_FILTER_SECTIONS or {
         },
     },
     {
-        -- Changed key or removed it so it uses a unique identifier
         key = "source_standard", 
         title = "Source",
         defaultCollapsed = true,
@@ -2538,52 +2537,6 @@ C.GALLERY_FILTER_SECTIONS = C.GALLERY_FILTER_SECTIONS or {
 			{ key = "catalog", label = "Housing Catalog", type = "source", hideWhenZero = true},
         },
     },
-{
-    key = "source_holiday",
-    title = "Holiday Decor",
-    defaultCollapsed = true,
-    options = {
-        { key = "brewfest", label = "Brewfest", type = "source", hideWhenZero = true },
-        { key = "halloween", label = "Hallow's End", type = "source", hideWhenZero = true },
-        { key = "winterveil", label = "Winter Veil", type = "source", hideWhenZero = true  },
-    },
-},
-	
-	{
-        -- Changed key or removed it so it uses a unique identifier
-        key = "source_profession", 
-        title = "Profession",
-        defaultCollapsed = true,
-        options = {
-            { key = "Alchemy", label = "Alchemy", type = "source" },  
-			{ key = "Blacksmithing", label = "Blacksmithing", type = "source" }, 
-			{ key = "Cooking", label = "Cooking", type = "source" }, 
-			{ key = "Enchanting", label = "Enchanting", type = "source" }, 
-			{ key = "Engineering", label = "Engineering", type = "source" }, 
-			{ key = "Inscription", label = "Inscription", type = "source" }, 
-			{ key = "Jewelcrafting", label = "Jewelcrafting", type = "source" }, 
-			{ key = "Junkyard Tinkering", label = "Junkyard Tinkering", type = "source" }, 
-			{ key = "Leatherworking", label = "Leatherworking", type = "source" }, 
-			{ key = "Tailoring", label = "Tailoring", type = "source" }, 			
-        },
-    },
-	{
-        -- Changed key or removed it so it uses a unique identifier
-        key = "source_achievement", 
-        title = "Achievement",
-        defaultCollapsed = true,
-        options = {
-            { key = "Quests", label = "Quests", type = "source" },  
-			{ key = "Exploration", label = "Exploration", type = "source" }, 
-			{ key = "Feats of Strength", label = "Feats of Strength", type = "source" }, 
-			{ key = "Expansion Features", label = "Expansion Features", type = "source" }, 
-			{ key = "Dungeons and Raids", label = "Dungeons and Raids", type = "source" }, 
-			{ key = "Player vs Player", label = "Player vs Player", type = "source" }, 
-			{ key = "Professions", label = "Professions", type = "source" }, 
-			{ key = "Legacy", label = "Legacy", type = "source" }, 
-			{ key = "World Events", label = "World Events", type = "source" }, 			
-        },
-    },	
     {
         key = "source_prepurchase",
         title = "Expansion Pre-Purchase",
@@ -2603,10 +2556,77 @@ C.GALLERY_FILTER_SECTIONS = C.GALLERY_FILTER_SECTIONS or {
         options = {            
             { key = "promo", label = "Twitch Grrgles", type = "source", hideWhenZero = true },            
             { key = "collab", label = "Current Collabs", type = "source", hideWhenZero = true },
-			{ key = "dnd", label = "DND", type = "source", hideWhenZero = true },
 			{ key = "expiredcollab", label = "Expired Collabs", type = "source", hideWhenZero = true },		
         },
-    },  
+    }, 	
+	{
+        key = "source_achievement", 
+        title = "Achievement",
+        defaultCollapsed = true,
+        options = {
+            { key = "Quests", label = "Quests", type = "source" },  
+			{ key = "Exploration", label = "Exploration", type = "source" }, 
+			{ key = "Feats of Strength", label = "Feats of Strength", type = "source" }, 
+			{ key = "Expansion Features", label = "Expansion Features", type = "source" }, 
+			{ key = "Dungeons and Raids", label = "Dungeons and Raids", type = "source" }, 
+			{ key = "Player vs Player", label = "Player vs Player", type = "source" }, 
+			{ key = "Professions", label = "Professions", type = "source" }, 
+			{ key = "Legacy", label = "Legacy", type = "source" }, 
+			{ key = "World Events", label = "World Events", type = "source" }, 			
+        },
+    },	
+	{
+        key = "source_profession", 
+        title = "Profession",
+        defaultCollapsed = true,
+        options = {
+            { key = "Alchemy", label = "Alchemy", type = "source" },  
+			{ key = "Blacksmithing", label = "Blacksmithing", type = "source" }, 
+			{ key = "Cooking", label = "Cooking", type = "source" }, 
+			{ key = "Enchanting", label = "Enchanting", type = "source" }, 
+			{ key = "Engineering", label = "Engineering", type = "source" }, 
+			{ key = "Inscription", label = "Inscription", type = "source" }, 
+			{ key = "Jewelcrafting", label = "Jewelcrafting", type = "source" }, 
+			{ key = "Junkyard Tinkering", label = "Junkyard Tinkering", type = "source" }, 
+			{ key = "Leatherworking", label = "Leatherworking", type = "source" }, 
+			{ key = "Tailoring", label = "Tailoring", type = "source" }, 			
+        },
+    },	
+{
+    key = "source_timewalking",
+    title = "Timewalking",
+    defaultCollapsed = true,
+    options = {
+        { key = "classic", label = "Classic", type = "source", hideWhenZero = true },
+        { key = "burningcrusade", label = "The Burning Crusade", type = "source", hideWhenZero = true },
+        { key = "wrath", label = "Wrath of the Lich King", type = "source", hideWhenZero = true },
+        { key = "cataclysm", label = "Cataclysm", type = "source", hideWhenZero = true },
+        { key = "mists", label = "Mists of Pandaria", type = "source", hideWhenZero = true },
+        { key = "warlords", label = "Warlords of Draenor", type = "source", hideWhenZero = true },
+        { key = "legion", label = "Legion", type = "source", hideWhenZero = true },
+        { key = "battleforazeroth", label = "Battle for Azeroth", type = "source", hideWhenZero = true },
+        { key = "shadowlands", label = "Shadowlands", type = "source", hideWhenZero = true },
+        { key = "dragonflight", label = "Dragonflight", type = "source", hideWhenZero = true },
+    },
+},		
+{
+    key = "source_holiday",
+    title = "Holiday Decor",
+    defaultCollapsed = true,
+    options = {
+        { key = "brewfest", label = "Brewfest", type = "source", hideWhenZero = true },
+        { key = "halloween", label = "Hallow's End", type = "source", hideWhenZero = true },
+        { key = "winterveil", label = "Winter Veil", type = "source", hideWhenZero = true  },
+    },
+},
+    {
+        key = "source_gamemode",
+        title = "Special Gamemode Decor",
+        defaultCollapsed = true,
+        options = {
+			{ key = "talebound", label = "Talebound Shop", type = "source", hideWhenZero = true },
+        },
+    },
     {
         key = "source_shop",
         title = "Shop Decor",
@@ -2619,15 +2639,7 @@ C.GALLERY_FILTER_SECTIONS = C.GALLERY_FILTER_SECTIONS or {
 			{ key = "grimtideshop", label = "Grimtide Decor Pack", type = "source" },
 			{ key = "rexxar", label = "Rexxar Wild Pack", type = "source", hideWhenZero = true },				
         },
-    },
-    {
-        key = "source_gamemode",
-        title = "Special Gamemode Decor",
-        defaultCollapsed = true,
-        options = {
-			{ key = "talebound", label = "Talebound Shop", type = "source", hideWhenZero = true },
-        },
-    },		
+    },	
     {
         key = "source_expired",
         title = "Expired Shop Decor",
@@ -2715,7 +2727,6 @@ C.SOURCE_ALIASES = C.SOURCE_ALIASES or {
     -- Collaborations
     collab = "collab",
     collabs = "collab",
-	dnd = "dnd",
 	
     expiredcollab = "expiredcollab",
     expiredcollabs = "expiredcollab",
@@ -2740,6 +2751,25 @@ halloween = "halloween",
 ["hallow'send"] = "halloween",
 winterveil = "winterveil",
 
+    -- Timewalking
+    -- DVD_TIMEWALKING_ALIASES_V1: without these, NormalizeSource
+    -- returns nil for the era keys and the checkboxes stay empty.
+    timewalking = "timewalking",
+    classic = "classic",
+    burningcrusade = "burningcrusade",
+    theburningcrusade = "burningcrusade",
+    wrath = "wrath",
+    wrathofthelichking = "wrath",
+    cataclysm = "cataclysm",
+    mists = "mists",
+    mistsofpandaria = "mists",
+    warlords = "warlords",
+    warlordsofdraenor = "warlords",
+    legion = "legion",
+    battleforazeroth = "battleforazeroth",
+    shadowlands = "shadowlands",
+    dragonflight = "dragonflight",
+	
     -- Patch 12.1
     prepurchase = "prepurchase",
 	
@@ -2818,6 +2848,17 @@ C.SOURCE_LABELS = C.SOURCE_LABELS or {
 	brewfest = "Brewfest",
 halloween = "Hallow's End",
 winterveil = "Winter Veil",
+timewalking = "Timewalking",
+classic = "Classic",
+burningcrusade = "The Burning Crusade",
+wrath = "Wrath of the Lich King",
+cataclysm = "Cataclysm",
+mists = "Mists of Pandaria",
+warlords = "Warlords of Draenor",
+legion = "Legion",
+battleforazeroth = "Battle for Azeroth",
+shadowlands = "Shadowlands",
+dragonflight = "Dragonflight",
 
    -- profession = "Profession",
    
@@ -2846,7 +2887,6 @@ winterveil = "Winter Veil",
 	midnight = "Midnight Pre Purchase",
 	forever = "Warcraft Forever",
 	pastcharity = "The Roofus Pack",
-	dnd = "DND",
 }
 
 C.SOURCE_ORDER = C.SOURCE_ORDER or {
@@ -2873,9 +2913,18 @@ C.SOURCE_ORDER = C.SOURCE_ORDER or {
 	"brewfest", 
 	"halloween", 
 	"winterveil",
+	"classic",
+	"burningcrusade",
+	"wrath",
+	"cataclysm",
+	"mists",
+	"warlords",
+	"legion",
+	"battleforazeroth",
+	"shadowlands",
+	"dragonflight",
     "promo",
     "collab",
-	"dnd",
 	"expiredcollab",
 	"expireddecor",
 	"prepurchase",

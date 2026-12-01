@@ -671,6 +671,10 @@ local BottomSizing = C.BottomTabsSizing
 local PreviewSizing = C.PreviewPanelSizing
 local CORE_TABS = C.MAIN_SECTIONS or {}
 
+-- Forward declaration so the reset button below can call it.
+-- ResetAllVendors is defined later in this section and stays local.
+local ResetAllVendors
+
 if not Sizing or not BottomSizing or not PreviewSizing then
     print("|cffff4040Decor Vendor MainFrame:|r Sizing constants are missing.")
     return
@@ -869,9 +873,8 @@ function DVD:BuildMainFrameHeader()
             button1 = "Reset",
             button2 = "Cancel",
             OnAccept = function()
-                if ResetAllVendors then ResetAllVendors() end
-                if BuildVendorUI then BuildVendorUI()
-                elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+                ResetAllVendors()
+                if DVD.BuildVendorUI then DVD.BuildVendorUI() end
             end,
             timeout = 0,
             whileDead = true,
@@ -929,8 +932,7 @@ local searchBox = CreateFrame("EditBox", "DV_SearchBox", titleBar, "SearchBoxTem
         SearchBoxTemplate_OnTextChanged(self)
         local text = self:GetText()
         DVD.searchQuery = text ~= "" and string.lower(text) or nil
-        if BuildVendorUI then BuildVendorUI()
-        elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+        if DVD.BuildVendorUI then DVD.BuildVendorUI() end
     end)
 end
 
@@ -1174,7 +1176,7 @@ function DVD.UpdatePreviewSize()
     end
 end
 
-function UpdateSidebarForTab()
+local function UpdateSidebarForTab()
     if DVD.reagentsPopup then DVD.reagentsPopup:Hide() end
     if DVD.vendorPopup then DVD.vendorPopup:Hide() end
     if DVD.achievementWowheadWrapper then DVD.achievementWowheadWrapper:Hide() end
@@ -1303,9 +1305,7 @@ function DVD.OpenMainSection(tabID, force)
     if DVD.UpdatePreviewSize then DVD.UpdatePreviewSize() end    
     if UpdateSidebarForTab then UpdateSidebarForTab() end
 
-    if BuildVendorUI then
-        BuildVendorUI()
-    elseif DVD.BuildVendorUI then
+    if DVD.BuildVendorUI then
         DVD.BuildVendorUI()
     end
 
@@ -1348,9 +1348,7 @@ vendorTrackingFrame:SetScript("OnEvent", function()
         vendorSettings.visited[npcID] = true
 
         if vendorSettings.hideCompletedThings or vendorSettings.markFoundVendors then
-            if BuildVendorUI then
-                BuildVendorUI()
-            elseif DVD.BuildVendorUI then
+            if DVD.BuildVendorUI then
                 DVD.BuildVendorUI()
             end
         end
@@ -1364,9 +1362,7 @@ function DVD.OpenMainUI()
         C_HousingCatalog.RequestHousingMarketInfoRefresh()
     end
 
-    if BuildVendorUI then
-        BuildVendorUI()
-    elseif DVD.BuildVendorUI then
+    if DVD.BuildVendorUI then
         DVD.BuildVendorUI()
     end
 
@@ -1437,8 +1433,7 @@ local function RegisterMinimapButton()
                     if DVD.OpenMainUI then
                         DVD.OpenMainUI()
                     else
-                        if BuildVendorUI then BuildVendorUI()
-                        elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+                        if DVD.BuildVendorUI then DVD.BuildVendorUI() end
                         if frame then frame:Show() end
                     end
                 end
@@ -1488,8 +1483,7 @@ function DVD.RefreshCollectionStatsAfterDelay(reason)
         end
     end
 
-    if BuildVendorUI then BuildVendorUI()
-    elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+    if DVD.BuildVendorUI then DVD.BuildVendorUI() end
 
     if DVD.RefreshStatsPanel then DVD.RefreshStatsPanel() end
     if DVD.UpdateStatsPanel then DVD.UpdateStatsPanel() end
@@ -1538,7 +1532,7 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
     if event == "ADDON_LOADED" and loadedAddon == addonName then
         InitDefaults()
 
-        if UpdateEscBehavior then UpdateEscBehavior() end
+        if DVD.UpdateEscBehavior then DVD.UpdateEscBehavior() end
         if DVD.BuildProfessionLookup then DVD.BuildProfessionLookup() end
 
         RegisterMinimapButton()
@@ -1546,10 +1540,9 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
         vendorSettings.scale = vendorSettings.scale or .90
         frame:SetScale(vendorSettings.scale)
 
-        if CreateOptionsPanel then CreateOptionsPanel()
-        elseif DVD.CreateOptionsPanel then DVD.CreateOptionsPanel() end
+        if DVD.CreateOptionsPanel then DVD.CreateOptionsPanel() end
 
-        if UpdateSidebarForTab then UpdateSidebarForTab() end
+        UpdateSidebarForTab()
         return
     end
 
@@ -1574,11 +1567,9 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
             wipe(vendorSessionCache)
             DVD.collectionCache = {}
 
-            if BuildVendorUI then BuildVendorUI()
-            elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+            if DVD.BuildVendorUI then DVD.BuildVendorUI() end
 
-            if HookMerchantFrame then HookMerchantFrame()
-            elseif DVD.HookMerchantFrame then DVD.HookMerchantFrame() end
+            if DVD.HookMerchantFrame then DVD.HookMerchantFrame() end
             
             if DVD.PreloadGalleryAddon then DVD.PreloadGalleryAddon() end
         end)
@@ -1600,8 +1591,7 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
             wipe(vendorSessionCache)
             DVD.collectionCache = {}
 
-            if BuildVendorUI then BuildVendorUI()
-            elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+            if DVD.BuildVendorUI then DVD.BuildVendorUI() end
         end
         return
     end
@@ -1617,8 +1607,7 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
 
     if event == "ACHIEVEMENT_EARNED" or event == "QUEST_TURNED_IN" then
         C_Timer.After(0.5, function()
-            if BuildVendorUI then BuildVendorUI()
-            elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+            if DVD.BuildVendorUI then DVD.BuildVendorUI() end
         end)
         return
     end
@@ -1641,8 +1630,7 @@ init:SetScript("OnEvent", function(self, event, loadedAddon, ...)
 
         wipe(vendorSessionCache)
 
-        if BuildVendorUI then BuildVendorUI()
-        elseif DVD.BuildVendorUI then DVD.BuildVendorUI() end
+        if DVD.BuildVendorUI then DVD.BuildVendorUI() end
     end
 end)
 
@@ -1724,15 +1712,9 @@ function DVD.RequestUpdate()
         if frame and frame:IsShown() then
             if DVD.BuildVendorUI then
                 DVD.BuildVendorUI()
-            elseif type(BuildVendorUI) == "function" then
-                BuildVendorUI()
             end
         end
     end)
-end
-
-function RequestUpdate()
-    return DVD.RequestUpdate()
 end
 
 -------------------------------------------------
@@ -1773,10 +1755,6 @@ function DVD.IsCatalogUsable()
     return test ~= nil
 end
 
-function IsCatalogUsable()
-    return DVD.IsCatalogUsable()
-end
-
 function DVD.GetCachedItemName(itemID)
     if not itemID then
         return "Unknown Item", false
@@ -1795,10 +1773,6 @@ function DVD.GetCachedItemName(itemID)
     end
 
     return "Loading...", true
-end
-
-function GetCachedItemName(itemID)
-    return DVD.GetCachedItemName(itemID)
 end
 
 function DVD.GetDecorThumbnail(itemID)
@@ -1821,10 +1795,6 @@ function DVD.GetDecorThumbnail(itemID)
     end
 
     return nil
-end
-
-function GetDecorThumbnail(itemID)
-    return DVD.GetDecorThumbnail(itemID)
 end
 
 -------------------------------------------------
@@ -1911,10 +1881,6 @@ function DVD.GetVendorStatus(vendorID)
     return isComplete, missingCount
 end
 
-function GetVendorStatus(vendorID)
-    return DVD.GetVendorStatus(vendorID)
-end
-
 -------------------------------------------------
 -- Vendor / Faction Helpers
 -------------------------------------------------
@@ -1945,7 +1911,7 @@ function DVD.GetFactionColor(faction)
     return r, g, b, 1
 end
 
-function ResetAllVendors()
+ResetAllVendors = function()
     vendorSettings.visited = {}
     print("|cff88ff88" .. DVD.L["ADDON_TITLE"] .. ":|r " .. DVD.L["VENDOR_PROGRESS_RESET"])
 end
@@ -2029,10 +1995,6 @@ function DVD.ShowWowheadBox(parent, wowheadBox, id, rewardType)
     wowheadBox:HighlightText()
 
     DVD.activeWowheadBox = wowheadBox
-end
-
-function ShowWowheadBox(parent, wowheadBox, id, rewardType)
-    return DVD.ShowWowheadBox(parent, wowheadBox, id, rewardType)
 end
 
 --------------------------------------------------------------------------------
@@ -2353,6 +2315,11 @@ function DVD.ResolveVendorWaypoint(vendor)
         if active == nil then return nil, "loading" end
     end
 
+    -- 1b. Explicit no-waypoint vendors (DVD_WAYPOINT_NOWAYPOINT_V1).
+    -- Garrison building vendors live wherever the player placed the
+    -- building, so a fixed waypoint is always wrong for them.
+    if vendor.noWaypoint then return nil, "missing" end
+
     -- 2. Determine player faction and select correct coordinates
     local playerFaction = UnitFactionGroup and UnitFactionGroup("player")
     playerFaction = playerFaction and playerFaction:lower() or "neutral"
@@ -2363,7 +2330,10 @@ function DVD.ResolveVendorWaypoint(vendor)
     local fixedX = tonumber(factionData.x or factionData.coordX)
     local fixedY = tonumber(factionData.y or factionData.coordY)
 
-    if fixedMapID and fixedX and fixedY then
+    -- (0,0) is a placeholder, not a real spot: 0 is truthy in Lua, so
+    -- without this a vendor entered as x=0, y=0 would waypoint to the
+    -- top-left corner of the map.
+    if fixedMapID and fixedX and fixedY and not (fixedX == 0 and fixedY == 0) then
         return {
             mapID = fixedMapID,
             x = fixedX,
@@ -2552,10 +2522,6 @@ function DVD.HideMerchantCheckmarks()
     end
 end
 
-function HideMerchantCheckmarks()
-    return DVD.HideMerchantCheckmarks()
-end
-
 function DVD.HookMerchantFrame()
     if merchantHooked then return end
     merchantHooked = true
@@ -2608,10 +2574,6 @@ function DVD.HookMerchantFrame()
             end
         end
     end)
-end
-
-function HookMerchantFrame()
-    return DVD.HookMerchantFrame()
 end
 
 --------------------------------------------------------------------------------
@@ -3095,8 +3057,8 @@ local ICON_SIZE = VendorPopupSizing.IconSize or 36
 local ICON_GAP = VendorPopupSizing.IconGap or 6
 local ICONS_PER_PAGE = VendorPopupSizing.IconsPerPage or 12
 
-vendorFilteredItems = vendorFilteredItems or {}
-currentVendorPage = currentVendorPage or 1
+local vendorFilteredItems = {}
+local currentVendorPage = 1
 
 if not tContains(UISpecialFrames, "DV_VendorPopup") then
     tinsert(UISpecialFrames, "DV_VendorPopup")
@@ -3258,7 +3220,7 @@ local function GetPopupIconFrame(index)
     return container
 end
 
-function PopupButton_OnEnter(self)
+local function PopupButton_OnEnter(self)
     local container = self:GetParent():GetParent()
     local borderFrame = container.borderFrame
     local glow = container.glow
@@ -3296,7 +3258,7 @@ function PopupButton_OnEnter(self)
     end
 end
 
-function PopupButton_OnLeave(self)
+local function PopupButton_OnLeave(self)
     local container = self:GetParent():GetParent()
     local borderFrame = container.borderFrame
     local glow = container.glow
@@ -3307,7 +3269,7 @@ function PopupButton_OnLeave(self)
     GameTooltip:Hide()
 end
 
-function PopupButton_OnClick(self, button)
+local function PopupButton_OnClick(self, button)
     if not self.itemID then return end
     if button == "LeftButton" then
         local itemData = DVD.ActiveItems and (DVD.ActiveItems[self.itemID] or DVD.ActiveItems[tostring(self.itemID)])
@@ -3499,7 +3461,16 @@ local function AddVendorItemIDsFromActiveItems(vendorID, addedItems, seenItems)
     if not vendorID then return end
     for itemID, data in pairs(DVD.ActiveItems or {}) do
         if type(data) == "table" and type(data.soldBy) == "table" then
-            if data.unreleased ~= true then
+            -- DVD_VENDORPOPUP_MINBUILD_V1: same availability check
+            -- BuildActiveItemLookups already does. Without it, minBuild-gated
+            -- items (Holly's 8 Winter Veil gifts on live) get re-added here
+            -- and show as "?" cards, since the live client can't resolve
+            -- their icons.
+            local isAvailable = true
+            if DVD.IsDataAvailableForClient then
+                isAvailable = DVD.IsDataAvailableForClient(data)
+            end
+            if isAvailable and data.unreleased ~= true then
                 for _, soldByID in ipairs(data.soldBy) do
                     if tonumber(soldByID) == vendorID then
                         if not seenItems[itemID] then

@@ -116,6 +116,9 @@ DVD.npcs[50307] = { zone = "Gilneas City", model3D = 37015, title = "Lord Candre
 DVD.npcs[216888] = { zone = "Gilneas City", model3D = 30289, title = "Samantha Buckley", expansion = 4, zoneGroup = "Gilneas Post Takeover", faction = "alliance", x=65.2, y=47.2, mapID = 217 }
 DVD.npcs[253227] = { zone = "Thundermar", model3D = 137766, title = "Breana Bitterbrand", expansion = 4, zoneGroup = "Twilight Highlands", faction = "neutral", x=49.6, y=29.6, mapID = 241, note = "Friendly to horde but be careful of hostile npcs nearby", category = "reputation" }
 DVD.npcs[49386] = { zone = "Thundermar", model3D = 36453, title = "Craw MacGraw", expansion = 4, zoneGroup = "Twilight Highlands", faction = "alliance", x=48.6, y=30.6, mapID = 241, category = "reputation" }
+
+DVD.npcs[50382] = { zone = "Highbank", model3D = 37063, title = "Brundall Chiselgut", expansion = 4, zoneGroup = "Twilight Highlands", faction = "alliance", x=79.0, y=76.6, mapID = 241 }
+DVD.npcs[50375] = { zone = "Dragonmaw Port", model3D = 37029, title = "Kuldar Steeltooth", expansion = 4, zoneGroup = "Twilight Highlands", faction = "horde", x=77.2, y=53.0, mapID = 241}
 end
 
 do--Mists of Pandaria
@@ -126,23 +129,26 @@ DVD.npcs[64001] = { zone = "Shrine of 2 Moons", model3D = 43420, title = "Sage L
 DVD.npcs[64032] = { zone = "Shrine of 7 Stars", model3D = 44182, title = "Sage Whiteheart", expansion = 5, zoneGroup = "Vale of Eternal Blossoms - Shrine of 7 Stars", faction = "alliance", x=85.2, y=61.6, mapID = 1530 }
 DVD.npcs[64605] = { zone = "Seat of Knowledge", model3D = 44814, title = "Tan Shin Tiao", expansion = 5, zoneGroup = "Vale of Eternal Blossoms", faction = "neutral", x=82.23, y=29.33, mapID = 390, category = "reputation" }
 DVD.npcs[62088] = { zone = "Seat of Knowledge", model3D = 42350, title = "Lali the Assistant", expansion = 5, zoneGroup = "Vale of Eternal Blossoms", faction = "neutral", x=82.8, y=30.8, mapID = 390 }
+
+DVD.npcs[59908] = {zone = "Both Shrines", model3D = 44273, title = "Jaluu the Generous", expansion = 5, zoneGroup = "Vale of Eternal Blossoms - Both Shrines", faction = "neutral",  mapID = 390, noWaypoint = true, note = "He is at both shrines on bottom floor", category = "reputation"}
+
 end
 
 do--Warlords of Draenor 
-DVD.npcs[79812] = { zone = "Barracks", model3D = 56555, title = "Moz'def", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[76872] = { zone = "Horde Garrison", model3D = 53501, title = "Supplymaster Eri", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[79774] = { zone = "Horde Garrison Tier 3", model3D = 56527, title = "Sergeant Grimjaw", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[87015] = { zone = "Trading Post Level 2", model3D = 56923, title = "Kil'rip", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[87312] = { zone = "Horde Garrison", model3D = 27957, title = "Vora Strongarm", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[86776] = { zone = "Trading Post", model3D = 56923, title = "Ribchewer", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[86779] = { zone = "Trading Post", model3D = 56410, title = "Krixel Pinchwhistle", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[86777] = { zone = "Trading Post", model3D = 53501, title = "Elder Surehide", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[86778] = { zone = "Trading Post", model3D = 55043, title = "Pyxni Pennypocket", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[86683] = { zone = "Trading Post", model3D = 4087, title = "Tai'tasi ", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[78564] = { zone = "Alliance Garrison Tier 3", model3D = 61187, title = "Sergeant Crowler", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[85427] = { zone = "Trading Post Tier 3", model3D = 61418, title = "Maaria", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[88220] = { zone = "Alliance Garrison", model3D = 60816, title = "Peter", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[88126] = { zone = "Alliance Garrison", model3D = 3323, title = "Maybell Maclure-Stonefield", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, note = "Inside your Garrison (Barn-dependent location)" }
+DVD.npcs[79812] = { zone = "Barracks", model3D = 56555, title = "Moz'def", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[76872] = { zone = "Horde Garrison", model3D = 53501, title = "Supplymaster Eri", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[79774] = { zone = "Horde Garrison Tier 3", model3D = 56527, title = "Sergeant Grimjaw", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[87015] = { zone = "Trading Post Level 2", model3D = 56923, title = "Kil'rip", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[87312] = { zone = "Horde Garrison", model3D = 27957, title = "Vora Strongarm", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[86776] = { zone = "Trading Post", model3D = 56923, title = "Ribchewer", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[86779] = { zone = "Trading Post", model3D = 56410, title = "Krixel Pinchwhistle", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[86777] = { zone = "Trading Post", model3D = 53501, title = "Elder Surehide", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[86778] = { zone = "Trading Post", model3D = 55043, title = "Pyxni Pennypocket", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[86683] = { zone = "Trading Post", model3D = 4087, title = "Tai'tasi ", expansion = 6, zoneGroup = "Frostwall", faction = "horde", x=0, y=0, mapID = 590, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[78564] = { zone = "Alliance Garrison Tier 3", model3D = 61187, title = "Sergeant Crowler", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[85427] = { zone = "Trading Post Tier 3", model3D = 61418, title = "Maaria", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[88220] = { zone = "Alliance Garrison", model3D = 60816, title = "Peter", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[88126] = { zone = "Alliance Garrison", model3D = 3323, title = "Maybell Maclure-Stonefield", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, noWaypoint = true, note = "Inside your Garrison (Barn-dependent location)" }
 DVD.npcs[81133] = { zone = "Embaari Village", model3D = 56229, title = "Artificer Kallaes", expansion = 6, zoneGroup = "Shadowmoon Valley", faction = "alliance", x=46.2, y=39.3, mapID = 539 }
 DVD.npcs[87775] = { zone = "Veil Terokk", model3D = 61065, title = "Ruuan the Seer", expansion = 6, zoneGroup = "Spires of Arak", faction = "neutral", x=46.6, y=45, mapID = 542 }
 DVD.npcs[85950] = { zone = "Stormshield", model3D = 59234, title = "Trader Caerel", expansion = 6, zoneGroup = "Ashran", faction = "alliance", x=41.4, y=59.8, mapID = 622 }
@@ -153,7 +159,8 @@ DVD.npcs[256946] = { zone = "Terokkar Refuge", model3D = 139888, title = "Duskca
 
 DVD.npcs[274250] = { zone = "Elodor ", model3D = 147697, title = "Botanist Taania", expansion = 6, zoneGroup = "Shadowmoon Valley", faction = "alliance", x=58.05, y=26.63, mapID = 539 }
 DVD.npcs[274291] = { zone = "Wor'var", model3D = 147698, title = "Botanist Gril'ka", expansion = 6, zoneGroup = "Nagrand", faction = "horde", x=82.10 , y=44.77, mapID = 550 }
-
+DVD.npcs[77354] = { zone = "Enchanters Study", model3D = 53958, title = "Ayada the White", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, noWaypoint = true, note = "Inside your Garrison (building-dependent location)" }
+DVD.npcs[76198] = { zone = "Exiles Reach", model3D = 53103, title = "Mokarg", expansion = 6, zoneGroup = "Shadowmoon Valley", faction = "neutral", x=45.7, y=26.5, mapID = 539 }
 end
 
 do--Legion 
@@ -192,6 +199,8 @@ DVD.npcs[112401] = { zone = "Priest", model3D = 72056, title = "Meridelle Lights
 
 DVD.npcs[127518] = { zone = "The Vindicaar", model3D = 79483, title = "Adjutant Vortus", expansion = 7, zoneGroup = "Argus", faction = "neutral", x=33.3, y=65.9, mapID = 831 }
 DVD.npcs[127120] = { zone = "The Vindicaar", model3D = 79263, title = "Vindicator Jaelaana", expansion = 7, zoneGroup = "Argus", faction = "neutral", x=43.3, y=72.8, mapID = 831 }
+DVD.npcs[96483] = { zone = "The Wonderworks", model3D = 26300, title = "Jepetto Joybuzz ", expansion = 7, zoneGroup = "Dalaran", faction = "neutral", x=43.6, y=46.4, mapID = 627 }
+DVD.npcs[98059] = { zone = "Druid", model3D = 65601, title = "Skysea Wanderer", expansion = 7, zoneGroup = "Class Halls", faction = "neutral", x=61.7, y=35.9, mapID = 747, note = "By flightpatch" }
 end
 
 do--Battle for Azeroth 
@@ -214,6 +223,8 @@ DVD.npcs[143325] = { zone = "Vulpera Highway", model3D = 87765, title = "Jeni", 
 DVD.npcs[135804] = { zone = "Vulpera Highway", model3D = 84414, title = "Hoarder Jena", expansion = 8, zoneGroup = "Vol'dun", faction = "horde", x=56.6, y=49.8, mapID = 864 }
 DVD.npcs[274690] = { zone = "Aroms Stand", model3D = 80766, title = "Fenwir", expansion = 8, zoneGroup = "Drustvar", faction = "alliance", x=37.8, y=49.0, mapID = 896 }
 DVD.npcs[143244] = { zone = "Boralus", model3D = 87780, title = "Victor Esquivas", expansion = 8, zoneGroup = "Tiragarde Sound", faction = "alliance", x=73.9, y=12.8, mapID = 1161, note = "He patrols around start in Snug Harbor Inn and target him" }
+DVD.npcs[276134] = { zone = "Terrance of Crafters", model3D = 148485, title = "Ayan'wu", expansion = 8, zoneGroup = "Zuldazar", faction = "horde", x=42.2, y=35.5, mapID = 1165 }
+
 end
 
 do--Shadowlands 
@@ -235,11 +246,11 @@ end
 
 do--Dragonflight 
 DVD.npcs[253086] = { zone = "Morqut Village", model3D = 137722, title = "Jolinth", expansion = 10, zoneGroup = "The Forbidden Reach", faction = "neutral", x=35.2, y=57, mapID = 2151 }
-DVD.npcs[193015] = { zone = "The Seat of Aspects - Lower", model3D = 108045, title = "Unatos", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=58.2, y=35.6, mapID = 2112, category = "renown" }
+DVD.npcs[193015] = { zone = "The Seat of Aspects", model3D = 108045, title = "Unatos", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=58.2, y=35.6, mapID = 2112, category = "renown", note = "Lower Part" }
 DVD.npcs[253067] = { zone = "The Parting Glass", model3D = 137718, title = "Silvrath", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=71.53, y=49.62, mapID = 2112, category = "renown" }
-DVD.npcs[199605] = { zone = "Valdrakken Treasury Hoard", model3D = 110855, title = "Evantkis", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=58.4, y=57.4, mapID = 2112 }
+DVD.npcs[199605] = { zone = "Valdrakken Bank", model3D = 110855, title = "Evantkis", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=58.4, y=57.4, mapID = 2112 }
 DVD.npcs[193659] = { zone = "The Obsidian Enclave", model3D = 108249, title = "Provisioner Thom", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=36.8, y=50.6, mapID = 2112 }
-DVD.npcs[209192] = { zone = "Azerothian Archives", model3D = 113800, title = "Provisioner Aristta", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=61.4, y=31.4, mapID = 2025 }
+DVD.npcs[209192] = { zone = "Azerothian Archives", model3D = 113800, title = "Provisioner Aristta", expansion = 10, zoneGroup = "The Azure Span", faction = "neutral", x=27.0, y=46.4, mapID = 2024 } 
 DVD.npcs[209220] = { zone = "Eon's Fringe", model3D = 112638, title = "Ironus Coldsteel", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=52.2, y=80.8, mapID = 2025 }
 DVD.npcs[196637] = { zone = "Valdrakken", model3D = 109197, title = "Tethalash", expansion = 10, zoneGroup = "Thaldraszus", faction = "neutral", x=25.52, y=33.65, mapID = 2112, note = "Dracthyr", category = "race" }
 DVD.npcs[189226] = { zone = "Dragonscale Basecamp", model3D = 106843, title = "Cataloger Jakes", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=47, y=82.6, mapID = 2022, category = "renown" }
@@ -251,13 +262,14 @@ DVD.npcs[216284] = { zone = "Bel'ameth", model3D = 113507, title = "Mythrin'dir"
 DVD.npcs[216285] = { zone = "Bel'ameth", model3D = 113508, title = "Ellandrieth", expansion = 10, zoneGroup = "Amirdrassil", faction = "alliance", x=48.4, y=53.6, mapID = 2239 }
 
 DVD.npcs[188623] = { zone = "Obsidian Throne", model3D = 106468, title = "Samia Inkling", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=24.7, y=56.8, mapID = 2022 }
-
+DVD.npcs[191954] = { zone = "Ruby Lifeshrine", model3D = 109608, title = "Kskeiton ", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=60.0, y=71.6, mapID = 2022 }
+DVD.npcs[188625] = { zone = "Obsidian Throne", model3D = 71112, title = "Lorena Belle", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=24.7, y=56.8, mapID = 2022 }
 end
 
 do--The War Within 
-DVD.npcs[223728] = { zone = "Dornogal - Foundation Hall", model3D = 120830, title = "Auditor Balwurz", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=39.2, y=24.4, mapID = 2339 }
-DVD.npcs[219318] = { zone = "Dornogal - The Forgegrounds", model3D = 117779, title = "Jorid", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=57, y=60.6, mapID = 2339 }
-DVD.npcs[252910] = { zone = "Dornogal - The Forgegrounds", model3D = 137662, title = "Garnett", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=54.68, y=57.24, mapID = 2339 }
+DVD.npcs[223728] = { zone = "Dornogal", model3D = 120830, title = "Auditor Balwurz", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=39.2, y=24.4, mapID = 2339 }
+DVD.npcs[219318] = { zone = "Dornogal", model3D = 117779, title = "Jorid", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=57, y=60.6, mapID = 2339 }
+DVD.npcs[252910] = { zone = "Dornogal", model3D = 137662, title = "Garnett", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=54.68, y=57.24, mapID = 2339 }
 DVD.npcs[252312] = { zone = "Dornogal", model3D = 137392, title = "Second Chair Pawdo", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=52.84, y=68, mapID = 2339 }
 DVD.npcs[219217] = { zone = "Dornogal", model3D = 120603, title = "Velerd", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=55.2, y=76.4, mapID = 2339 }
 DVD.npcs[252901] = { zone = "Freywold Village", model3D = 137660, title = "Cinnabar", expansion = 11, zoneGroup = "Isle of Dorn", faction = "neutral", x=42, y=73, mapID = 2248 }
@@ -294,9 +306,19 @@ DVD.npcs[252916] = { zone = "The Bazaar", model3D = 137667, title = "Hesta Forla
 DVD.npcs[256026] = { zone = "The Bazaar", model3D = 139450, title = "Irodalmin", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=48.2, y=51.6, mapID = 2393 }
 DVD.npcs[251091] = { zone = "Murder Row", model3D = 136777, title = "Nael Silvertongue", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=50.7, y=56.2, mapID = 2393, note = "do Flowers for Amalthea to see item" }
 DVD.npcs[242398] = { zone = "The Bazaar", model3D = 105169, title = "Naleidea Rivergleam", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=52.67, y=77.96, mapID = 2393 }
-DVD.npcs[255495] = { zone = "Falconwing Square", model3D = 106418, title = "Rae'ana", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=47.6, y=50.6, mapID = 2393, category = "renown" }
 DVD.npcs[242399] = { zone = "The Bazaar", model3D = 107574, title = "Telemancer Astrandis", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=52.44, y=78.87, mapID = 2393 }
 
+DVD.npcs[255495] = { zone = "Falconwing Square", model3D = 106418, title = "Rae'ana", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=47.6, y=50.6, mapID = 2393, category = "renown" }
+DVD.npcs[248328] = { zone = "The Howling Ridge", model3D = 139916, title = "Void Researcher Anomander", expansion = 12, zoneGroup = "Voidstorm", faction = "neutral", x=52.6, y=72.9, mapID = 2405, category = "renown" }
+DVD.npcs[276364] = { zone = "Silvermoon City", model3D = 131617, title = "Singularity", expansion = 12, zoneGroup = "Silvermoon City Representatives", faction = "neutral", x=39.3, y=80.2, mapID = 2393}
+DVD.npcs[240838] = { zone = "FairBreeze Village", model3D = 137812, title = "Caeris Fairdawn", expansion = 12, zoneGroup = "Eversong Woods", faction = "neutral", x=43.47, y=47.44, mapID = 2395, category = "renown" }
+DVD.npcs[276365] = { zone = "Silvermoon City", model3D = 144214, title = "Silvermoon Court", expansion = 12, zoneGroup = "Silvermoon City Representatives", faction = "neutral", x=39.3, y=80.2, mapID = 2393 }
+DVD.npcs[240279] = { zone = "Amani'Zar Village", model3D = 141039, title = "Magovu", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=46, y=65.9, mapID = 2437, category = "renown" }
+DVD.npcs[276366] = { zone = "Silvermoon City", model3D = 130767, title = "Amani Representative", expansion = 12, zoneGroup = "Silvermoon City Representatives", faction = "neutral", x=39.3, y=80.2, mapID = 2393}
+DVD.npcs[268228] = { zone = "Tokka's Landing", model3D = 141051, title = "Jan'sari the Watchful", expansion = 12, zoneGroup = "The Coiled Isle", faction = "neutral", x=58.6, y=45.9, mapID = 2512, category = "renown" }
+DVD.npcs[276363] = { zone = "Silvermoon City", model3D = 141049, title = "Zul'jarra's Forces", expansion = 12, zoneGroup = "Silvermoon City Representatives", faction = "neutral", x=39.3, y=80.2, mapID = 2393}
+DVD.npcs[240407] = { zone = "The Den", model3D = 137949, title = "Naynar", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=51, y=50.7, mapID = 2413 }
+DVD.npcs[276362] = { zone = "Silvermoon City", model3D = 137816, title = "Hara'ti", expansion = 12, zoneGroup = "Silvermoon City Representatives", faction = "neutral", x=39.3, y=80.2, mapID = 2393}
 
 DVD.npcs[243359] = { zone = "The Bazaar", model3D = 138953, title = "Melaris", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=47, y=51.8, mapID = 2393 }
 DVD.npcs[241451] = { zone = "The Bazaar", model3D = 138907, title = "Eriden", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=43.6, y=51.6, mapID = 2393 }
@@ -307,7 +329,6 @@ DVD.npcs[243555] = { zone = "The Bazaar", model3D = 138961, title = "Lelorian", 
 DVD.npcs[243353] = { zone = "The Bazaar", model3D = 138947, title = "Deynna", expansion = 12, zoneGroup = "Silvermoon City", faction = "neutral", x=48.2, y=54.2, mapID = 2393}
 
 DVD.npcs[255114] = { zone = "Underground Den", model3D = 138651, title = "Maku", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=62.5, y=34.4, mapID = 2576 }
-DVD.npcs[240407] = { zone = "The Den", model3D = 137949, title = "Naynar", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=51, y=50.7, mapID = 2413 }
 DVD.npcs[251259] = { zone = "The Den", model3D = 136942, title = "Mothkeeper Wew'tam", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=49.3, y=54.4, mapID = 2413 }
 DVD.npcs[258507] = { zone = "The Den", model3D = 140811, title = "Mowaia", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=52.2, y=54, mapID = 2413, profession="fishing" }
 DVD.npcs[258540] = { zone = "Underground Den", model3D = 140815, title = "Hawli", expansion = 12, zoneGroup = "Harandar", faction = "neutral", x=59.3, y=33.1, mapID = 2576, profession="mining" }
@@ -315,26 +336,20 @@ DVD.npcs[258480] = { zone = "Underground Den", model3D = 140800, title = "Amwa'a
 DVD.npcs[252873] = { zone = "Arcantina", model3D = 130151, title = "Morta Gage", expansion = 12, zoneGroup = "Arcantina", faction = "neutral", x=42, y=50, mapID = 2541, note = "portal to get to her is in the Main inn" }
 DVD.npcs[258328] = { zone = "Masters Perch", model3D = 140891, title = "Thraxadar", expansion = 12, zoneGroup = "Voidstorm", faction = "neutral", x=39.4, y=81, mapID = 2444, category = "reputation" }
 DVD.npcs[259922] = { zone = "The Howling Ridge", model3D = 142075, title = "Void Researcher Aemely", expansion = 12, zoneGroup = "Voidstorm", faction = "neutral", x=52.6, y=72.8, mapID = 2405 }
-DVD.npcs[248328] = { zone = "The Howling Ridge", model3D = 139916, title = "Void Researcher Anomander", expansion = 12, zoneGroup = "Voidstorm", faction = "neutral", x=52.6, y=72.9, mapID = 2405, category = "renown" }
-DVD.npcs[240838] = { zone = "FairBreeze Village", model3D = 137812, title = "Caeris Fairdawn", expansion = 12, zoneGroup = "Eversong Woods", faction = "neutral", x=43.47, y=47.44, mapID = 2395, category = "renown" }
 DVD.npcs[259864] = { zone = "FairBreeze Village", model3D = 141933, title = "Sathren Azuredawn", expansion = 12, zoneGroup = "Eversong Woods", faction = "neutral", x=43.2, y=47.5, mapID = 2395 }
 DVD.npcs[242726] = { zone = "FairBreeze Village", model3D = 137811, title = "Neriv", expansion = 12, zoneGroup = "Silvermoon Court Vendors", faction = "neutral", x=43.49, y=47.64, mapID = 2395, category = "subfaction" }
 DVD.npcs[242724] = { zone = "FairBreeze Village", model3D = 137806, title = "Ranger Allorn", expansion = 12, zoneGroup = "Silvermoon Court Vendors", faction = "neutral", x=43.46, y=47.55, mapID = 2395, category = "subfaction" }
 DVD.npcs[242725] = { zone = "FairBreeze Village", model3D = 137809, title = "Armorer Goldcrest", expansion = 12, zoneGroup = "Silvermoon Court Vendors", faction = "neutral", x=43.53, y=47.5, mapID = 2395, category = "subfaction" }
 DVD.npcs[242723] = { zone = "FairBreeze Village", model3D = 137808, title = "Apprentice Diell", expansion = 12, zoneGroup = "Silvermoon Court Vendors", faction = "neutral", x=43.53, y=47.5, mapID = 2395, category = "subfaction" }
-DVD.npcs[240279] = { zone = "Amani'Zar Village", model3D = 141039, title = "Magovu", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=46, y=65.9, mapID = 2437, category = "renown" }
 DVD.npcs[254944] = { zone = "Amani'Zar Village", model3D = 141092, title = "Tajaka Sawtusk", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=46, y=66.1, mapID = 2437 }
 DVD.npcs[241928] = { zone = "Zul'Aman", model3D = 140057, title = "Chel the Chip", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=31.6, y=26.3, mapID = 2437, note = "He is located in each zone by all abundance entrances this is the main one though" }
 DVD.npcs[260180] = { zone = "Zul'Aman Depths", model3D = 142239, title = "Depthdiver Tu'nakit", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=68.3, y=20.2, mapID = 2437 }
 DVD.npcs[255098] = { zone = "Amani'Zar Village", model3D = 141051, title = "Jan'zel", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=45.2, y=69.8, mapID = 2437, profession="leatherworking" }
 DVD.npcs[255095] = { zone = "Amani'Zar Village", model3D = 141050, title = "Kuvahn", expansion = 12, zoneGroup = "Zul'Aman", faction = "neutral", x=45.2, y=69.6, mapID = 2437, profession="skinning" }
 DVD.npcs[270399] = { zone = "Tokka's Landing", model3D = 130738, title = "Firetender Zab'ni", expansion = 12, zoneGroup = "The Coiled Isle", faction = "neutral", x=58.6, y=45.9, mapID = 2512 }
-DVD.npcs[268228] = { zone = "Tokka's Landing", model3D = 141051, title = "Jan'sari the Watchful", expansion = 12, zoneGroup = "The Coiled Isle", faction = "neutral", x=58.6, y=45.9, mapID = 2512, category = "renown" }
 DVD.npcs[257598] = { zone = "Tokka's Folly", model3D = 87552, title = "Second Mate Sluggs", expansion = 12, zoneGroup = "The Coiled Isle", faction = "neutral", x=51.6, y=49.8, mapID = 2512, category = "reputation" }
 DVD.npcs[272751] = { zone = "Amani Foothold", model3D = 64062, title = "Skull of Er'inye", expansion = 12, zoneGroup = "The Coiled Isle", faction = "neutral", x=51.2, y=62.4, mapID = 2509 }
 DVD.npcs[265581] = { zone = "Val or Naigtal", model3D = 109934, title = "Zuronar", expansion = 12, zoneGroup = "Voidstorm", faction = "neutral", variableLocation=true, note = " Location may rotate between Val and Naigtal." }
-
-
 
 
 end
@@ -382,6 +397,9 @@ end
 do--special vendors
 DVD.npcs[257168] = { model3D = 139949, title = "Throska", expansion = 12, zoneGroup = "Razorwind | Founders", variableLocation=true, sourceAction = "Throska", note = "Requires the  Tortollan Endeauver to be active to see his decor", category = "neighborhood" }
 DVD.npcs[267870] = { model3D = 145184, title = "Special Griftah", expansion = 12, zoneGroup = "Razorwind | Founders", variableLocation = true, sourceAction = "Special Griftah", note = "May not be up", category = "neighborhood" }
+
+DVD.npcs[255949] = { zone = "Razorwind Shores", model3D = 139382, title = "Zin'nin", expansion = 12, zoneGroup = "Razorwind Shores", faction = "horde", x=41.3, y=79.1, mapID = 2351, category = "neighborhood" }
+DVD.npcs[255943] = { zone = "Founders Point", model3D = 129758, title = "Torm Swindel", expansion = 12, zoneGroup = "Founders Point", faction = "alliance", x=56.3, y=41.2, mapID = 2352, category = "neighborhood" }
 end
 
 do--Housing Endeauver Vendors
@@ -412,53 +430,51 @@ DVD.npcs[271603] = {zone = "Founders Point", model3D = 128230, title = "Kay Stou
 
 end
 end
--------------------------------------------------
--- 12.1.7 vendors 
--------------------------------------------------
-if (select(4, GetBuildInfo()) or 0) >= 120107 then
-do
-DVD.npcs[277593] = {zone = "Founders Point", model3D = 148923, title = "Burlee Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x=54.4, y=32.7, mapID = 2352, worldEventID = 141, eventName = "Winter Veil", category = "holiday" }
-DVD.npcs[277592] = {zone = "Razorwind Shores", model3D = 148925, title = "Roz Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x=52.4, y=54.3, mapID = 2351, worldEventID = 141, eventName = "Winter Veil", category = "holiday"  }
 
-DVD.npcs[255949] = { zone = "Razorwind Shores", model3D = 139382, title = "Zin'nin", expansion = 12, zoneGroup = "Razorwind Shores", faction = "horde", x=41.3, y=79.1, mapID = 2351, category = "neighborhood" }
-DVD.npcs[255943] = { zone = "Founders Point", model3D = 129758, title = "Torm Swindel", expansion = 12, zoneGroup = "Founders Point", faction = "alliance", x=56.3, y=41.2, mapID = 2352, category = "neighborhood" }
-DVD.npcs[191954] = { zone = "Ruby Lifeshrine", model3D = 109608, title = "Kskeiton ", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=60.0, y=71.6, mapID = 2022 }
-DVD.npcs[96483] = { zone = "The Wonderworks", model3D = 26300, title = "Jepetto Joybuzz ", expansion = 7, zoneGroup = "Dalaran", faction = "neutral", x=43.6, y=46.4, mapID = 627 }
-DVD.npcs[59908] = { zone = "Both Shrines", model3D = 44273, title = "Jaluu the Generous", expansion = 5, zoneGroup = "Vale of Eternal Blossoms - Both Shrines", faction = "neutral",  mapID = 390, note = "He is at both shrines on bottom floor", category = "reputation" }
-DVD.npcs[188625] = { zone = "Obsidian Throne", model3D = 71112, title = "Lorena Belle", expansion = 10, zoneGroup = "The Waking Shores", faction = "neutral", x=24.7, y=56.8, mapID = 2022 }
-DVD.npcs[77354] = { zone = "Enchanters Study", model3D = 53958, title = "Ayada the White", expansion = 6, zoneGroup = "Lunarfall", faction = "alliance", x=0, y=0, mapID = 582, note = "Inside your Garrison (building-dependent location)" }
-DVD.npcs[50382] = { zone = "Highbank", model3D = 37063, title = "Brundall Chiselgut", expansion = 4, zoneGroup = "Twilight Highlands", faction = "alliance", x=79.0, y=76.6, mapID = 241 }
-DVD.npcs[50375] = { zone = "Dragonmaw Port", model3D = 37029, title = "Kuldar Steeltooth", expansion = 4, zoneGroup = "Twilight Highlands", faction = "horde", x=77.2, y=53.0, mapID = 241 }
-DVD.npcs[98059] = { zone = "Druid", model3D = 65601, title = "Skysea Wanderer", expansion = 7, zoneGroup = "Class Halls", faction = "neutral", x=61.7, y=35.9, mapID = 747, note = "By flightpatch" }
-DVD.npcs[76198] = { zone = "Exiles Reach", model3D = 53103, title = "Mokarg", expansion = 6, zoneGroup = "Shadowmoon Valley", faction = "neutral", x=45.7, y=26.5, mapID = 539 }
-DVD.npcs[276134] = { zone = "Terrance of Crafters", model3D = 148485, title = "Ayan'wu", expansion = 8, zoneGroup = "Zuldazar", faction = "horde", x=42.2, y=35.5, mapID = 1165 }
-
---Timewalking Vendors
-DVD.npcs[255019] = { zone = "Valdrakken", model3D = 112100, title = "Xydan", expansion = 10, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 81.4, y = 47.3, mapID = 2112, worldEventID = 1722, eventName = "Dragonflight Timewalking", category = "timewalking" }
-DVD.npcs[98690] = { zone = "Northrend Dalaran", model3D = 65992, title = "Auzin", expansion = 3, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 51.0, y = 47.6, mapID = 125, worldEventID = 562, eventName = "Wrath of the Lich King Timewalking", category = "timewalking" }
+do -- Timewalking Vendors
+DVD.npcs[255019] = { zone = "Valdrakken", model3D = 112100, title = "Xydan", expansion = 10, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 81.4, y = 47.3, mapID = 2112, worldEventID = 1722, eventName = "Dragonflight Timewalking", category = "timewalking"}
+DVD.npcs[98690] = { zone = "Northrend Dalaran", model3D = 65992, title = "Auzin", expansion = 3, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 51.0, y = 47.6, mapID = 125, worldEventID = 562, eventName = "Wrath of the Lich King Timewalking", category = "timewalking"}
 DVD.npcs[98685] = { zone = "Shattrath City", model3D = 65949, title = "Cupri", expansion = 2, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 54.6, y = 39.6, mapID = 111, worldEventID = 559, eventName = "The Burning Crusade Timewalking", category = "timewalking" }
-DVD.npcs[118828] = { zone = "Timeless Isle", model3D = 74495, title = "Mistweaver Xia", expansion = 5, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 43.0, y = 55.6, mapID = 544, worldEventID = 643, eventName = "Mists of Pandaria Timewalking", category = "timewalking" }
+DVD.npcs[118828] = { zone = "Timeless Isle", model3D = 74495, title = "Mistweaver Xia", expansion = 5, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 43.0, y = 55.6, mapID = 544, worldEventID = 643, eventName = "Mists of Pandaria Timewalking", category = "timewalking"}
 DVD.npcs[252687] = { zone = "Oribos", model3D = 137518, title = "Collector Ta'steld", expansion = 9, zoneGroup = "Timewalking Vendors", faction = "neutral", x = 56.24, y = 64.13, mapID = 1670, worldEventID = 1703, eventName = "Shadowlands Timewalking", category = "timewalking" }
---DVD.npcs[151955] = { zone = "Stormshield", model3D = 91324, title = "Tempra", expansion = 6, zoneGroup = "Timewalking Vendors", faction = "alliance", x = 37.3, y = 72.8, mapID = 622, worldEventID = 1056, eventName = "Warlords of Dranor Timewalking", category = "timewalking"}
+--DVD.npcs[151955] = { zone = "Stormshield", model3D = 91324, title = "Tempra", expansion = 6, zoneGroup = "Timewalking Vendors", faction = "alliance", x = 37.3, y = 72.8, mapID = 622, worldEventID = 1056, eventName = "Warlords of Dranor Timewalking", category = "timewalking", minBuild = 120107 }
 
-
-DVD.npcs[223884] = { model3D = 119888, title = "Bobadormu", expansion = 1, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 1508, eventName = "Classic Timewalking" , 
+DVD.npcs[223884] = { model3D = 119888, title = "Bobadormu", expansion = 1, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 1508, eventName = "Classic Timewalking", 
 alliance = { zone = "Stormwind", mapID = 84, x = 56.0, y = 19.0 }, 
 horde = { zone = "Orgrimmar", mapID = 85, x = 52.8, y = 83.0 } 
 }
-DVD.npcs[101759] = { model3D = 67320, title = "Kiatke", expansion = 4, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 587, eventName = "Cataclysm Timewalking" , 
+DVD.npcs[101759] = { model3D = 67320, title = "Kiatke", expansion = 4, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 587, eventName = "Cataclysm Timewalking", 
 alliance = { zone = "Stormwind", mapID = 84, x = 76.6, y = 16.6 }, 
 horde = { zone = "Orgrimmar", mapID = 85, x = 52.0, y = 41.6 } 
 }
 
-DVD.npcs[239840] = { model3D = 127411, title = "Churbro", expansion = 8, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 1669, eventName = "Battle for Azeroth Timewalking" , 
+DVD.npcs[239840] = { model3D = 127411, title = "Churbro", expansion = 8, zoneGroup = "Timewalking Vendors", category = "timewalking", worldEventID = 1669, eventName = "Battle for Azeroth Timewalking", 
 alliance = { zone = "Boralus", mapID = 1161, x = 70.9, y = 17.2 }, 
 horde = { zone = "Dazalor'alor", mapID = 1165, x = 46.0, y = 94.9 } 
 }
 
-DVD.npcs[248599] = {zone = "Quillgrave", model3D = 131642, title = "Nib", expansion = 12, zoneGroup = "Quillgrave", faction = "neutral", noWaypoint = true, note = "Talebound Shop - addons do not run in Talebound, track in Midnight"}
 end
+
+
+-------------------------------------------------
+-- 12.1.7 vendors 
+-------------------------------------------------
+do
+DVD.npcs[277593] = {zone = "Founders Point", model3D = 148923, title = "Burlee Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x=54.4, y=32.7, mapID = 2352, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true  }
+DVD.npcs[277592] = {zone = "Razorwind Shores", model3D = 148925, title = "Roz Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x=52.4, y=54.3, mapID = 2351, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true   }
+DVD.npcs[277026] = {zone = "Ironforge", model3D = 148931, title = "T.J. Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x = 34.5, y = 69.0, mapID = 87, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true  }
+DVD.npcs[277030] = {zone = "Orgrimmar", model3D = 148926, title = "Max Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x = 52.2, y = 77.8, mapID = 85, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true   }
+
+
+
+
+
+DVD.npcs[275126] = { zone = "Postmasters office", model3D = 148124, title = "Sellemental", expansion = 7, zoneGroup = "Dalaran", faction = "neutral", x=38.5, y=41.6, mapID = 627, note = "Find the Lost mail to even access this vendor", minBuild = 120107}
+DVD.npcs[248599] = {zone = "Quillgrave", model3D = 131642, title = "Nib", expansion = 12, zoneGroup = "Quillgrave", faction = "neutral", noWaypoint = true, note = "Talebound Shop - addons do not run in Talebound, track in Midnight", minBuild = 120107}
+
+
 end
+
 -------------------------------------------------
 -- QUESTS
 -------------------------------------------------
@@ -688,6 +704,8 @@ DVD.quests = {
         { id = 78999, questName = "Heart of a Hero", type = "quest", itemID = 253021, model3D = 4896177, title = "Freywold Bench", expansion = 11, faction = "neutral" },
         { id = 78759, questName = "To Wake a Giant", type = "quest", itemID = 253166, model3D = 4906199, title = "Freywold Fountain", expansion = 11, faction = "neutral" },
         { id = 79703, questName = "Hope, An Anomaly", type = "quest", itemID = 253035, model3D = 4896174, title = "Freywold Seat", expansion = 11, faction = "neutral"  },
+		{ id = 95305, questName = "Synthesis Scrap", type = "quest", itemID = 281399, model3D = 4323823, title = "Ancient Uldaman Tome", expansion = 11, faction = "neutral"  },
+		{ id = 95307, questName = "Worldcore Revealed", type = "quest", itemID = 281401, model3D = 4609992, title = "Broken Uldaman Statue", expansion = 11, faction = "neutral"  },
 		}
     },
 { 
@@ -954,6 +972,7 @@ DVD.quests = {
 		quests =	{
         { id = 67063, questName = "10,000 Years of Roasting", type = "quest", itemID = 247223, model3D = 7109344, title = "Roast Riverbeast Platter", expansion = 10, faction = "neutral" },
 		{ id = 66001, questName = "A Last Hope", type = "quest", itemID = 246863, model3D = 4298559, title = "Open Tome of the Dragon's Dedication", expansion = 10, faction = "neutral" },
+		{ id = 66108, questName = "A Sledgehammer of a Solution", type = "quest", itemID = 284594, model3D = 4335918, title = "Windyfin Screaming Totem", expansion = 10, faction = "neutral" },
 		}
     },
 { 
@@ -975,6 +994,7 @@ DVD.quests = {
 		quests =	{
         { id = 28244, questName = "Eye Spy", type = "quest", itemID = 246427, model3D = 391448, title = "Dilapidated Wildhammer Well", expansion = 4, faction = "alliance"},
         { id = 28655, questName = "Wild, Wild, Wildhammer Wedding", type = "quest", itemID = 246428, model3D = 392127, title = "Overgrown Wildhammer Fountain", expansion = 4, faction = "alliance"},
+		{ id = { 27503, 27502 }, questName = "Up to the Citadel", type = "quest", itemID = 285091, model3D = 305633, title = "Twilight Citadel Lamppost", expansion = 4, faction = "neutral" },
 		}
     },
 { 
@@ -1075,6 +1095,7 @@ DVD.quests = {
 		}
     },
 }
+
 -------------------------------------------------
 -- PROFESSIONS
 -------------------------------------------------
@@ -1315,6 +1336,7 @@ DVD.professions = {
 { id = 247918, expansion = 7, model3D = 1368700, spell = 1260719, skill = "Legion Inscription", skillNeeded = 80, reagents = {{id = 251767, amount = 28}, {id = 129034, amount = 20}, {id = 129032, amount = 10}, {id = 124461, amount = 5}, {id = 127004, amount = 3}, {id = 129100, amount = 5}} },
 { id = 247925, expansion = 7, model3D = 1445014, spell = 1260730, skill = "Legion Inscription", skillNeeded = 80, reagents = {{id = 251767, amount = 20}, {id = 129034, amount = 20}, {id = 124461, amount = 12}} }, 
 { id = 245396, expansion = 7, model3D = 6749303, spell = 1260737, skill = "Legion Inscription", skillNeeded = 80, reagents = {{id = 251767, amount = 30}, {id = 129034, amount = 25}, {id = 127004, amount = 6}, {id = 124461, amount = 15}, {id = 129032, amount = 10}} }, 
+{ id = 284644, expansion = 7, model3D = 1400993, spell = 1317428, skill = "Legion Inscription", skillNeeded = 85, reagents = {{id = 251767, amount = 10}, {id = 129034, amount = 5}, {id = 127037, amount = 5}, {id = 123918, amount = 1}, {id = 129032, amount = 15}} }, 
 { id = 245534, expansion = 6, model3D = 6711645, spell = 1261032, skill = "Warlords of Draenor Inscription", skillNeeded = 80, reagents = {{id = 251766, amount = 25}, {id = 109119, amount = 20}, {id = 118472, amount = 10}, {id = 113261, amount = 6}} }, 
 { id = 244319, expansion = 6, model3D = 987255, spell = 1261045, skill = "Warlords of Draenor Inscription", skillNeeded = 80, reagents = {{id = 251766, amount = 8}, {id = 109118, amount = 12}, {id = 114931, amount = 10}, {id = 113263, amount = 6}} }, 
 { id = 244317, expansion = 6, model3D = 986851, spell = 1261066, skill = "Warlords of Draenor Inscription", skillNeeded = 0, reagents = {{id = 251766, amount = 6}, {id = 109118, amount = 8}, {id = 114931, amount = 6}, {id = 113263, amount = 4}} },
@@ -1559,12 +1581,15 @@ do -- Eversong Woods Events
 DVD.bossdrops[243106] = { name = "Gemmed Eversong Lantern", zone = "Eversong Woods", bossevent = "Triple-Locked Safebox", model3D = 4381789, mapID = 2395, expansion = 12, group = "Eversong Woods Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
 DVD.bossdrops[245282] = { name = "Silvermoon Library Bookcase", zone = "Eversong Woods", bossevent = "Incomplete Book of Sonnets", model3D = 4478904, mapID = 2393, expansion = 12, group = "Eversong Woods Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
 DVD.bossdrops[251912] = { name = "Goldenmist Grapes", zone = "Eversong Woods", bossevent = "Stone Vat", model3D = 6051298, mapID = 2395, expansion = 12, group = "Eversong Woods Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
+DVD.bossdrops[262616] = { name = "Lively Songwriter's Quill", zone = "Eversong Woods", bossevent = "Forgotten Ink and Quill", model3D = 6935640, mapID = 2395, expansion = 12, group = "Eversong Woods Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
 DVD.bossdrops[263211] = { name = "Gilded Eversong Cup", zone = "Eversong Woods", bossevent = "Gift of the Phoenix", model3D = 6025940, mapID = 2395, expansion = 12, group = "Eversong Woods Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
 end
 
 do -- Harandar Dungeons
 DVD.bossdrops[253451] = { name = "Veilroot Fountain", zone = "The Binding Vale, Harandar", bossencounter = 2772, model3D = 6839738, mapID = 2500, expansion = 12, group = "Harandar Dungeons", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
 end
+
+DVD.bossdrops[246416] = { name = "Waterlogged Haranir Pigment Bowl", zone = "Harandar", bossevent = "Reliquary's Lost Paint Supplies", model3D = 6326882, mapID = 2413, expansion = 12, group = "Harandar Events", note = "|cffFFD700Right-click to pin locations on the map|r" }
 
 do -- Harandar Raids
 DVD.bossdrops[247235] = { name = "Luminous Rotshroom", zone = "Sporefall, Harandar", bossencounter = 2711, model3D = 6225707, mapID = 2427, expansion = 12, group = "Harandar Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
@@ -1699,7 +1724,7 @@ DVD.bossdrops[279122] = { name = "Venom-Fanged Font", zone = "The Venomous Abyss
 DVD.bossdrops[279131] = { name = "Pillar of the Coiled Isle", zone = "The Venomous Abyss", bossencounter = 2883, model3D = 7277190, mapID = 2610, expansion = 12, group = "The Coiled Isle Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
 DVD.bossdrops[244343] = { name = "Vessel of the Howling Ossuary", zone = "The Venomous Abyss", bossencounter = 2871, model3D = 6870560, mapID = 2609, expansion = 12, group = "The Coiled Isle Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
 DVD.bossdrops[264716] = { name = "Hexed Tomb Brazier", zone = "The Venomous Abyss", bossencounter = 2874, model3D = 6153828, mapID = 2608, expansion = 12, group = "The Coiled Isle Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
-DVD.bossdrops[281213] = { name = "Kith'ix's Seal", zone = "The Unbinding of Kith'ix", bossencounter = 3513, model3D = 7949197, mapID = 2669, expansion = 12, group = "The Coiled Isle Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
+DVD.bossdrops[281213] = { name = "Kith'ix's Seal", zone = "The Unbinding of Kith'ix", bossencounter = 2896, model3D = 7949197, mapID = 2669, expansion = 12, group = "The Coiled Isle Raids", note = "|cffFFD700Right-click to open the Dungeon Journal map|r" }
 end
 
 do -- The Coiled Isles Rares
@@ -1747,10 +1772,10 @@ end
 -------------------------------------------------
 -- 12.1.7 Drops
 -------------------------------------------------
-if (select(4, GetBuildInfo()) or 0) >= 120107 then
 DVD.bossdrops[285096] = { name = "Azure Mage Hunter's Rune Circle", zone = "The Nexus", bossencounter = 621, model3D = 8353887, mapID = 129, expansion = 3, group = "Northrend Dungeons", note = "|cffFFD700Right-click to open the Dungeon Journal map|r"  }
 DVD.bossdrops[284605] = { name = "Wardens' Pool of Judgment", zone = "Vault of  Wardens", bossencounter = 1470, model3D = 1310776, mapID = 712, expansion = 7, group = "Broken Isles Dungeons", note = "|cffFFD700Right-click to open the Dungeon Journal map|r"  }
-end
+DVD.bossdrops[288769] = { name = "Greatfeather Pepe", zone = "Ironforge / Orgrimmar", bossevent = "Greatfeather Pepe", model3D = 3209343, expansion = 12, group = "Winter Veil Events", note = "Click Greatfeather Pepe on the Smokywood Pastures cart — he sits on the cart in Ironforge and Orgrimmar during Winter Veil.\n\n|cffFFD700Right-click to pin locations on the map|r" }
+
 -------------------------------------------------
 -- ACHIEVEMENTS
 -------------------------------------------------
@@ -1838,6 +1863,11 @@ DVD.achievements = {
   {
     name = "Expansion Features", --103
     achievements = {
+        --[[Lorewalking]] { id = 63691, type = "achievement", itemID = 281626, model3D = 985168, title = "Tale of the First Warchief", faction = "neutral" },
+        --[[Lorewalking]] { id = 63710, type = "achievement", itemID = 283475, model3D = 4288162, title = "A Brief History of the Titans", faction = "neutral" },
+        --[[Lorewalking]] { id = 63712, type = "achievement", itemID = 283453, model3D = 1852972, title = "Tome of the Sea", faction = "neutral" },
+        --[[Lorewalking]] { id = 63604, type = "achievement", itemID = 283463, model3D = 983860, title = "Origin of the Silver Hand", faction = "neutral" },
+		
       { id = 19458, type = "achievement", itemID = 248124, model3D = 7134811, title = "The Great Hoard", faction = "neutral" },
       { id = 20501, type = "achievement", itemID = 248125, model3D = 7134869, title = "Portal to Damnation", faction = "neutral" },
       { id = 40953, type = "achievement", itemID = 247667, model3D = 1934697, title = "MOTHER's Titanic Brazier", faction = "neutral"  },
@@ -2028,23 +2058,6 @@ DVD.achievements = {
     }
   },  
 }
-if (select(4, GetBuildInfo()) or 0) >= 120107 then
-    local expansionGroup
-    for _, group in ipairs(DVD.achievements or {}) do
-        if group.name == "Expansion Features" then
-            expansionGroup = group
-            break
-        end
-    end
-    if expansionGroup then
-        --[[Lorewalking]] table.insert(expansionGroup.achievements, { id = 63691, type = "achievement", itemID = 281626, model3D = 985168, title = "Tale of the First Warchief", faction = "neutral" })
-        --[[Lorewalking]] table.insert(expansionGroup.achievements, { id = 63710, type = "achievement", itemID = 283475, model3D = 4288162, title = "A Brief History of the Titans", faction = "neutral" })
-        --[[Lorewalking]] table.insert(expansionGroup.achievements, { id = 63712, type = "achievement", itemID = 283453, model3D = 1852972, title = "Tome of the Sea", faction = "neutral" })
-        --[[Lorewalking]] table.insert(expansionGroup.achievements, { id = 63604, type = "achievement", itemID = 283463, model3D = 983860, title = "Origin of the Silver Hand", faction = "neutral" })
-    end
-end
-
-
 
 end)(...);
 
@@ -2094,6 +2107,8 @@ Gallery.ItemDetails[265545] = { source = "promo", promotionType = "Twitch Drop",
 Gallery.ItemDetails[265389] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "PREVIOUS", promotionName = "June 2026 Drop"}
 Gallery.ItemDetails[263303] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "PREVIOUS", promotionName = "September 2026 Drop"}
 Gallery.ItemDetails[263294] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "PREVIOUS", promotionName = "October 2026 Drop"}
+
+Gallery.ItemDetails[263241] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "Active", promotionName = "December 2026 Drop"}
 
 
 -------------------------------------------------
@@ -2239,43 +2254,57 @@ Gallery.ItemDetails[280554] = { source="forever", shopName = "Warcraft Forever"}
 Gallery.ItemDetails[280556] = { source="forever", shopName = "Warcraft Forever"}
 end
 
-Gallery.ItemDetails[285216] = { source="dnd"}
+Gallery.ItemDetails[285216] = { source="expiredcollab"}
 
 
 do--12.1 vendor
 Gallery.ItemDetails[276230] = { note = "Found on the Neighborhood Board if you have the transdimensional whistle toy" }
 end
 end
+-------------------------------------------------
+-- 12.1.7 stuff
+-------------------------------------------------
+do
+Gallery.ItemDetails[288740] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Storyteller's Looking Glass
+Gallery.ItemDetails[288733] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Storyteller's Cursed Looking Glass
+Gallery.ItemDetails[288747] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Sanguine Looking Glass
+Gallery.ItemDetails[288749] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Hexed Looking Glass
+Gallery.ItemDetails[288745] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Eldritch Looking Glass
+Gallery.ItemDetails[288751] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Fae Looking Glass
+Gallery.ItemDetails[287981] = { source = "talebound", price = { currencyID = 3361, amount = 200 }} -- Heartsbane Waxlight
+Gallery.ItemDetails[287900] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Heartsbane Hex Scar
+Gallery.ItemDetails[287902] = { source = "talebound", price = { currencyID = 3361, amount = 200 }} -- Drust-Carved Rune Marker
+Gallery.ItemDetails[287904] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Drust-Carved Rune Pillar
+Gallery.ItemDetails[287906] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Heartsbane Wicker Effigy
+Gallery.ItemDetails[287908] = { source = "talebound", price = { currencyID = 3361, amount = 300 }} -- Tidesage's Left Copper Mascaron
+Gallery.ItemDetails[287910] = { source = "talebound", price = { currencyID = 3361, amount = 300 }} -- Tidesage's Right Copper Mascaron
+Gallery.ItemDetails[287862] = { source = "talebound", price = { currencyID = 3361, amount = 200 }} -- Sealight Sconce
+Gallery.ItemDetails[287913] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Heartsbane Hex Markings
+Gallery.ItemDetails[287915] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Heartsbane Hex Etchings
+Gallery.ItemDetails[287917] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Heartsbane Runestone Ring
+Gallery.ItemDetails[287983] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Heartsbane Hex Catcher
+Gallery.ItemDetails[263884] = { source = "talebound", price = { currencyID = 3361, amount = 1000 }} -- Quillgrave Talebound Shadowtome
+Gallery.ItemDetails[263885] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Quillgrave Arcanist's Alembic
+Gallery.ItemDetails[263886] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Quillgrave Scribe's Gemstation
+Gallery.ItemDetails[269638] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Quillgrave Outfitter's Loom
+Gallery.ItemDetails[263490] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Quillgrave Craftsman's Workmill
+Gallery.ItemDetails[269576] = { source = "talebound", price = { currencyID = 3361, amount = 800 }} -- Quillgrave Storyteller's Lectern
+Gallery.ItemDetails[281596] = { source = "talebound", price = { currencyID = 3361, amount = 500 }} -- Ominous Ritual Wall Scroll
+Gallery.ItemDetails[272134] = { source = "talebound", price = { currencyID = 3361, amount = 200 }} -- Watchman's Iron Torch
 
-if (select(4, GetBuildInfo()) or 0) >= 120107 then
 
-Gallery.ItemDetails[288740] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Storyteller's Looking Glass
-Gallery.ItemDetails[288733] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Storyteller's Cursed Looking Glass
-Gallery.ItemDetails[288747] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Sanguine Looking Glass
-Gallery.ItemDetails[288749] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Hexed Looking Glass
-Gallery.ItemDetails[288745] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Eldritch Looking Glass
-Gallery.ItemDetails[288751] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Fae Looking Glass
-Gallery.ItemDetails[287981] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Waxlight
-Gallery.ItemDetails[287900] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Hex Scar
-Gallery.ItemDetails[287902] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Drust-Carved Rune Marker
-Gallery.ItemDetails[287904] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Drust-Carved Rune Pillar
-Gallery.ItemDetails[287906] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Wicker Effigy
-Gallery.ItemDetails[287908] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Tidesage's Left Copper Mascaron
-Gallery.ItemDetails[287910] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Tidesage's Right Copper Mascaron
-Gallery.ItemDetails[287862] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Sealight Sconce
-Gallery.ItemDetails[287913] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Hex Markings
-Gallery.ItemDetails[287915] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Hex Etchings
-Gallery.ItemDetails[287917] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Runestone Ring
-Gallery.ItemDetails[287983] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Heartsbane Hex Catcher
-Gallery.ItemDetails[263884] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Talebound Shadowtome
-Gallery.ItemDetails[263885] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Arcanist's Alembic
-Gallery.ItemDetails[263886] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Scribe's Gemstation
-Gallery.ItemDetails[269638] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Outfitter's Loom
-Gallery.ItemDetails[263490] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Craftsman's Workmill
-Gallery.ItemDetails[269576] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Quillgrave Storyteller's Lectern
-Gallery.ItemDetails[281596] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Ominous Ritual Wall Scroll
-Gallery.ItemDetails[272134] = { source = "talebound", price = { currencyID = 3361, amount = 20 }} -- Watchman's Iron Torch
+Gallery.ItemDetails[284594] = { questID = 66108, questName = "A Sledgehammer of a Solution"}
+Gallery.ItemDetails[284652] = { questID = 41689, questName = "Cleansing the Mother Tree"} -- Dreamgrove Statue of Regrowth
+Gallery.ItemDetails[284650] = { questID = 40838, questName = "The Dark Riders"} -- Dreamgrove Statue of Balance
+Gallery.ItemDetails[284646] = { questID = 40647, questName = "When Dreams Become Nightmares"} -- Dreamgrove Statue of Tenacity
+Gallery.ItemDetails[284648] = { questID = 42430, questName = "The Fangs of Ashamane"} -- Dreamgrove Statue of Ferocity
+
+
+Gallery.ItemDetails[285091] = { questID = 27503, questIDs = { 27503, 27502 }, questName = "Up to the Citadel", note = "Alliance/Horde versions both unlock this decor."}
+
+Gallery.ItemDetails[284644] = { professionText = "Legion Inscription (85)",  recipeName = "Arcanist's Research Board", source = "Inscription"}
 end
+
 -------------------------------------------------
 -- Achievements
 -------------------------------------------------	
@@ -2794,6 +2823,7 @@ do--Isle of Dorn"] = {
 	Gallery.ItemDetails[258267] = { questID = 79565, questName = "Janky Candles" }
 	Gallery.ItemDetails[253035] = { questID = 79703, questName = "Hope, An Anomaly" }
 	Gallery.ItemDetails[253034] = { questID = 82895, questName = "The Weight of Duty" }
+	Gallery.ItemDetails[253038] = { questID = 82895, questName = "The Weight of Duty" }
 end
 
 do--K'aresh"] = {
@@ -2971,6 +3001,7 @@ end
 do--The Waking Shores"] = {
 	Gallery.ItemDetails[246863] = { questID = 66001, questName = "A Last Hope"}
 	Gallery.ItemDetails[247223] = { questID = 67063, questName = "10,000 Years of Roasting"}
+	
 end
 
 do--Tiragarde Sound"] = {
@@ -3117,7 +3148,7 @@ end
 
 do --Profession Stuff
 
-do --Cooking 11 , source = "Cooking"
+do --Cooking 11 , 
 -- Profession: Pandaria Cooking (60)
 Gallery.ItemDetails[247220] = { professionText = "Pandaria Cooking (60)",  recipeName = "Mushan Dumpling Stack", source = "Cooking"}
 -- Profession: Draenor Cooking (80)
@@ -3147,7 +3178,7 @@ Gallery.ItemDetails[246597] = { professionText = "Junkyard Tinkering",  recipeNa
 Gallery.ItemDetails[246606] = { professionText = "Junkyard Tinkering",  recipeName = "Mechagon Armory Rack", source = "Junkyard Tinkering"}
 end
 
-do --Jewelcrafting 32 , source = "Jewelcrafting"
+do --Jewelcrafting 35 , 
 -- Profession: Classic Jewelcrafting (240) , source = ""
 Gallery.ItemDetails[246413] = { professionText = "Classic Jewelcrafting (240)",  recipeName = "Blackrock Lamppost", source = "Jewelcrafting"}
 Gallery.ItemDetails[246488] = { professionText = "Classic Jewelcrafting (240)",  recipeName = "Ironforge Chandelier", source = "Jewelcrafting"}
@@ -3199,7 +3230,7 @@ Gallery.ItemDetails[279343] = { professionText = "Midnight Jewelcrafting (80)", 
 Gallery.ItemDetails[280762] = { professionText = "Midnight Jewelcrafting (80)",  recipeName = "Roaring Amani Garnet", source = "Jewelcrafting"}
 end
 
-do --Inscription 79  , source = "Inscription"
+do --Inscription 82  , 
 -- Profession: Classic Inscription (240)
 Gallery.ItemDetails[245502] = { professionText = "Classic Inscription (240)",  recipeName = "Brill Coffin", source = "Inscription"}
 Gallery.ItemDetails[245503] = { professionText = "Classic Inscription (240)",  recipeName = "Brill Coffin Lid", source = "Inscription"}
@@ -3289,9 +3320,7 @@ Gallery.ItemDetails[262790] = { professionText = "Midnight Inscription (50)",  r
 Gallery.ItemDetails[263034] = { professionText = "Midnight Inscription (50)",  recipeName = "Magnificent Towering Bookcase", source = "Inscription"}
 Gallery.ItemDetails[280752] = { professionText = "Midnight Inscription (50)",  recipeName = "Cursed Gaze of Ula'tek Mural", source = "Inscription"}
 Gallery.ItemDetails[280757] = { professionText = "Midnight Inscription (50)",  recipeName = "Chiseled Amani Tablet", source = "Inscription"}
-end
 
-do--Inscription , source = "Inscription"
 Gallery.ItemDetails[283321] = { professionText = "Battle for Azeroth Inscription (140)", recipeName = "Closed Vulpera Scroll", source = "Inscription"}
 Gallery.ItemDetails[283301] = { professionText = "Shadowlands Inscription (80)", recipeName = "Fae Moonbough Scroll", source = "Inscription"}
 Gallery.ItemDetails[284504] = { professionText = "Shadowlands Inscription (80)", recipeName = "Levitating Lich Library", source = "Inscription"}
@@ -3299,7 +3328,7 @@ Gallery.ItemDetails[282132] = { professionText = "Legion Inscription (85)", reci
 Gallery.ItemDetails[282190] = { professionText = "Midnight Inscription (50)", recipeName = "Apple Bobbing Bucket", source = "Inscription"}
 end
 
-do --Engineering  34 , source = "Engineering"
+do --Engineering  37 , source = "Engineering"
 -- Profession: Classic Engineering (240)
 Gallery.ItemDetails[246410] = { professionText = "Classic Engineering (240)",  recipeName = "Dark Iron Table Saw", source = "Engineering"}
 Gallery.ItemDetails[246700] = { professionText = "Classic Engineering (240)",  recipeName = "Gnomish Steam-Powered Bed", source = "Engineering"}
@@ -3408,7 +3437,7 @@ Gallery.ItemDetails[262450] = { professionText = "Midnight Enchanting (80)",  re
 Gallery.ItemDetails[262455] = { professionText = "Midnight Enchanting (80)",  recipeName = "Font of Gleaming Water", source = "Enchanting"}
 end
 
-do --Blacksmithing 33 , source = "Blacksmithing"
+do --Blacksmithing 36 , source = "Blacksmithing"
 -- Profession: Classic Blacksmithing (240)
 Gallery.ItemDetails[246111] = { professionText = "Classic Blacksmithing (240)",  recipeName = "Shadowforge Sconce", source = "Blacksmithing"}
 Gallery.ItemDetails[246489] = { professionText = "Classic Blacksmithing (240)",  recipeName = "Steel Ironforge Emblem", source = "Blacksmithing"}
@@ -3462,7 +3491,7 @@ Gallery.ItemDetails[275305] = { professionText = "Midnight Blacksmithing",  reci
 Gallery.ItemDetails[279329] = { professionText = "Midnight Blacksmithing",  recipeName = "Amani Forgemaster's Rack", source = "Blacksmithing"}
 end
 
-do --Alchemy 32 , source = "Alchemy"
+do --Alchemy 33 , source = "Alchemy"
 -- Profession: Classic Alchemy (240)
 Gallery.ItemDetails[257041] = { professionText = "Classic Alchemy (240)",  recipeName = "Stoppered Black Potion", source = "Alchemy"}
 Gallery.ItemDetails[257100] = { professionText = "Classic Alchemy (240)",  recipeName = "Apothecary's Worktable", source = "Alchemy"}
@@ -3511,7 +3540,7 @@ Gallery.ItemDetails[262356] = { professionText = "Midnight Alchemy (10)",  recip
 Gallery.ItemDetails[279359] = { professionText = "Midnight Alchemy (50)",  recipeName = "Ersatz Venom Splatter", source = "Alchemy"}
 end
 
-do --Leatherworking 33, source = "Leatherworking"
+do --Leatherworking 36, source = "Leatherworking"
 -- Profession: Classic Leatherworking (240)
 Gallery.ItemDetails[242948] = { professionText = "Classic Leatherworking (240)",  recipeName = "Loch Modan Bearskin Rug", source = "Leatherworking"}
 Gallery.ItemDetails[257725] = { professionText = "Classic Leatherworking (240)",  recipeName = "Camp Narache Rug", source = "Leatherworking"}
@@ -3563,7 +3592,7 @@ Gallery.ItemDetails[279346] = { professionText = "Midnight Leatherworking (80)",
 Gallery.ItemDetails[279348] = { professionText = "Midnight Leatherworking (80)",  recipeName = "Mounted Moby", source = "Leatherworking"}
 end
 
-do --Tailoring 37, source = "Tailoring"
+do --Tailoring 39, source = "Tailoring"
 -- Profession: Classic Tailoring (240)
 Gallery.ItemDetails[243336] = { professionText = "Classic Tailoring (240)",  recipeName = "Elder Rise Rug", source = "Tailoring"}
 Gallery.ItemDetails[246685] = { professionText = "Classic Tailoring (240)",  recipeName = "Dwarven District Banner", source = "Tailoring"}
@@ -3609,9 +3638,7 @@ Gallery.ItemDetails[262599] = { professionText = "Midnight Tailoring (50)",  rec
 Gallery.ItemDetails[262611] = { professionText = "Midnight Tailoring (50)",  recipeName = "Voidstrider Saddlebag", source = "Tailoring"}
 Gallery.ItemDetails[279350] = { professionText = "Midnight Tailoring (50)",  recipeName = "Twilight's Blade Bedroll", source = "Tailoring"}
 Gallery.ItemDetails[279353] = { professionText = "Midnight Tailoring (50)",  recipeName = "Tortollan Slingsack", source = "Tailoring"}
-end
 
-do--Tailoring , source = "Tailoring"
 Gallery.ItemDetails[282158] = { professionText = "Legion Tailoring (85)", recipeName = "Decorative Lightweave Bolt", source = "Tailoring"}
 Gallery.ItemDetails[283299] = { professionText = "Battle for Azeroth Tailoring (140)", recipeName = "Nomad's Round Cushion", source = "Tailoring"}
 Gallery.ItemDetails[284244] = { professionText = "Dragon Isles Tailoring (50)", recipeName = "Lillistrasza's Lucky Duck Plushie", source = "Tailoring"}
@@ -3620,7 +3647,6 @@ Gallery.ItemDetails[284238] = { professionText = "Draenor Tailoring", recipeName
 Gallery.ItemDetails[282184] = { professionText = "Midnight Tailoring (50)", recipeName = "Spidery Witch Hat", source = "Tailoring"}
 end
 end
-
 -------------------------------------------------
 -- Drops, Treasures, Bosses, Events
 -------------------------------------------------
@@ -3775,6 +3801,7 @@ end
 -- ------------------------------------------------------------
 -- 12.1.7 Drops
 -- ------------------------------------------------------------
+Gallery.ItemDetails[288769] = { dropName = "Greatfeather Pepe" }
 Gallery.ItemDetails[284605] = { dropName = "Cordana Felsong" } -- Wardens' Pool of Judgment
 Gallery.ItemDetails[285096] = { dropName = "Keristraza" } -- Azure Mage Hunter's Rune Circle
 end
@@ -3801,188 +3828,442 @@ local Gallery = DVD
 
 Gallery.VendorDetails = Gallery.VendorDetails or {}
 
+if (select(4, GetBuildInfo()) or 0) >= 120107 then
 
-do--Telemancer Astrandis
-Gallery.VendorDetails[244349] = { [242399] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[264486] = { [242399] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }} 
-Gallery.VendorDetails[284357] = { [242399] = { price = { currencyID = 3316, amount = 600 }, displayZone = "Silvermoon City" }}  
-
-Gallery.VendorDetails[263994] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[263995] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[263996] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[264007] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[264008] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[264170] = { [242399] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[264175] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265033] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[267207] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272360] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265386] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+do -- 🏪 VENDOR NPC: 50382 (Brundall Chiselgut Alliance) 50375 (Kuldar Steeltooth Horde)
+Gallery.VendorDetails[285091] = {
+[50382] = { priceText = "300 ", displayZone = "Highbank" },
+[50375] = { priceText = "300 ", displayZone = "Dragonmaw Port" },}
 end
 
-do--Naleidea Rivergleam
-Gallery.VendorDetails[244346] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
-Gallery.VendorDetails[252043] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}  
-Gallery.VendorDetails[264485] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}   
-Gallery.VendorDetails[264719] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
-Gallery.VendorDetails[284353] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}   
-Gallery.VendorDetails[284355] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}    
-Gallery.VendorDetails[284362] = { [242398] = { price = { currencyID = 2803, amount = 1000 }, displayZone = "Silvermoon City" }}    
-Gallery.VendorDetails[244348] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
-
-Gallery.VendorDetails[246779] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[250770] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[275853] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[275857] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
+do -- 🏪 VENDOR NPC: 77354 (Ayada the White Alliance)
+Gallery.VendorDetails[284602] = { [77354] = { price = { { itemID = 119293, amount = 3 } }, displayZone = "Lunarfall" }} -- Ayada's Candillusions
+Gallery.VendorDetails[285174] = { [77354] = { price = { { itemID = 119293, amount = 3 } }, displayZone = "Lunarfall" }} -- Ayada's Enchanted Worktable
 end
 
-do--Rasil Fireborne
-Gallery.VendorDetails[284264] = { [112716] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dalaran" }}  
- end
- 
-do--Halloween items
-Gallery.VendorDetails[282086] = { 
-[271604] = { priceText = "250" , displayZone = "Founders Point" },
-[271366] = { priceText = "250" , displayZone = "Razorwind Shores" },} -- W (Buckled Witch Hat) 
-Gallery.VendorDetails[282081] = { 
-[271604] = { priceText = "500" , displayZone = "Founders Point" },
-[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Candlelit Smiling Jack-o'-Lantern) "
-Gallery.VendorDetails[282098] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Elaborate Heartsbane Doom Catcher)
-Gallery.VendorDetails[282072] = {
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Enchanted Hallow's End Candle) 
-Gallery.VendorDetails[282090] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Eternally Powered Glowskull) 
-Gallery.VendorDetails[282075] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Heartsbane Candle) 
-Gallery.VendorDetails[282051] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Simple Hallow's End Candle) 
-Gallery.VendorDetails[282077] = { 
-[271604] = { priceText = "500" , displayZone = "Founders Point" },
-[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Spooky Scarecrow) 
-Gallery.VendorDetails[282083] = { 
-[271604] = { priceText = "500" , displayZone = "Founders Point" },
-[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Unlit Smiling Jack-o'-Lantern) 
-Gallery.VendorDetails[282092] = { 
-[271604] = { priceText = "500" , displayZone = "Founders Point" },
-[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Heartsbane Ritual Markings) 
-Gallery.VendorDetails[282095] = { 
-[271604] = { priceText = "500" , displayZone = "Founders Point" },
-[271366] = { priceText = "500" , displayZone = "Razorwind Shores" },} -- W (Ominous Heartsbane Banner) 
+do -- 🏪 VENDOR NPC: 98690 (Auzin)
+Gallery.VendorDetails[287656] = {[98690] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Argent Crusade Command Tent
+Gallery.VendorDetails[287667] = {[98690] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Tuskarr Carved Anvil
+Gallery.VendorDetails[287669] = {[98690] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Argent Crusade Field Tent
+Gallery.VendorDetails[287681] = {[98690] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Dalaran" }} -- Replica Stone Elder
+end
 
-Gallery.VendorDetails[282100] = { 
+do -- 🏪 VENDOR NPC: 188625 (Lorena Belle) 188623 (Samia Inkling)
+Gallery.VendorDetails[284614] = { 
+[188623] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores" },
+[188625] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores" },}
+end
+
+do -- 🏪 VENDOR NPC: 191954 (Kskeiton )
+Gallery.VendorDetails[284594] = { [191954] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores" }}
+end
+
+do -- 🏪 VENDOR NPC: 223884 (Bobadormu)
+Gallery.VendorDetails[287649] = {[223884] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Dalaran" }} -- Scarlet Crusade Cannon
+Gallery.VendorDetails[287652] = {[223884] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Scarlet Crusader's Shield
+Gallery.VendorDetails[287662] = {[223884] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Scarlet Crusade Banner
+Gallery.VendorDetails[287665] = {[223884] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Scarlet Cathedral Altar
+end
+
+do-- 🏪 VENDOR NPC 101759 Kiatke
+Gallery.VendorDetails[287688] = {[101759] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Dalaran" }} -- Ammun'ari Ram Statue
+Gallery.VendorDetails[287690] = {[101759] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Rajh'ari Falcon Statue
+Gallery.VendorDetails[287699] = {[101759] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Anub'ari Jackal Statue
+Gallery.VendorDetails[287701] = {[101759] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Ramkahen Pyramid Fountain
+end
+
+do -- 🏪 VENDOR NPC:239840 Churbro
+Gallery.VendorDetails[287720] = {[239840] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Azsh'ari Treasure Chest
+Gallery.VendorDetails[287739] = {[239840] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Coralvine Nazjatari Lamppost
+Gallery.VendorDetails[287736] = {[239840] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Dalaran" }} -- Eternal Palace Library Pillar
+Gallery.VendorDetails[287734] = {[239840] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Dalaran" }} -- Eternal Palace Serving Platter
+end
+
+do -- 🏪 VENDOR NPC 98685 Cupri
+Gallery.VendorDetails[287674] = {[98685] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Shattrath City" }}-- Romulo and Julianne Backdrop
+Gallery.VendorDetails[287676] = {[98685] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Shattrath City" }}-- Red Riding Hood Backdrop
+Gallery.VendorDetails[287679] = {[98685] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Shattrath City" }} -- Dorothee's Journey Backdrop
+Gallery.VendorDetails[287672] = {[98685] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Shattrath City" }}-- Karazhan Library Stacks
+end
+
+do-- 🏪 VENDOR NPC 118828 Mistweaver Xia
+Gallery.VendorDetails[287705] = {[118828] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Timeless Isle" }} -- Pearlfin Fisher's Font
+Gallery.VendorDetails[287711] = {[118828] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Timeless Isle" }} -- Pearlfin Bubble Lampvine
+Gallery.VendorDetails[287709] = {[118828] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Timeless Isle" }} -- Jinyu Mail Post
+Gallery.VendorDetails[287707] = {[118828] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Timeless Isle" }} -- Jinyu Lotus Fountain
+end
+
+do-- 🏪 VENDOR NPC: 252687 Collector Ta'steld
+Gallery.VendorDetails[287747] = {[252687] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Oribos" }} -- Anima-Infused Venthyr Lampost
+Gallery.VendorDetails[287745] = {[252687] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Oribos" }} -- Runed Night Fae Font
+Gallery.VendorDetails[287743] = {[252687] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Oribos" }} -- Maldraxxian Necrolord Arch
+Gallery.VendorDetails[287741] = {[252687] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Oribos" }} -- Kyrian Aspirant's Training Dummy
+end
+
+do-- 🏪 VENDOR NPC 255019 Xydan
+Gallery.VendorDetails[287724] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Decorative Bronze Dragon Egg
+Gallery.VendorDetails[287726] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Decorative Black Dragon Egg
+Gallery.VendorDetails[287728] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Decorative Green Dragon Egg
+Gallery.VendorDetails[287730] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Decorative Red Dragon Egg
+Gallery.VendorDetails[287732] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Decorative Blue Dragon Egg
+Gallery.VendorDetails[287722] = {[255019] = { price = { currencyID = 1166, amount = 60 }, displayZone = "Valdrakken" }} -- Valdrakken Dragon Egg Cradle
+Gallery.VendorDetails[287751] = {[255019] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Valdrakken" }} -- Gardens of Unity Glass Arch
+Gallery.VendorDetails[287749] = {[255019] = { price = { currencyID = 1166, amount = 150 }, displayZone = "Valdrakken" }} -- Valdrakken Walkway Arch
+end
+
+do -- 🏪 Vendor Torm Swindel 255943 and Zin'Jin 255949
+Gallery.VendorDetails[288021] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288023] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288025] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288027] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288029] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288031] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288033] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288035] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288037] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[288039] = {
+    [255949] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores" },
+	[255943] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Founder's Point" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 257332 (Devin Slatesmith Alliance) 257257 (Merki Horde)
+Gallery.VendorDetails[287521] = {
+[257332] = { priceText = "75 ", displayZone = "Founders Point" },
+[257257] = { priceText = "75 ", displayZone = "Razorwind" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 231405 (Boatswain Hardee)
+Gallery.VendorDetails[284630] = { [231405] = { price = { currencyID = 2815, amount = 150 }, displayZone = "The Cartels of Undermine"}}
+Gallery.VendorDetails[284632] = { [231405] = { price = { currencyID = 2815, amount = 100 }, displayZone = "The Cartels of Undermine"}}
+end
+
+do -- 🏪 VENDOR NPC: 255298 (Jehzar Starfall Horde) 255216 (Balen Starfinder Alliance)
+Gallery.VendorDetails[287524] = {
+[255216] = { priceText = "50 ", displayZone = "Founder's Point" },
+[255298] = { priceText = "50 ", displayZone = "Razorwind Shores" },}
+end
+
+do -- 🏪 VENDOR NPC: 276134 (Ayan'wu Horde)
+Gallery.VendorDetails[269526] = { [276134] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Zuldazar" }} -- Zuldazar Palm Sprout
+Gallery.VendorDetails[269527] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Mature Zuldazar Palm
+Gallery.VendorDetails[269528] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Growing Zuldazar Palm
+Gallery.VendorDetails[286367] = { [276134] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Zuldazar" }}-- Zuldazar Pitcher Plant
+Gallery.VendorDetails[286369] = { [276134] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Zuldazar" }} -- Zuldazar Trapper Plant
+Gallery.VendorDetails[286371] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }}-- Loa-Blessed Fan Palm
+Gallery.VendorDetails[286373] = { [276134] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Zuldazar" }} -- Zuldazar Bursting Blossom
+Gallery.VendorDetails[286375] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Zuldazar Ambush Vine
+Gallery.VendorDetails[286377] = { [276134] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Zuldazar" }} -- Zuldazar Banner Ivy
+Gallery.VendorDetails[286379] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Spiraling Zuldazar Rootvine
+Gallery.VendorDetails[286381] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Grasping Zuldazar Rootvine
+Gallery.VendorDetails[286383] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Zanchuli Wall Moss
+Gallery.VendorDetails[286388] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Flowering Zuldazar Palm
+Gallery.VendorDetails[286390] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Palm of Pa'ku
+Gallery.VendorDetails[286392] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Zuldazar Crestbloom
+Gallery.VendorDetails[286394] = { [276134] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }} -- Zuldazar Thorncrown Tree
+Gallery.VendorDetails[286396] = { [276134] = { price = { currencyID = 1560, amount = 25 }, displayZone = "Zuldazar" }} -- Zuldazar Groundbloom Assortment
+end
+
+do -- 🏪 VENDOR NPC: 62088 (Lali the Assistant)
+Gallery.VendorDetails[283475] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
+Gallery.VendorDetails[283453] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
+Gallery.VendorDetails[281626] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
+Gallery.VendorDetails[283463] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
+end
+
+do -- 🏪 VENDOR NPC: 96483 Jepetto Joybuzz
+Gallery.VendorDetails[284860] = { [96483] = { price = { currencyID = 1220, amount = 350 }, displayZone = "Dalaran" }}
+end
+
+do -- 🏪 VENDOR NPC: 271604 (Holly Twinklebright Alliance) 271366 (Jolli Maxiboom Horde)
+Gallery.VendorDetails[288014] = { 
+[271604] = { priceText = "200" , displayZone = "Founders Point" },
+[271366] = { priceText = "200" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[288003] = { 
+[271604] = { priceText = "200" , displayZone = "Founders Point" },
+[271366] = { priceText = "200" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[287995] = { 
 [271604] = { priceText = "100" , displayZone = "Founders Point" },
 [271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
 }
---World Vendors
-Gallery.VendorDetails[282192] = { 
-[273402] = { price = { currencyID = 33226, amount = 20 }},
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273472] = { price = { currencyID = 33226, amount = 20 }},
-[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Candlelit Shrieking Jack-o'-Lantern) 
-Gallery.VendorDetails[282194] = { 
-[273402] = { price = { currencyID = 33226, amount = 20 }},
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273472] = { price = { currencyID = 33226, amount = 20 }},
-[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Candlelit Ogre Jack-o'-Lantern) 
-Gallery.VendorDetails[282196] = { 
-[273402] = { price = { currencyID = 33226, amount = 20 }},
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273472] = { price = { currencyID = 33226, amount = 20 }},
-[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Filled Candy Bucket) 
-Gallery.VendorDetails[282198] = { 
-[273402] = { price = { currencyID = 33226, amount = 20 }},
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273472] = { price = { currencyID = 33226, amount = 20 }},
-[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Unlit Shrieking Jack-o'-Lantern) 
-Gallery.VendorDetails[282200] = { 
-[273402] = { price = { currencyID = 33226, amount = 20 }},
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273472] = { price = { currencyID = 33226, amount = 20 }},
-[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Unlit Ogre Jack-o'-Lantern) 
-Gallery.VendorDetails[282202] = { 
-[273402] = { price = { currencyID = 33226, amount = 15 }},
-[273403] = { price = { currencyID = 33226, amount = 15 }},
-[273472] = { price = { currencyID = 33226, amount = 15 }},
-[273470] = { price = { currencyID = 33226, amount = 15 }},} -- W (Elaborate Heartsbane Ritual Markings) 
-Gallery.VendorDetails[282204] = { 
-[273402] = { price = { currencyID = 33226, amount = 25 }},
-[273403] = { price = { currencyID = 33226, amount = 25 }},
-[273472] = { price = { currencyID = 33226, amount = 25 }},
-[273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Ominous Heartsbane Shrine) 
-Gallery.VendorDetails[282206] = { 
-[273402] = { price = { currencyID = 33226, amount = 15 }},
-[273403] = { price = { currencyID = 33226, amount = 15 }},
-[273472] = { price = { currencyID = 33226, amount = 15 }},
-[273470] = { price = { currencyID = 33226, amount = 15 }},} -- W (Heartsbane Stone Circle) 
-Gallery.VendorDetails[282208] = { 
-[273402] = { price = { currencyID = 33226, amount = 25 }},
-[273403] = { price = { currencyID = 33226, amount = 25 }},
-[273472] = { price = { currencyID = 33226, amount = 25 }},
-[273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Heartsbane Banner) 
-Gallery.VendorDetails[282213] = { 
-[273402] = { price = { currencyID = 33226, amount = 25 }},
-[273403] = { price = { currencyID = 33226, amount = 25 }},
-[273472] = { price = { currencyID = 33226, amount = 25 }},
-[ 273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Looming Heartsbane Effigy) 
+Gallery.VendorDetails[288019] = { 
+[271604] = { priceText = "200" , displayZone = "Founders Point" },
+[271366] = { priceText = "200" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[265636] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[288005] = { 
+[271604] = { priceText = "200" , displayZone = "Founders Point" },
+[271366] = { priceText = "200" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[287997] = { 
+[271604] = { priceText = "200" , displayZone = "Founders Point" },
+[271366] = { priceText = "200" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[288499] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[287093] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+end
 
+do -- 🏪 VENDOR NPC: 277593 Burlee Jinglepocket (alliance) and 277592 Roz Copperpinch (horde)
+Gallery.VendorDetails[288042] = { 
+[277593] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288044] = { 
+[277593] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288059] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288057] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288055] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288050] = { 
+[277593] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288048] = { 
+[277593] = { price = { currencyID = 264162, amount = 75 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 75 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288046] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288017] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288010] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288012] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288007] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288063] = { 
+[277593] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 10 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[288000] = { 
+[277593] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[265637] = { 
+[277593] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Razorwind Shores"},} 
+Gallery.VendorDetails[265635] = { 
+[277593] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 40 }, displayZone = "Razorwind Shores"},} 
 Gallery.VendorDetails[282289] = { 
-[273403] = { price = { currencyID = 33226, amount = 20 }},
-[273402] = { price = { currencyID = 33226, amount = 20 }},} -- W (Horrific Head of the Horseman) 
+[277593] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Founder's Point"},
+[277592] = { price = { currencyID = 264162, amount = 20 }, displayZone = "Razorwind Shores"},} 
+end
+
+do -- 🏪 VENDOR NPC: 252313 (Caspian Alliance)
+Gallery.VendorDetails[284654] = { [252313] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Stormsong Valley" }}
+end
+
+do -- 🏪 VENDOR NPC: 252969 (Jocenna)
+Gallery.VendorDetails[284642] = { [252969] = { price = { { priceText = "500" }, { currencyID = 1220, amount = 250 } }, displayZone = "Suramar" }}
+Gallery.VendorDetails[284638] = { [252969] = { price = { { priceText = "300" }, { currencyID = 1220, amount = 200 } }, displayZone = "Suramar" }}
+Gallery.VendorDetails[284640] = { [252969] = { price = { { priceText = "700" }, { currencyID = 1220, amount = 300 } }, displayZone = "Suramar" }}
+end
+
+do -- 🏪 VENDOR NPC 188265 Rae'ana
+Gallery.VendorDetails[284620] = {[188265] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 22" } }}
+Gallery.VendorDetails[284624] = {[188265] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 22" } }}
+Gallery.VendorDetails[284618] = {[188265] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 22" } }}
+Gallery.VendorDetails[284616] = {[188265] = { price = { currencyID = 2003, amount = 200 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 22" }}}
+Gallery.VendorDetails[284622] = {[188265] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 22" }}}
+end
+
+do -- 🏪 VENDOR NPC: 59908 Jaluu the Generous
+Gallery.VendorDetails[285166] = { [59908] = { priceText = "1000 ", displayZone = "Vale of Eternal Blossoms" , requirement = { type = "reputation", faction = "The Golden Lotus", rank = "Revered" }}}
+end
+
+do -- 🏪 VENDOR NPC: 252910 (Garnett)
+Gallery.VendorDetails[268727] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+end
+
+do -- 🏪 VENDOR NPC: 231407 (Shredz the Scrapper)
+Gallery.VendorDetails[284634] = { [231407] = { price = { currencyID = 2815, amount = 150 }, displayZone = "The Cartels of Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: 231408 (Lab Assistant Laszly)
+Gallery.VendorDetails[284628] = { [231408] = { price = { currencyID = 2815, amount = 150 }, displayZone = "The Cartels of Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: 76198 Mokarg
+Gallery.VendorDetails[285067] = { [76198] = { price = { { priceText = "200" }, { currencyID = 824, amount = 150 } }, displayZone = "Shadowmoon Valley" }}-- Shadowmoon Clan Felfire Rune
+Gallery.VendorDetails[285069] = { [76198] = { price = { { priceText = "200" }, { currencyID = 824, amount = 150 } }, displayZone = "Shadowmoon Valley" }}-- Shadowmoon Clan Dark Star Rune
+end
+
+do -- 🏪 VENDOR NPC: 231406 (Rocco Razzboom)
+Gallery.VendorDetails[284636] = { [231406] = { price = { currencyID = 2815, amount = 300 }, displayZone = "The Cartels of Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: Skysea Wanderer 98059
+Gallery.VendorDetails[284652] = { [98059] = { price = { currencyID = 1220, amount = 350 }, displayZone = "The Dreamgrove" }}-- Dreamgrove Statue of Regrowth
+Gallery.VendorDetails[284650] = { [98059] = { price = { currencyID = 1220, amount = 350 }, displayZone = "The Dreamgrove" }}-- Dreamgrove Statue of Balance
+Gallery.VendorDetails[284646] = { [98059] = { price = { currencyID = 1220, amount = 350 }, displayZone = "The Dreamgrove" }} -- Dreamgrove Statue of Tenacity
+Gallery.VendorDetails[284648] = { [98059] = { price = { currencyID = 1220, amount = 350 }, displayZone = "The Dreamgrove" }}-- Dreamgrove Statue of Ferocity
+end
 
 
+do -- 🏪 VENDOR NPC: Selemental 275126
+Gallery.VendorDetails[284863] = { [275126] = { price = { { priceText = "500" }, { currencyID = 1220, amount = 200 } }, displayZone = "Dalaran" }}-- Premium Parcel, Postage Paid
+end
 
---Year around Housing Holiday
-Gallery.VendorDetails[248101] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
---[272042] = { priceText = "100" , displayZone = "Durotar" },
---[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
-}
-Gallery.VendorDetails[280335] = { 
-[271604] = { priceText = "100" , displayZone = "Founders Point" },
-[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
---[272042] = { priceText = "100" , displayZone = "Durotar" },
---[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+do -- 🏪 VENDOR NPC: 219318 (Jorid)
+Gallery.VendorDetails[281399] = { [219318] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[281401] = { [219318] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+
+end
+
+end
+
+-- live
+
+do -- 🏪 VENDOR NPC: 49877 (Captain Lancy Revshon Alliance) 955 (Sergeant De Vries Alliance)
+Gallery.VendorDetails[284223] = { 
+[49877] = { priceText = "250 ", displayZone = "Stormwind City" },
+[955] = { priceText = "250 ", displayZone = "Elwynn Forest" },
 }
 end
--- live
+
+do -- 🏪 VENDOR NPC: 1247 (Innkeeper Belm Alliance)
 Gallery.VendorDetails[256330] = { [1247] = { priceText = "800 ", displayZone = "Dun Morogh" }}
+end
+
+do -- 🏪 VENDOR NPC: 1465 (Drac Roughcut Alliance)
 Gallery.VendorDetails[246422] = { [1465] = { priceText = "300 ", displayZone = "Loch Modan" }}
+end
+
+do -- 🏪 VENDOR NPC: 2140 (Edwin Harly Horde)
 Gallery.VendorDetails[257412] = { [2140] = { priceText = "150 ", displayZone = "Silverpine Forest" }}
+end
+
+do -- 🏪 VENDOR NPC: 2483 (Jacquilina Dramet)
+Gallery.VendorDetails[248808] = { [2483] = { priceText = "450 ", displayZone = "Northern Stranglethorn" }}
+end
+
+do -- 🏪 VENDOR NPC: 3178 (Stuart Fleming Alliance)
 Gallery.VendorDetails[257405] = { [3178] = { priceText = "200 ", displayZone = "Wetlands" }}
-Gallery.VendorDetails[258220] = { [25206] = { priceText = "75 ", displayZone = "Borean Tundra" }}
-Gallery.VendorDetails[248622] = { [27391] = { priceText = "500 ", displayZone = "Grizzly Hills" }}
-Gallery.VendorDetails[248807] = { [28038] = { priceText = "500 ", displayZone = "Sholazar Basin" }}
-Gallery.VendorDetails[244777] = { [44337] = { priceText = "1100 ", displayZone = "Blasted Lands" }}
-Gallery.VendorDetails[256903] = { [48258] = { priceText = "75 ", displayZone = "Felwood" }}
-Gallery.VendorDetails[243335] = { [50483] = { priceText = "200 ", displayZone = "Mulgore" }}
-Gallery.VendorDetails[264349] = { [59698] = { priceText = "1000 ", displayZone = "Kun-Lai Summit" }}
-Gallery.VendorDetails[257349] = { [81133] = { price = { currencyID = 824, amount = 300 }, displayZone = "Shadowmoon Valley" }}
+end
 
+do -- 🏪 VENDOR NPC: 13217 (Thanthaldis Snowgleam)
+Gallery.VendorDetails[246424] = { [13217] = { priceText = "1|Hitem:137642 " }}
+end
 
-
-do --Master Smith Burninate
+do -- 🏪 VENDOR NPC: 14624 (Master Smith Burninate)
 Gallery.VendorDetails[245333] = { [14624] = { priceText = "150 ", displayZone = "Searing Gorge" }}
 Gallery.VendorDetails[246409] = { [14624] = { priceText = "700 ", displayZone = "Searing Gorge" }}
 end
 
-do --Provisioner Vredigar
+do -- 🏪 VENDOR NPC: 16528 (Provisioner Vredigar Horde)
 Gallery.VendorDetails[256049] = { [16528] = { priceText = "5000 ", displayZone = "Ghostlands", requirement = { type = "reputation", faction = "Tranquillien", rank = "Exalted" } }}
 Gallery.VendorDetails[257419] = { [16528] = { priceText = "5000 ", displayZone = "Ghostlands", requirement = { type = "reputation", faction = "Tranquillien", rank = "Exalted" } }}
 end
 
-do --Wilkinson
+do -- 🏪 VENDOR NPC: 25206 (Ahlurglgr)
+Gallery.VendorDetails[258220] = { [25206] = { priceText = "75 ", displayZone = "Borean Tundra" }}
+end
+
+do -- 🏪 VENDOR NPC: 27391 (Woodsman Drake Alliance)
+Gallery.VendorDetails[248622] = { [27391] = { priceText = "500 ", displayZone = "Grizzly Hills" }}
+end
+
+do -- 🏪 VENDOR NPC: 28038 (Purser Boulian)
+Gallery.VendorDetails[248807] = { [28038] = { priceText = "500 ", displayZone = "Sholazar Basin" }}
+end
+
+do -- 🏪 VENDOR NPC: 44114 (Wilkinson Alliance)
 Gallery.VendorDetails[245624] = { [44114] = { priceText = "150 ", displayZone = "Duskwood" }}
 Gallery.VendorDetails[256905] = { [44114] = { priceText = "175 ", displayZone = "Duskwood" }}
 end
 
-do --Captain Lancy Revshon
+do -- 🏪 VENDOR NPC: 44337 (Maurice Essman Alliance)
+Gallery.VendorDetails[244777] = { [44337] = { priceText = "1100 ", displayZone = "Blasted Lands" }}
+end
+
+do -- 🏪 VENDOR NPC: 142115 (Fiona Alliance) 45417 (Fiona)
+Gallery.VendorDetails[248796] = {
+[45417] = { priceText = "3000 ", hideInGallery = true  },
+[142115] = { priceText = "3000 " },
+}
+end
+
+do -- 🏪 VENDOR NPC: 48258 (Willard Harrington Alliance)
+Gallery.VendorDetails[256903] = { [48258] = { priceText = "75 ", displayZone = "Felwood" }}
+end
+
+do -- 🏪 VENDOR NPC: 253227 (Breana Bitterbrand) 49386 (Craw MacGraw Alliance)
+Gallery.VendorDetails[246108] = {
+[253227] = { priceText = "2000 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Honored" } },
+[49386] = { priceText = "2000 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Honored" } },
+}
+Gallery.VendorDetails[246425] = {
+[253227] = { priceText = "400 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Friendly" } },
+[49386] = { priceText = "400 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Friendly" } },
+}
+end
+
+do -- 🏪 VENDOR NPC: 49877 (Captain Lancy Revshon Alliance)
 Gallery.VendorDetails[248333] = { [49877] = { priceText = "100 ", displayZone = "Stormwind City", requirement = { type = "reputation", faction = "Stormwind", rank = "Honored" } }}
 Gallery.VendorDetails[248336] = { [49877] = { priceText = "300 ", displayZone = "Stormwind City" }}
 Gallery.VendorDetails[248617] = { [49877] = { priceText = "150 ", displayZone = "Stormwind City", requirement = { type = "reputation", faction = "Stormwind", rank = "Revered" } }}
@@ -4002,12 +4283,12 @@ Gallery.VendorDetails[248939] = { [49877] = { priceText = "100 ", displayZone = 
 Gallery.VendorDetails[256673] = { [49877] = { priceText = "1000 ", displayZone = "Stormwind City" }}
 end
 
-do --Captain Donald Adams
+do -- 🏪 VENDOR NPC: 50304 (Captain Donald Adams Horde)
 Gallery.VendorDetails[245504] = { [50304] = { priceText = "150 ", displayZone = "Tirisfal Glades" }}
 Gallery.VendorDetails[245505] = { [50304] = { priceText = "100 ", displayZone = "Tirisfal Glades" }}
 end
 
-do-- Lord Candren and Ripley Kiefer
+do -- 🏪 VENDOR NPC: 252520 (Ripley Kiefer Alliance) 50307 (Lord Candren Alliance)
 Gallery.VendorDetails[245518] = {
 [50307] = { priceText = "150 ", displayZone = " Gilneas" },
 [252520] = { priceText = "150 ", displayZone = "Teldrassil" },
@@ -4026,7 +4307,7 @@ Gallery.VendorDetails[245620] = {
 }
 end
 
-do-- Captain Stonehelm and Dedric Sleetshaper
+do -- 🏪 VENDOR NPC: 253235 (Dedric Sleetshaper Alliance) 50309 (Captain Stonehelm Alliance)
 Gallery.VendorDetails[246426] = {
 [50309] = { priceText = "600 ", displayZone = "Dun Morogh", requirement = { type = "reputation", faction = "Ironforge", rank = "Honored" } },
 [253235] = { priceText = "600 ", displayZone = "Dun Morogh", requirement = { type = "reputation", faction = "Ironforge", rank = "Honored" } },
@@ -4049,12 +4330,23 @@ Gallery.VendorDetails[256333] = {
 }
 end
 
-do --San Redscale
+do -- 🏪 VENDOR NPC: 50483 (Brave Tuho Horde)
+Gallery.VendorDetails[243335] = { [50483] = { priceText = "200 ", displayZone = "Mulgore" }}
+end
+
+do -- 🏪 VENDOR NPC: 252312 (Second Chair Pawdo) 50488 (Stone Guard Nargol Horde)
+Gallery.VendorDetails[253168] = { 
+[252312] = { priceText = "20 ", displayZone = "Dornogal" },
+[50488] = { priceText = "20 ", displayZone = "Orgrimmar" },
+	}--Earthen Storage Crate
+end
+
+do -- 🏪 VENDOR NPC: 58414 (San Redscale)
 Gallery.VendorDetails[247730] = { [58414] = { priceText = "1000 ", displayZone = "The Jade Forest", requirement = { type = "reputation", faction = "Order of the Cloud Serpent", rank = "Revered" } }}
 Gallery.VendorDetails[247732] = { [58414] = { priceText = "500 ", displayZone = "The Jade Forest", requirement = { type = "reputation", faction = "Order of the Cloud Serpent", rank = "Honored" } }}
 end
 
-do--gina mudclaw
+do -- 🏪 VENDOR NPC: 58706 (Gina Mudclaw)
 Gallery.VendorDetails[245508] = { [58706] = { priceText = "1000 ", displayZone = "Valley of the Four Winds", requirement = { type = "reputation", faction = "Tina Mudclaw", rank = "Friendly" } }}
 Gallery.VendorDetails[247670] = { [58706] = { priceText = "1000 ", displayZone = "Valley of the Four Winds", requirement = { type = "reputation", faction = "Ella", rank = "Friendly" } }}
 Gallery.VendorDetails[247734] = { [58706] = { priceText = "800 ", displayZone = "Valley of the Four Winds", requirement = { type = "reputation", faction = "Farmer Fung", rank = "Friendly" } }}
@@ -4062,7 +4354,11 @@ Gallery.VendorDetails[247737] = { [58706] = { priceText = "300 ", displayZone = 
 Gallery.VendorDetails[248663] = { [58706] = { priceText = "300 ", displayZone = "Valley of the Four Winds" }}
 end
 
-do--lali
+do -- 🏪 VENDOR NPC: 59698 (Brother Furtrim)
+Gallery.VendorDetails[264349] = { [59698] = { priceText = "1000 ", displayZone = "Kun-Lai Summit" }}
+end
+
+do -- 🏪 VENDOR NPC: 62088 (Lali the Assistant)
 Gallery.VendorDetails[245332] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
 Gallery.VendorDetails[257351] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
 Gallery.VendorDetails[257354] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
@@ -4070,7 +4366,7 @@ Gallery.VendorDetails[257355] = { [62088] = { priceText = "2000 ", displayZone =
 Gallery.VendorDetails[271971] = { [62088] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms" }}
 end
 
-do --Sage Lotusbloom and Sage Whiteheart
+do -- 🏪 VENDOR NPC: 64032 (Sage Whiteheart Alliance) 64001 (Sage Lotusbloom Horde)
 Gallery.VendorDetails[247729] = {
 [64001] = { priceText = "300 ", displayZone = "Vale of Eternal Blossoms" },
 [64032] = { priceText = "300 ", displayZone = "Vale of Eternal Blossoms " },
@@ -4081,17 +4377,35 @@ Gallery.VendorDetails[264362] = {
 }
 end
 
-do--tan shin
+do -- 🏪 VENDOR NPC: 64605 (Tan Shin Tiao)
 Gallery.VendorDetails[245512] = { [64605] = { priceText = "300 ", displayZone = "Vale of Eternal Blossoms ", requirement = { type = "reputation", faction = "The Lorewalkers", rank = "Friendly" } }}
 Gallery.VendorDetails[247662] = { [64605] = { priceText = "500 ", displayZone = "Vale of Eternal Blossoms ", requirement = { type = "reputation", faction = "The Lorewalkers", rank = "Honored" } }}
 Gallery.VendorDetails[247663] = { [64605] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms ", requirement = { type = "reputation", faction = "The Lorewalkers", rank = "Revered" } }}
 Gallery.VendorDetails[247855] = { [64605] = { priceText = "300 ", displayZone = "Vale of Eternal Blossoms ", requirement = { type = "reputation", faction = "The Lorewalkers", rank = "Honored" } }}
 Gallery.VendorDetails[247858] = { [64605] = { priceText = "2000 ", displayZone = "Vale of Eternal Blossoms " }}
 Gallery.VendorDetails[258147] = { [64605] = { priceText = "1000 ", displayZone = "Vale of Eternal Blossoms ", requirement = { type = "reputation", faction = "The Lorewalkers", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 68364 (Paul North Horde) 68363 (Quackenbush Alliance)
+Gallery.VendorDetails[255840] = {
+[68363] = { priceText = "8000 ", displayZone = "Deeprun Tram" },
+[68364] = { priceText = "8000 ", displayZone = "Brawl'gar Arena" },
+}
+Gallery.VendorDetails[259071] = {
+[68363] = { priceText = "4000 ", displayZone = "Deeprun Tram" },
+[68364] = { priceText = "4000 ", displayZone = "Brawl'gar Arena" },
+}
+Gallery.VendorDetails[263026] = {
+[68363] = { priceText = "500 ", displayZone = "Deeprun Tram" },
+[68364] = { priceText = "500 ", displayZone = "Brawl'gar Arena" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 76872 (Supplymaster Eri Horde)
 Gallery.VendorDetails[244324] = { [76872] = { price = { currencyID = 824, amount = 150 }, displayZone = "Frostwall" }}
 end
 
-do--seargent crowler
+do -- 🏪 VENDOR NPC: 78564 (Sergeant Crowler Alliance)
 Gallery.VendorDetails[245275] = { [78564] = { price = { currencyID = 824, amount = 100 }, displayZone = "Lunarfall" }}
 Gallery.VendorDetails[248334] = { [78564] = { price = { currencyID = 824, amount = 300 }, displayZone = "Lunarfall" }}
 Gallery.VendorDetails[248335] = { [78564] = { price = { currencyID = 824, amount = 100 }, displayZone = "Lunarfall" }}
@@ -4102,7 +4416,7 @@ Gallery.VendorDetails[248800] = { [78564] = { price = { currencyID = 824, amount
 Gallery.VendorDetails[248810] = { [78564] = { price = { currencyID = 824, amount = 100 }, displayZone = "Lunarfall" }}
 end
 
-do--seargent grimjaw
+do -- 🏪 VENDOR NPC: 79774 (Sergeant Grimjaw Horde)
 Gallery.VendorDetails[244315] = { [79774] = { price = { currencyID = 824, amount = 1500 }, displayZone = "Frostwall" }}
 Gallery.VendorDetails[244316] = { [79774] = { price = { currencyID = 824, amount = 300 }, displayZone = "Frostwall" }}
 Gallery.VendorDetails[244320] = { [79774] = { price = { currencyID = 824, amount = 100 }, displayZone = "Frostwall" }}
@@ -4111,8 +4425,11 @@ Gallery.VendorDetails[245438] = { [79774] = { price = { currencyID = 824, amount
 Gallery.VendorDetails[245443] = { [79774] = { price = { currencyID = 824, amount = 300 }, displayZone = "Frostwall" }}
 end
 
-do--Vindicator Nuurem
-Gallery.VendorDetails[285179] = { [85932] = { price = { currencyID = 824, amount = 350 }, displayZone = "Stormshield" }} 
+do -- 🏪 VENDOR NPC: 81133 (Artificer Kallaes Alliance)
+Gallery.VendorDetails[257349] = { [81133] = { price = { currencyID = 824, amount = 300 }, displayZone = "Shadowmoon Valley" }}
+end
+
+do -- 🏪 VENDOR NPC: 85932 (Vindicator Nuurem Alliance)
 Gallery.VendorDetails[245423] = { [85932] = { price = { currencyID = 824, amount = 250 }, displayZone = "Stormshield", requirement = { type = "reputation", faction = "Council of Exarchs", rank = "Friendly" } }}
 Gallery.VendorDetails[251476] = { [85932] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield", requirement = { type = "reputation", faction = "Council of Exarchs", rank = "Revered" } }}
 Gallery.VendorDetails[251479] = { [85932] = { price = { currencyID = 824, amount = 1500 }, displayZone = "Stormshield", requirement = { type = "reputation", faction = "Council of Exarchs", rank = "Exalted" } }}
@@ -4121,21 +4438,10 @@ Gallery.VendorDetails[251483] = { [85932] = { price = { currencyID = 824, amount
 Gallery.VendorDetails[251484] = { [85932] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield", requirement = { type = "reputation", faction = "Council of Exarchs", rank = "Revered" } }}
 Gallery.VendorDetails[251493] = { [85932] = { price = { currencyID = 824, amount = 500 }, displayZone = "Stormshield", requirement = { type = "reputation", faction = "Council of Exarchs", rank = "Honored" } }}
 Gallery.VendorDetails[251551] = { [85932] = { price = { currencyID = 824, amount = 1500 }, displayZone = "Stormshield", requirement = { type == "reputation", faction == "Council of Exarchs", rank == "Exalted" } }} 
+Gallery.VendorDetails[285179] = { [85932] = { price = { currencyID = 824, amount = 350 }, displayZone = "Stormshield" }} 
 end
 
-do --Trader Caerel
-Gallery.VendorDetails[245425] = { [85950] = { price = { currencyID = 823, amount = 500 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251330] = { [85950] = { price = { currencyID = 823, amount = 300 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251477] = { [85950] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251478] = { [85950] = { price = { currencyID = 823, amount = 1000 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251548] = { [85950] = { price = { currencyID = 823, amount = 500 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251549] = { [85950] = { price = { currencyID = 824, amount = 2000 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251640] = { [85950] = { price = { currencyID = 823, amount = 1000 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251653] = { [85950] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield" }}
-Gallery.VendorDetails[251654] = { [85950] = { price = { currencyID = 823, amount = 2000 }, displayZone = "Stormshield" }}
-end
-
-
+do -- 🏪 VENDOR NPC: 86037 (Ravenspeaker Skeega Horde) 85946 (Shadow-Sage Brakoss Alliance)
 Gallery.VendorDetails[258743] = {
 [86037] = { priceText = "10 ", displayZone = "Warspear", requirement = { type = "reputation", faction = "Arakkoa Outcasts", rank = "Honored" } },
 [85946] = { priceText = "10 ", displayZone = "Stormshield", requirement = { type = "reputation", faction = "Arakkoa Outcasts", rank = "Honored" } },
@@ -4148,14 +4454,164 @@ Gallery.VendorDetails[258747] = {
 [86037] = { priceText = "10 ", displayZone = "Warspear", requirement = { type = "reputation", faction = "Arakkoa Outcasts", rank = "Friendly" } },
 [85946] = { priceText = "10 ", displayZone = "Stormshield", requirement = { type = "reputation", faction = "Arakkoa Outcasts", rank = "Friendly" } },
 }
+end
 
+do -- 🏪 VENDOR NPC: 85950 (Trader Caerel Alliance)
+Gallery.VendorDetails[245425] = { [85950] = { price = { currencyID = 823, amount = 500 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251330] = { [85950] = { price = { currencyID = 823, amount = 300 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251477] = { [85950] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251478] = { [85950] = { price = { currencyID = 823, amount = 1000 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251548] = { [85950] = { price = { currencyID = 823, amount = 500 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251549] = { [85950] = { price = { currencyID = 824, amount = 2000 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251640] = { [85950] = { price = { currencyID = 823, amount = 1000 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251653] = { [85950] = { price = { currencyID = 824, amount = 1000 }, displayZone = "Stormshield" }}
+Gallery.VendorDetails[251654] = { [85950] = { price = { currencyID = 823, amount = 2000 }, displayZone = "Stormshield" }}
+end
+
+do -- 🏪 VENDOR NPC: 86779 (Krixel Pinchwhistle Horde) 86778 (Pyxni Pennypocket Horde) 86777 (Elder Surehide Horde) 86776 (Ribchewer Horde) 86683 (Tai'tasi  Horde)
+Gallery.VendorDetails[244321] = {
+[86683] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86776] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86777] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86778] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86779] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+}
+Gallery.VendorDetails[244322] = {
+[86683] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86776] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86777] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86778] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86779] = {
+price = { currencyID = 824, amount = 100 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+}
+Gallery.VendorDetails[245444] = {
+[86683] = {
+price = { currencyID = 824, amount = 250 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86776] = {
+price = { currencyID = 824, amount = 250 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86777] = {
+price = { currencyID = 824, amount = 250 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86778] = {
+price = { currencyID = 824, amount = 250 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86779] = {
+price = { currencyID = 824, amount = 250 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+}
+Gallery.VendorDetails[245445] = {
+[86683] = {
+price = { currencyID = 824, amount = 150 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86776] = {
+price = { currencyID = 824, amount = 150 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86777] = {
+price = { currencyID = 824, amount = 150 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86778] = {
+price = { currencyID = 824, amount = 150 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+[86779] = {
+price = { currencyID = 824, amount = 150 },
+combineKey = "frostwall_rotating_garrison_vendor",
+combineLabel = "Frostwall rotating garrison vendor",
+combineZone = "Frostwall",
+},
+}
+end
+
+do -- 🏪 VENDOR NPC: 87775 (Ruuan the Seer)
 Gallery.VendorDetails[258740] = { [87775] = { priceText = "10 ", displayZone = "Spires of Arak" }}
 Gallery.VendorDetails[258741] = { [87775] = { price = { currencyID = 823, amount = 800 }, displayZone = "Spires of Arak" }}
 Gallery.VendorDetails[258745] = { [87775] = { price = { currencyID = 823, amount = 1500 }, displayZone = "Spires of Arak" }}
 Gallery.VendorDetails[258748] = { [87775] = { price = { currencyID = 823, amount = 2000 }, displayZone = "Spires of Arak" }}
 Gallery.VendorDetails[258749] = { [87775] = { price = { currencyID = 823, amount = 1200 }, displayZone = "Spires of Arak" }}
-Gallery.VendorDetails[246864] = { [89939] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Azsuna" }}
+end
 
+do -- 🏪 VENDOR NPC: 89939 (Berazus)
+Gallery.VendorDetails[246864] = { [89939] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Azsuna" }}
+end
+
+do -- 🏪 VENDOR NPC: 93550 (Quartermaster Ozorg)
 Gallery.VendorDetails[250112] = { [93550] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Acherus: The Ebon Hold" }}
 Gallery.VendorDetails[250113] = { [93550] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Acherus: The Ebon Hold" }}
 Gallery.VendorDetails[250114] = { [93550] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Acherus: The Ebon Hold" }}
@@ -4163,10 +4619,14 @@ Gallery.VendorDetails[250115] = { [93550] = { price = { currencyID = 1220, amoun
 Gallery.VendorDetails[250123] = { [93550] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Acherus: The Ebon Hold" }}
 Gallery.VendorDetails[250124] = { [93550] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Acherus: The Ebon Hold" }}
 Gallery.VendorDetails[260584] = { [93550] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Acherus: The Ebon Hold" }}
+end
 
+do -- 🏪 VENDOR NPC: 93971 (Leyweaver Inondra)
 Gallery.VendorDetails[247912] = { [93971] = { price = { currencyID = 1155, amount = 250 }, displayZone = "Suramar" }}
 Gallery.VendorDetails[247919] = { [93971] = { price = { currencyID = 1155, amount = 150 }, displayZone = "Suramar" }}
+end
 
+do -- 🏪 VENDOR NPC: 100196 (Eadric the Pure)
 Gallery.VendorDetails[250230] = { [100196] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Eastern Plaguelands" }}
 Gallery.VendorDetails[250231] = { [100196] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Eastern Plaguelands" }}
 Gallery.VendorDetails[250232] = { [100196] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Eastern Plaguelands" }}
@@ -4174,7 +4634,9 @@ Gallery.VendorDetails[250233] = { [100196] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250234] = { [100196] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Eastern Plaguelands" }}
 Gallery.VendorDetails[250235] = { [100196] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Eastern Plaguelands" }}
 Gallery.VendorDetails[250236] = { [100196] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Eastern Plaguelands" }}
+end
 
+do -- 🏪 VENDOR NPC: 103693 (Outfitter Reynolds)
 Gallery.VendorDetails[245549] = { [103693] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Trueshot Lodge" }}
 Gallery.VendorDetails[248011] = { [103693] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Trueshot Lodge" }}
 Gallery.VendorDetails[250110] = { [103693] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Trueshot Lodge" }}
@@ -4182,7 +4644,9 @@ Gallery.VendorDetails[250125] = { [103693] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250126] = { [103693] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Trueshot Lodge" }}
 Gallery.VendorDetails[250127] = { [103693] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Trueshot Lodge" }}
 Gallery.VendorDetails[250128] = { [103693] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Trueshot Lodge" }}
+end
 
+do -- 🏪 VENDOR NPC: 105333 (Val'zuun)
 Gallery.VendorDetails[250307] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 6000 } }, displayZone = " Dalaran Sewers" } }
 Gallery.VendorDetails[250402] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 12000 } }, displayZone = " Dalaran Sewers" } }
 Gallery.VendorDetails[250403] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 18000 } }, displayZone = " Dalaran Sewers" } }
@@ -4200,7 +4664,9 @@ Gallery.VendorDetails[252753] = { [105333] = { price = { { currencyID = 1508, am
 Gallery.VendorDetails[256677] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 3000 } }, displayZone = " Dalaran Sewers" } }
 Gallery.VendorDetails[256678] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 1500 } }, displayZone = " Dalaran Sewers" } }
 Gallery.VendorDetails[258299] = { [105333] = { price = { { currencyID = 1508, amount = 50 }, { currencyID = 1220, amount = 12000 } }, displayZone = " Dalaran Sewers" } }
+end
 
+do -- 🏪 VENDOR NPC: 105986 (Kelsey Steelspark)
 Gallery.VendorDetails[250783] = { [105986] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dalaran" }}
 Gallery.VendorDetails[250784] = { [105986] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dalaran" }}
 Gallery.VendorDetails[250785] = { [105986] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Dalaran" }}
@@ -4208,7 +4674,32 @@ Gallery.VendorDetails[250786] = { [105986] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250787] = { [105986] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Dalaran" }}
 Gallery.VendorDetails[250788] = { [105986] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Dalaran" }}
 Gallery.VendorDetails[260776] = { [105986] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Dalaran" }}
+end
 
+do -- 🏪 VENDOR NPC: 253387 (Selfira Ambergrove) 106901 (Sylvia Hartshorn)
+Gallery.VendorDetails[238859] = {
+[253387] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Exalted" } },
+[106901] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Exalted" } },
+}
+Gallery.VendorDetails[238861] = {
+[253387] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
+[106901] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
+}
+Gallery.VendorDetails[245261] = {
+[253387] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Revered" } },
+[106901] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Revered" } },
+}
+Gallery.VendorDetails[251494] = {
+[253387] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Friendly" } },
+[106901] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Friendly" } },
+}	
+Gallery.VendorDetails[264168] = {
+[253387] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
+[106901] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
+}
+end
+
+do -- 🏪 VENDOR NPC: 106902 (Ransa Greyfeather)
 Gallery.VendorDetails[243290] = { [106902] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Exalted" } }}
 Gallery.VendorDetails[243359] = { [106902] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Revered" } }}
 Gallery.VendorDetails[245270] = { [106902] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Revered" } }}
@@ -4217,7 +4708,9 @@ Gallery.VendorDetails[245452] = { [106902] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[245454] = { [106902] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Friendly" } }}
 Gallery.VendorDetails[245458] = { [106902] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Friendly" } }}
 Gallery.VendorDetails[248985] = { [106902] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Highmountain", requirement = { type = "reputation", faction = "Highmountain Tribe", rank = "Honored" } }}
+end
 
+do -- 🏪 VENDOR NPC: 108017 (Torv Dubstomp)
 Gallery.VendorDetails[245405] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[245409] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[245453] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
@@ -4227,18 +4720,27 @@ Gallery.VendorDetails[245460] = { [108017] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[245461] = { [108017] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[256913] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[257397] = { [108017] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Highmountain" }}
+Gallery.VendorDetails[257401] = { [108017] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[257721] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
+Gallery.VendorDetails[257722] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[257723] = { [108017] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[260698] = { [108017] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Highmountain" }}
-Gallery.VendorDetails[257401] = { [108017] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Highmountain" }}
-Gallery.VendorDetails[257722] = { [108017] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[264477] = { [108017] = { priceText = "450 ", displayZone = "Highmountain" }}
+end
+
+do -- 🏪 VENDOR NPC: 108537 (Crafty Palu)
 Gallery.VendorDetails[258219] = { [108537] = { priceText = "25 ", displayZone = "Highmountain" }}
 Gallery.VendorDetails[258221] = { [108537] = { price = { currencyID = 1220, amount = 450 }, displayZone = "Highmountain" }}
 Gallery.VendorDetails[258223] = { [108537] = { priceText = "50 ", displayZone = "Highmountain" }}
+end
+
+do -- 🏪 VENDOR NPC: 109306 (Myria Glenbrook)
 Gallery.VendorDetails[245258] = { [109306] = { price = { currencyID = 1220, amount = 800 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245698] = { [109306] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245699] = { [109306] = { price = { currencyID = 1220, amount = 75 }, displayZone = "Val'sharah" }}
+end
+
+do -- 🏪 VENDOR NPC: 112318 (Flamesmith Lanying)
 Gallery.VendorDetails[250914] = { [112318] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "The Maelstrom" }}
 Gallery.VendorDetails[250915] = { [112318] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "The Maelstrom" }}
 Gallery.VendorDetails[250916] = { [112318] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Maelstrom" }}
@@ -4246,6 +4748,9 @@ Gallery.VendorDetails[250918] = { [112318] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[251014] = { [112318] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "The Maelstrom" }}
 Gallery.VendorDetails[251015] = { [112318] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Maelstrom" }}
 Gallery.VendorDetails[257403] = { [112318] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "The Maelstrom" }}
+end
+
+do -- 🏪 VENDOR NPC: 112323 (Amurra Thistledew)
 Gallery.VendorDetails[245550] = { [112323] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Dreamgrove" }}
 Gallery.VendorDetails[246216] = { [112323] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Dreamgrove" }}
 Gallery.VendorDetails[250111] = { [112323] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "The Dreamgrove" }}
@@ -4253,12 +4758,18 @@ Gallery.VendorDetails[250133] = { [112323] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250134] = { [112323] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "The Dreamgrove" }}
 Gallery.VendorDetails[251013] = { [112323] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "The Dreamgrove" }}
 Gallery.VendorDetails[260581] = { [112323] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "The Dreamgrove" }}
+end
+
+do -- 🏪 VENDOR NPC: 112338 (Caydori Brightstar)
 Gallery.VendorDetails[248935] = { [112338] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Wandering Isle" }}
 Gallery.VendorDetails[248936] = { [112338] = { price = { currencyID = 1220, amount = 500 }, displayZone = "The Wandering Isle" }}
 Gallery.VendorDetails[248942] = { [112338] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "The Wandering Isle" }}
 Gallery.VendorDetails[248958] = { [112338] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "The Wandering Isle" }}
 Gallery.VendorDetails[256679] = { [112338] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "The Wandering Isle" }}
 Gallery.VendorDetails[262619] = { [112338] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "The Wandering Isle" }}
+end
+
+do -- 🏪 VENDOR NPC: 112392 (Quartermaster Durnolf)
 Gallery.VendorDetails[249458] = { [112392] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Skyhold" }}
 Gallery.VendorDetails[249460] = { [112392] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Skyhold" }}
 Gallery.VendorDetails[249461] = { [112392] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Skyhold" }}
@@ -4266,6 +4777,9 @@ Gallery.VendorDetails[249464] = { [112392] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[249466] = { [112392] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Skyhold" }}
 Gallery.VendorDetails[249551] = { [112392] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Skyhold" }}
 Gallery.VendorDetails[257396] = { [112392] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Skyhold" }}
+end
+
+do -- 🏪 VENDOR NPC: 112401 (Meridelle Lightspark)
 Gallery.VendorDetails[250302] = { [112401] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Netherlight Temple" }}
 Gallery.VendorDetails[250303] = { [112401] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Netherlight Temple" }}
 Gallery.VendorDetails[250304] = { [112401] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Netherlight Temple" }}
@@ -4274,6 +4788,9 @@ Gallery.VendorDetails[250790] = { [112401] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250791] = { [112401] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Netherlight Temple" }}
 Gallery.VendorDetails[250792] = { [112401] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Netherlight Temple" }}
 Gallery.VendorDetails[251636] = { [112401] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Netherlight Temple" }}
+end
+
+do -- 🏪 VENDOR NPC: 112407 (Falara Nightsong)
 Gallery.VendorDetails[249457] = { [112407] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Mardum, the Shattered Abyss" }}
 Gallery.VendorDetails[249459] = { [112407] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Mardum, the Shattered Abyss" }}
 Gallery.VendorDetails[249462] = { [112407] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Mardum, the Shattered Abyss" }}
@@ -4281,6 +4798,9 @@ Gallery.VendorDetails[249463] = { [112407] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[249518] = { [112407] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Mardum, the Shattered Abyss" }}
 Gallery.VendorDetails[249690] = { [112407] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Mardum, the Shattered Abyss" }}
 Gallery.VendorDetails[256675] = { [112407] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Mardum, the Shattered Abyss" }}
+end
+
+do -- 🏪 VENDOR NPC: 112434 (Gigi Gigavoid)
 Gallery.VendorDetails[248940] = { [112434] = { price = { currencyID = 1220, amount = 5000 }, displayZone = "Dreadscar Rift" }}
 Gallery.VendorDetails[248943] = { [112434] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Dreadscar Rift" }}
 Gallery.VendorDetails[248959] = { [112434] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dreadscar Rift" }}
@@ -4288,6 +4808,9 @@ Gallery.VendorDetails[248960] = { [112434] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[249004] = { [112434] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dreadscar Rift" }}
 Gallery.VendorDetails[256907] = { [112434] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Dreadscar Rift" }}
 Gallery.VendorDetails[264242] = { [112434] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Dreadscar Rift" }}
+end
+
+do -- 🏪 VENDOR NPC: 112440 (Jackson Watkins)
 Gallery.VendorDetails[245429] = { [112440] = { price = { currencyID = 1220, amount = 1200 }, displayZone = "Hall of the Guardian" }}
 Gallery.VendorDetails[250130] = { [112440] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Hall of the Guardian" }}
 Gallery.VendorDetails[250131] = { [112440] = { price = { currencyID = 1220, amount = 1500 }, displayZone = "Hall of the Guardian" }}
@@ -4295,9 +4818,19 @@ Gallery.VendorDetails[250132] = { [112440] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[250239] = { [112440] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Hall of the Guardian" }}
 Gallery.VendorDetails[250306] = { [112440] = { price = { currencyID = 1220, amount = 2500 }, displayZone = "Hall of the Guardian" }}
 Gallery.VendorDetails[256674] = { [112440] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Hall of the Guardian" }}
+end
+
+do -- 🏪 VENDOR NPC: 112634 (Hilseth Travelstride)
 Gallery.VendorDetails[238863] = { [112634] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245260] = { [112634] = { price = { currencyID = 1220, amount = 400 }, displayZone = "Val'sharah" }}
+end
+
+do -- 🏪 VENDOR NPC: 112716 (Rasil Fireborne)
 Gallery.VendorDetails[246851] = { [112716] = { priceText = "15000 ", displayZone = "Dalaran" }}
+Gallery.VendorDetails[284264] = { [112716] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Dalaran" }}  
+end
+
+do -- 🏪 VENDOR NPC: 115736 (First Arcanist Thalyssra)
 Gallery.VendorDetails[244536] = { [115736] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Exalted" } }}
 Gallery.VendorDetails[246850] = { [115736] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Exalted" } }}
 Gallery.VendorDetails[247844] = { [115736] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Honored" } }}
@@ -4306,21 +4839,105 @@ Gallery.VendorDetails[247847] = { [115736] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[247910] = { [115736] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Friendly" } }}
 Gallery.VendorDetails[247921] = { [115736] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Friendly" } }}
 Gallery.VendorDetails[247924] = { [115736] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 115805 (Hoddruc Bladebender)
 Gallery.VendorDetails[256331] = { [115805] = { priceText = "450 ", displayZone = "Burning Steppes" }}
+end
+
+do -- 🏪 VENDOR NPC: 127120 (Vindicator Jaelaana)
+Gallery.VendorDetails[282111] = { [127120] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Vi (Hanging Lightforged Standard) 
+Gallery.VendorDetails[282122] = { [127120] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Vi (Gilded Stonework Altar) 
+Gallery.VendorDetails[282128] = { [127120] = { price = { currencyID = 1220, amount = 250 }, displayZone = "Argus" }} -- Vi (Argunite Sconce) 
+Gallery.VendorDetails[282130] = { [127120] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Vi (Standing Argunite Lamp) 
+Gallery.VendorDetails[282134] = { [127120] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Vi (Argunite Crystal Storage) 
+Gallery.VendorDetails[282142] = { [127120] = { price = { currencyID = 1220, amount = 250 }, displayZone = "Argus" }} -- Vi (Gleaming Lightforged Grindstone) 
+Gallery.VendorDetails[282146] = { [127120] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Vi (Lightforged Control Console) 
+Gallery.VendorDetails[282156] = { [127120] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Vi (Reinforced Empyrium Tile) 
+end
+
+do -- 🏪 VENDOR NPC: 127151 (Toraan the Revered)
 Gallery.VendorDetails[245422] = { [127151] = { priceText = "800 ", displayZone = "the vindicaar" }}
 Gallery.VendorDetails[251480] = { [127151] = { priceText = "300 ", displayZone = "the vindicaar " }}
+end
+
+do -- 🏪 VENDOR NPC: 127518 (Adjutant Vortus)
+Gallery.VendorDetails[281682] = { [127518] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Adjuta (Shielded Lightforged Pylon) 
+Gallery.VendorDetails[282024] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Decorative Lightforged Holo-Screen) 
+Gallery.VendorDetails[282113] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Tower) 
+Gallery.VendorDetails[282115] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Barricade) 
+Gallery.VendorDetails[282117] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Parapet) 
+Gallery.VendorDetails[282119] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Shield) 
+Gallery.VendorDetails[282136] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Raw Argunite Supply) 
+Gallery.VendorDetails[282138] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Carved Argunite Supply) 
+Gallery.VendorDetails[282148] = { [127518] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Adjuta (Replica Crown of the Triumvirate) 
+Gallery.VendorDetails[282150] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Golden Argunite Crystal) 
+Gallery.VendorDetails[282152] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Celadon Argunite Crystal) 
+Gallery.VendorDetails[282154] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Amethyst Argunite Crystal)
+Gallery.VendorDetails[282162] = { [127518] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Adjuta (Ceremonial Lightforged Standard) 
+end
+
+do -- 🏪 VENDOR NPC: 135459 (Provisioner Lija Horde)
 Gallery.VendorDetails[245413] = { [135459] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Nazmir", requirement = { type = "reputation", faction = "Talanji's Expedition", rank = "Honored" } }}
 Gallery.VendorDetails[245488] = { [135459] = { price = { currencyID = 1560, amount = 500 }, displayZone = "Nazmir" }}
 Gallery.VendorDetails[245495] = { [135459] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Nazmir", requirement = { type = "reputation", faction = "Talanji's Expedition", rank = "Revered" } }}
 Gallery.VendorDetails[245500] = { [135459] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Nazmir", requirement = { type = "reputation", faction = "Talanji's Expedition", rank = "Revered" } }}
 Gallery.VendorDetails[257394] = { [135459] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Nazmir" }}
+end
+
+do -- 🏪 VENDOR NPC: 135804 (Hoarder Jena Horde)
+Gallery.VendorDetails[283277] = { [135804] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Vol'dun" }} -- H (Wooden Vulpera Caravan) 
+Gallery.VendorDetails[283279] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Damaged Nomad's Makeshift Barricade) 
+Gallery.VendorDetails[283289] = { [135804] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- H (Nomad's Steel Lantern) 
+Gallery.VendorDetails[283297] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Vulpera Postbox) 
+Gallery.VendorDetails[283305] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Fortified Nomad's Makeshift Barricade) 
+Gallery.VendorDetails[283317] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Reinforced Nomad's Makeshift Barricade) 
+Gallery.VendorDetails[283319] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Vacant Buzzard Roost) 
+Gallery.VendorDetails[283323] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Nomad's Wooden Lamppost)
+Gallery.VendorDetails[283365] = { [135804] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Vol'dun" }} -- H (Caravan Smith's Anvil) 
+end
+
+do -- 🏪 VENDOR NPC: 135808 (Provisioner Fray Alliance)
 Gallery.VendorDetails[246222] = { [135808] = { price = { currencyID = 1560, amount = 75 }, displayZone = "Tiragarde Sound", requirement = { type = "reputation", faction = "Proudmoore Admiralty", rank = "Honored" } }}
 Gallery.VendorDetails[252036] = { [135808] = { price = { currencyID = 1560, amount = 500 }, displayZone = "Tiragarde Sound", requirement = { type = "reputation", faction = "Proudmoore Admiralty", rank = "Revered" } }}
 Gallery.VendorDetails[252387] = { [135808] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Tiragarde Sound", requirement = { type = "reputation", faction = "Proudmoore Admiralty", rank = "Friendly" } }}
 Gallery.VendorDetails[252388] = { [135808] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Tiragarde Sound", requirement = { type = "reputation", faction = "Proudmoore Admiralty", rank = "Friendly" } }}
 Gallery.VendorDetails[252402] = { [135808] = { price = { currencyID = 1560, amount = 450 }, displayZone = "Tiragarde Sound", requirement = { type = "reputation", faction = "Proudmoore Admiralty", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 143244 (Victor Esquivas Alliance)
+Gallery.VendorDetails[284384] = { [143244] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Tiragarde Sound" }}
+end
+
+do -- 🏪 VENDOR NPC: 143325 (Jeni Horde)
+Gallery.VendorDetails[283269] = { [143325] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- J (Vulpera War Banner) 
+Gallery.VendorDetails[283287] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Warped Water Gourd) 
+Gallery.VendorDetails[283293] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Serving Sundries) 
+Gallery.VendorDetails[283295] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Long Red Vulpera Cushion) 
+Gallery.VendorDetails[283307] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Mortar and Pestle) 
+Gallery.VendorDetails[283309] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Covered Serving Bowl) 
+Gallery.VendorDetails[283311] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Serving Bowl) 
+Gallery.VendorDetails[283313] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone == "Vol'dun" }} -- J (Nomad's Stone Pitcher) 
+Gallery.VendorDetails[283315] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Bowl Set) 
+Gallery.VendorDetails[283325] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Worn Water Gourd) 
+Gallery.VendorDetails[283327] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Water Gourd) 
+Gallery.VendorDetails[283329] = { [143325] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Vol'dun" }} -- J (Nomad's Wooden Table) 
+Gallery.VendorDetails[283331] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Stone Urn) 
+Gallery.VendorDetails[283333] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Refreshment Set) 
+Gallery.VendorDetails[283335] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Blue Vulpera Cushion) 
+Gallery.VendorDetails[283337] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Black Vulpera Cushion) 
+Gallery.VendorDetails[283343] = { [143325] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Vol'dun" }} -- J (Ornate Vulpera Caravan) 
+end
+
+do -- 🏪 VENDOR NPC: 144129 (Plugger Spazzring)
 Gallery.VendorDetails[245291] = { [144129] = { priceText = "2500 ", displayZone = "Blackrock Depths" }}
+end
+
+do -- 🏪 VENDOR NPC: 148923 (Captain Zen'taga Horde)
 Gallery.VendorDetails[245482] = { [148923] = { price = { currencyID = 1710, amount = 250 }, displayZone = "Zuldazar" }}
+end
+
+do -- 🏪 VENDOR NPC: 148924 (Provisioner Mukra Horde)
 Gallery.VendorDetails[241067] = { [148924] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[245464] = { [148924] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[245471] = { [148924] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }}
@@ -4328,7 +4945,9 @@ Gallery.VendorDetails[245472] = { [148924] = { price = { currencyID = 1560, amou
 Gallery.VendorDetails[245474] = { [148924] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[245476] = { [148924] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[245477] = { [148924] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
+end
 
+do -- 🏪 VENDOR NPC: 150716 (Stolen Royal Vendorbot)
 Gallery.VendorDetails[246479] = { [150716] = { price = { { itemID = 166846, amount = 100 } }, displayZone = "Mechagon" }}
 Gallery.VendorDetails[246480] = { [150716] = { price = { { itemID = 168327, amount = 5 }, { itemID = 168832, amount = 5 }, { money = 10000000 } }, displayZone = "Mechagon", requirement = { type = "reputation", faction = "Rustbolt Resistance", rank = "Exalted" } }}
 Gallery.VendorDetails[246483] = { [150716] = { price = { { itemID = 166970, amount = 2 }, { itemID = 168327, amount = 1 }, { money = 5000000 } }, displayZone = "Mechagon" }}
@@ -4343,62 +4962,159 @@ Gallery.VendorDetails[246603] = { [150716] = { price = { { itemID = 166846, amou
 Gallery.VendorDetails[246605] = { [150716] = { price = { { itemID = 168327, amount = 2 }, { money = 1500000 } }, displayZone = "Mechagon", requirement = { type = "reputation", faction = "Rustbolt Resistance", rank = "Revered" } } }
 Gallery.VendorDetails[246701] = { [150716] = { price = { { itemID = 169610, amount = 2 }, { money = 2000000 } }, displayZone = "Mechagon" } }
 Gallery.VendorDetails[246703] = { [150716] = { price = { { itemID = 169610, amount = 3 }, { money = 3000000 } }, displayZone = "Mechagon" } }
+end
+
+do -- 🏪 VENDOR NPC: 152194 (MOTHER)
 Gallery.VendorDetails[247667] = { [152194] = { price = { currencyID = 1803, amount = 100000 }, displayZone = "Chamber of Heart" } }
 Gallery.VendorDetails[247668] = { [152194] = { price = { currencyID = 1803, amount = 100000 }, displayZone = "Chamber of Heart" } }
+end
+
+do -- 🏪 VENDOR NPC: 156822 (Mistress Mihaela)
+Gallery.VendorDetails[284558] = { [156822] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} 
+Gallery.VendorDetails[284560] = { [156822] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} 
+Gallery.VendorDetails[284562] = { [156822] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} 
+Gallery.VendorDetails[284570] = { [156822] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }}
+end
+
+do -- 🏪 VENDOR NPC: 158556 (Aithlyn Alliance)
+Gallery.VendorDetails[283265] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Fae Lantern Blossom) 
+Gallery.VendorDetails[283271] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Blooming Celestial Dreamleaf) 
+Gallery.VendorDetails[283275] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Small Shimmering Moonvine)
+Gallery.VendorDetails[283283] = { [158556] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Aithly (Fae Moonbough Cocoon) 
+Gallery.VendorDetails[283345] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Hanging Wildseed) 
+Gallery.VendorDetails[283370] = { [158556] = { price = { currencyID = 1813, amount = 650 }, displayZone = "Ardenweald" }} -- Aithly (Fae Moonbough Gate) 
+Gallery.VendorDetails[283376] = { [158556] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Aithly (Leaning Wildgrove Tree) 
+end
+
+do -- 🏪 VENDOR NPC: 160470 (Adjutant Nikos)
+Gallery.VendorDetails[284538] = { [160470] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Anima-Powered Kyrian Oven) 
+Gallery.VendorDetails[284550] = { [160470] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Ornate Kyrian Glass Platform)
+end
+
+do -- 🏪 VENDOR NPC: 274668 (Curator Ilaros) 160470 (Adjutant Nikos)
+Gallery.VendorDetails[284548] = { 
+[160470] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" },
+[274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }, 
+}
+end
+
+do -- 🏪 VENDOR NPC: 162804 (Ve'nari)
 Gallery.VendorDetails[248125] = { [162804] = { price = { currencyID = 1767, amount = 10000 }, displayZone = "The Maw" } }
+end
+
+do -- 🏪 VENDOR NPC: 169524 (Acquirer Ta'gosh)
+Gallery.VendorDetails[284216] = { [169524] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Oribos" }}  
+end
+
+do -- 🏪 VENDOR NPC: 173003 (Nalcorn Talsen)
+Gallery.VendorDetails[284498] = { [173003] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Maldraxxus" }} -- Nalc (Maldraxxi Anima Crystal) 
+Gallery.VendorDetails[284506] = { [173003] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Maldraxxus" }} -- Nalc (Suspended Lich Scroll) 
+end
+
+do -- 🏪 VENDOR NPC: 174710 (Chachi the Artiste)
 Gallery.VendorDetails[245501] = { [174710] = { price = { currencyID = 1813, amount = 1500 }, displayZone = "Revendreth" } }
-Gallery.VendorDetails[276083] = { [255495] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" } }
-Gallery.VendorDetails[271158] = { [255495] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 7 } }}
-Gallery.VendorDetails[273135] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
-Gallery.VendorDetails[273142] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
-Gallery.VendorDetails[273147] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
-Gallery.VendorDetails[273157] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
-Gallery.VendorDetails[273159] = { [255495] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+end
 
+do -- 🏪 VENDOR NPC: 175419 (Lunelle Alliance)
+Gallery.VendorDetails[281670] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Anima-Infused Dreamcatcher) 
+Gallery.VendorDetails[282327] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Fae Animashroom)
+Gallery.VendorDetails[282714] = { [175419] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Ardenweald" }} -- Lu (Fae Anima Wall Lantern) 
+Gallery.VendorDetails[283262] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Restored Night Fae Sigil) 
+Gallery.VendorDetails[283267] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Celestial Grovebush) 
+Gallery.VendorDetails[283273] = { [175419] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Ardenweald" }} -- Lu (Fae Moonbough Table) 
+Gallery.VendorDetails[283281] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Wildgrove Leaf Pile) 
+Gallery.VendorDetails[283285] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Lush Wildgrove Fern) 
+Gallery.VendorDetails[283339] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Starseed Sapling) 
+Gallery.VendorDetails[283341] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Dormant Wildseed) 
+Gallery.VendorDetails[283379] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Hanging Wildgrove Ivy) 
+Gallery.VendorDetails[283381] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Lush Celestial Moonbough) 
+Gallery.VendorDetails[283383] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Leaning Celestial Orchid) 
+Gallery.VendorDetails[283385] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Fae Animashroom Circle) 
+end
 
+do -- 🏪 VENDOR NPC: 189226 (Cataloger Jakes) 188265 (Rae'ana)
 Gallery.VendorDetails[238975] = {
-[189226] = { price = { currencyID = 2003, amount = 750 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 24" } },
-[188265] = { price = { currencyID = 2003, amount = 750 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 24" } },
+[189226] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 24" } },
+[188265] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 24" } },
 }
 Gallery.VendorDetails[245283] = {
-[189226] = { price = { currencyID = 2003, amount = 400 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
-[188265] = { price = { currencyID = 2003, amount = 400 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
+[189226] = { price = { currencyID = 2003, amount = 200 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
+[188265] = { price = { currencyID = 2003, amount = 200 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
 }
 Gallery.VendorDetails[245285] = {
 [189226] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
 [188265] = { price = { currencyID = 2003, amount = 100 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 16" } },
 }
 Gallery.VendorDetails[245286] = {
-[189226] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
-[188265] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[189226] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[188265] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
 }
 Gallery.VendorDetails[245287] = {
-[189226] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
-[188265] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[189226] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[188265] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
 }
 Gallery.VendorDetails[245288] = {
-[189226] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
-[188265] = { price = { currencyID = 2003, amount = 250 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[189226] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
+[188265] = { price = { currencyID = 2003, amount = 150 }, displayZone = "The Waking Shores", requirement = { type = "reputation", faction = "Dragonscale Expedition", rank = "Renown 10" } },
 }
+end
+
+do -- 🏪 VENDOR NPC: 188623 (Samia Inkling)
+Gallery.VendorDetails[284579] = { [188623] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores" }}
+end
+
+do -- 🏪 VENDOR NPC: 191025 (Lifecaller Tzadrak)
 Gallery.VendorDetails[246863] = { [191025] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores" }}
-Gallery.VendorDetails[276321] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
-Gallery.VendorDetails[276318] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
-Gallery.VendorDetails[276316] = { [265581] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Val or Naigtal" }}	
-Gallery.VendorDetails[267211] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
-Gallery.VendorDetails[276429] = { [265581] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Val or Naigtal" }}	
-Gallery.VendorDetails[276432] = { [265581] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Val or Naigtal" }}			
+end
+
+do -- 🏪 VENDOR NPC: 253067 (Silvrath) 193015 (Unatos)
+Gallery.VendorDetails[248103] = {
+[253067] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 14" } },
+[193015] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 14" } },
+}
+Gallery.VendorDetails[248112] = {
+[253067] = { price = { currencyID = 2003, amount = 400 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 6" } },
+[193015] = { price = { currencyID = 2003, amount = 400 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 6" } },
+}
+Gallery.VendorDetails[248652] = {
+[253067] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 20" } },
+[193015] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 20" } },
+}
+Gallery.VendorDetails[256169] = {
+[253067] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 3" } },
+[193015] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 3" } },
+}
+end
+
+do -- 🏪 VENDOR NPC: 193659 (Provisioner Thom)
 Gallery.VendorDetails[250912] = { [193659] = { price = { currencyID = 2003, amount = 600 }, displayZone = "Valdrakken" }}
+end
+
+do -- 🏪 VENDOR NPC: 196637 (Tethalash)
 Gallery.VendorDetails[249545] = { [196637] = { priceText = "250 ", displayZone = "Valdrakken" }}
 Gallery.VendorDetails[249547] = { [196637] = { priceText = "250 ", displayZone = "Valdrakken" }}
 Gallery.VendorDetails[249548] = { [196637] = { priceText = "250 ", displayZone = "Valdrakken" }}
 Gallery.VendorDetails[249549] = { [196637] = { price = { currencyID = 2003, amount = 200 }, displayZone = "Valdrakken" }}
 Gallery.VendorDetails[249824] = { [196637] = { priceText = "250 ", displayZone = "Valdrakken" }}
+end
+
+do -- 🏪 VENDOR NPC: 199605 (Evantkis)
 Gallery.VendorDetails[248124] = { [199605] = { price = { currencyID = 2003, amount = 7500 }, displayZone = "Valdrakken" }}
-Gallery.VendorDetails[248117] = { [209192] = { price = { currencyID = 2657, amount = 7000 }, displayZone = "The Azure Span / Thaldraszus" }}
+end
+
+do -- 🏪 VENDOR NPC: 209192 (Provisioner Aristta)
+Gallery.VendorDetails[248117] = { [209192] = { price = { currencyID = 2657, amount = 4000 }, displayZone = "The Azure Span" }}
+end
+
+do -- 🏪 VENDOR NPC: 209220 (Ironus Coldsteel)
 Gallery.VendorDetails[248105] = { [209220] = { price = { currencyID = 2003, amount = 150 }, displayZone = "Thaldraszus" }}
+end
+
+do -- 🏪 VENDOR NPC: 210608 (Celestine)
 Gallery.VendorDetails[255673] = { [210608] = { price = { { itemID = 207026, amount = 500 } }, displayZone = "The Dragon Isles", sourceAction = "Dreamsurge Event", note = "Possible Locations:\n\n• The Waking Shores\n• Ohn'ahran Plains\n• The Azure Span\n• Thaldraszus\n\n|cffFFD700Right-click to pin locations on the map|r" }}
+end
 
-
+do -- 🏪 VENDOR NPC: 216888 (Samantha Buckley Alliance) 211065 (Marie Allen Alliance)
 Gallery.VendorDetails[245515] = {
 [211065] = { priceText = "75 ", displayZone = "Ruins of Gilneas" },
 [216888] = { priceText = "75 ", displayZone = "Ruins of Gilneas" },
@@ -4423,21 +5139,42 @@ Gallery.VendorDetails[258301] = {
 [211065] = { priceText = "125 ", displayZone = "Ruins of Gilneas" },
 [216888] = { priceText = "125 ", displayZone = "Ruins of Gilneas" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 216284 (Mythrin'dir Alliance)
+Gallery.VendorDetails[246091] = { [216284] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Amirdrassil" }}
+Gallery.VendorDetails[248759] = { [216284] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Amirdrassil" }}
+end
+
+do -- 🏪 VENDOR NPC: 252312 (Second Chair Pawdo) 216285 (Ellandrieth Alliance)
 Gallery.VendorDetails[245655] = { 
 [252312] = {  price = { currencyID = 2003, amount = 10 }, displayZone = " Dornogal" },
 [216285] = { price = { currencyID = 2003, amount = 10 }, displayZone = "Amirdrassil" },
 } 
-Gallery.VendorDetails[246091] = { [216284] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Amirdrassil" }}
-Gallery.VendorDetails[248759] = { [216284] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Amirdrassil" }}
+end
+
+do -- 🏪 VENDOR NPC: 216285 (Ellandrieth Alliance)
 Gallery.VendorDetails[245625] = { [216285] = { price = { currencyID = 2003, amount = 350 }, displayZone = "Amirdrassil" }}
 Gallery.VendorDetails[245704] = { [216285] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Amirdrassil" }}
 Gallery.VendorDetails[246089] = { [216285] = { price = { currencyID = 2003, amount = 350 }, displayZone = "Amirdrassil" }}
 Gallery.VendorDetails[246100] = { [216285] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Amirdrassil" }}
 Gallery.VendorDetails[248401] = { [216285] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Amirdrassil" }}
 Gallery.VendorDetails[251022] = { [216285] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Amirdrassil" }}
+end
+
+do -- 🏪 VENDOR NPC: 216286 (Moon Priestess Lasara Alliance)
 Gallery.VendorDetails[257352] = { [216286] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Amirdrassil" }}
+end
+
+do -- 🏪 VENDOR NPC: 217642 (Nalina Ironsong)
 Gallery.VendorDetails[260583] = { [217642] = { price = { currencyID = 2815, amount = 500 }, displayZone = "Hallowfall" }}
+end
+
+do -- 🏪 VENDOR NPC: 218202 (Thripps)
 Gallery.VendorDetails[246866] = { [218202] = { price = { currencyID = 3056, amount = 1500 }, displayZone = "City of Threads" }}
+end
+
+do -- 🏪 VENDOR NPC: 254603 (Riica Alliance) 219217 (Velerd)
 Gallery.VendorDetails[247750] = {
 [219217] = { price = { currencyID = 1792, amount = 2500 }, displayZone = "Dornogal" },
 [254603] = { price = { currencyID = 1792, amount = 2500 }, displayZone = "Stormwind City" },
@@ -4446,31 +5183,60 @@ Gallery.VendorDetails[253170] = {
 [219217] = { price = { currencyID = 1792, amount = 750 }, displayZone = "Dornogal" },
 [254603] = { price = { currencyID = 1792, amount = 750 }, displayZone = "Stormwind City" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 219318 (Jorid)
 Gallery.VendorDetails[246867] = { [219318] = { price = { currencyID = 2815, amount = 750 }, displayZone = "Dornogal" }}
+end
+
+do -- 🏪 VENDOR NPC: 252887 (Chert) 221390 (Waxmonger Squick)
 Gallery.VendorDetails[253162] = {
 [221390] = { price = { currencyID = 2815, amount = 600 }, displayZone = "The Ringing Deeps" },
 [252887] = { price = { currencyID = 2815, amount = 600 }, displayZone = "The Ringing Deeps" },
 }
---Auditor Balwurz
+end
+
+do -- 🏪 VENDOR NPC: 223728 (Auditor Balwurz)
 Gallery.VendorDetails[245295] = { [223728] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
 Gallery.VendorDetails[245296] = { [223728] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
 Gallery.VendorDetails[245297] = { [223728] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
 Gallery.VendorDetails[245561] = { [223728] = { price = { currencyID = 2815, amount = 200 }, displayZone = "Dornogal" }}
+end
 
+do -- 🏪 VENDOR NPC: 226205 (Cendvin)
 Gallery.VendorDetails[246707] = { [226205] = { price = { { itemID = 225557, amount = 100 } }, displayZone = "Isle of Dorn" } }
+end
+
+do -- 🏪 VENDOR NPC: 226994 (Blair Bass)
 Gallery.VendorDetails[245309] = { [226994] = { price = { { itemID = 227673, amount = 15 } }, displayZone = "Undermine" } }
---Cartels of Undermine
+end
+
+do -- 🏪 VENDOR NPC: 231396 (Sitch Lowdown)
 Gallery.VendorDetails[245307] = { [231396] = { price = { currencyID = 2815, amount = 800 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Darkfuse Solutions", rank = "Honored" } }}
 Gallery.VendorDetails[256327] = { [231396] = { price = { currencyID = 2815, amount = 450 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Darkfuse Solutions", rank = "Friendly" } }}
-Gallery.VendorDetails[248758] = { [231405] = { price = { currencyID = 2815, amount = 900 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Blackwater Cartel", rank = "Revered" } }}
-Gallery.VendorDetails[255642] = { [231405] = { price = { currencyID = 2815, amount = 475 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Blackwater Cartel", rank = "Honored" } }}
+end
+
+do -- 🏪 VENDOR NPC: 231405 (Boatswain Hardee)
+Gallery.VendorDetails[248758] = { [231405] = { price = { currencyID = 2815, amount = 350 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Blackwater Cartel", rank = "Revered" } }}
+Gallery.VendorDetails[255642] = { [231405] = { price = { currencyID = 2815, amount = 250 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Blackwater Cartel", rank = "Honored" } }}
+end
+
+do -- 🏪 VENDOR NPC: 231406 (Rocco Razzboom)
 Gallery.VendorDetails[245313] = { [231406] = { price = { currencyID = 2815, amount = 450 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Bilgewater Cartel", rank = "Honored" } }}
 Gallery.VendorDetails[255674] = { [231406] = { price = { currencyID = 2815, amount = 450 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Bilgewater Cartel", rank = "Honored" } }}
+end
+
+do -- 🏪 VENDOR NPC: 231407 (Shredz the Scrapper)
 Gallery.VendorDetails[245311] = { [231407] = { price = { currencyID = 2815, amount = 600 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Venture Company", rank = "Honored" } }}
 Gallery.VendorDetails[255647] = { [231407] = { price = { currencyID = 2815, amount = 650 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Venture Company", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 231408 (Lab Assistant Laszly)
 Gallery.VendorDetails[245321] = { [231408] = { price = { currencyID = 2815, amount = 400 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Steamwheedle Cartel", rank = "Friendly" } }}
 Gallery.VendorDetails[255641] = { [231408] = { price = { currencyID = 2815, amount = 500 }, displayZone = "The Cartels of Undermine", requirement = { type = "reputation", faction = "Steamwheedle Cartel", rank = "Honored" } }}
+end
 
+do -- 🏪 VENDOR NPC: 235252 (Om'sirik)
 Gallery.VendorDetails[247751] = { [235252] = { price = { currencyID = 2815, amount = 2000 }, displayZone = "K'aresh" }}
 Gallery.VendorDetails[258306] = { [235252] = { price = { currencyID = 2815, amount = 1000 }, displayZone = "K'aresh" }}
 Gallery.VendorDetails[258320] = { [235252] = { price = { currencyID = 2815, amount = 1000 }, displayZone = "K'aresh" }}
@@ -4483,10 +5249,22 @@ Gallery.VendorDetails[258767] = { [235252] = { price = { currencyID = 2815, amou
 Gallery.VendorDetails[258835] = { [235252] = { price = { currencyID = 2815, amount = 800 }, displayZone = "K'aresh" }}
 Gallery.VendorDetails[258836] = { [235252] = { price = { currencyID = 2815, amount = 800 }, displayZone = "K'aresh" }}
 Gallery.VendorDetails[258885] = { [235252] = { price = { currencyID = 2815, amount = 800 }, displayZone = "K'aresh" }}
+end
+
+do -- 🏪 VENDOR NPC: 235314 (Ta'sam)
 Gallery.VendorDetails[260582] = { [235314] = { price = { currencyID = 2815, amount = 500 }, displayZone = "K'aresh" }}
+end
+
+do -- 🏪 VENDOR NPC: 235621 (Ando the Gat)
 Gallery.VendorDetails[239213] = { [235621] = { priceText = "1000 ", displayZone = "Liberation of Undermine" }}
 Gallery.VendorDetails[245302] = { [235621] = { priceText = "7777 ", displayZone = "Liberation of Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: 239333 (Street Food Vendor)
 Gallery.VendorDetails[256328] = { [239333] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: 240279 (Magovu)
 Gallery.VendorDetails[256924] = { [240279] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[256926] = { [240279] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[256927] = { [240279] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Zul'Aman" }}
@@ -4502,18 +5280,47 @@ Gallery.VendorDetails[263318] = { [240279] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[263320] = { [240279] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[264333] = { [240279] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[264350] = { [240279] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Zul'Aman" }}
+end
+
+do -- 🏪 VENDOR NPC: 240407 (Naynar)
 Gallery.VendorDetails[246402] = { [240407] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[246408] = { [240407] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
-Gallery.VendorDetails[246959] = { [240407] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Harandar" }}
+Gallery.VendorDetails[246959] = { [240407] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[249768] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
-Gallery.VendorDetails[251980] = { [240407] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Harandar" }}
+Gallery.VendorDetails[251980] = { [240407] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[263019] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[263039] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[263194] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
-Gallery.VendorDetails[263195] = { [240407] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Harandar" }}
+Gallery.VendorDetails[263195] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[264267] = { [240407] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[264268] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[264269] = { [240407] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
+end
+
+do -- 🏪 VENDOR NPC: 256750 (Klasa Alliance) 240465 (Lonomia Horde)
+Gallery.VendorDetails[245400] = {
+[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
+[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245401] = {
+[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
+[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245402] = {
+[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
+[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245403] = {
+[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
+[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245404] = {
+[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
+[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 240838 (Caeris Fairdawn)
 Gallery.VendorDetails[245290] = { [240838] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[245941] = { [240838] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[245985] = { [240838] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
@@ -4530,24 +5337,102 @@ Gallery.VendorDetails[263232] = { [240838] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[263234] = { [240838] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[264264] = { [240838] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[264265] = { [240838] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+end
 
+do -- 🏪 VENDOR NPC: 240852 (Lars Bronsmaelt)
 Gallery.VendorDetails[245293] = { [240852] = { price = { currencyID = 2815, amount = 1200 }, displayZone = "Hallowfall" }}
+end
 
+do -- 🏪 VENDOR NPC: 241451 (Eriden)
+Gallery.VendorDetails[263998] = { [241451] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 241453 (Yatheon)
+Gallery.VendorDetails[264001] = { [241453] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 241928 (Chel the Chip)
+Gallery.VendorDetails[256923] = { [241928] = { price = { currencyID = 3377, amount = 800 } }}
+Gallery.VendorDetails[264249] = { [241928] = { price = { currencyID = 3377, amount = 1600 } }}
+Gallery.VendorDetails[264254] = { [241928] = { price = { currencyID = 3377, amount = 800 } }}
+end
+
+do -- 🏪 VENDOR NPC: 242398 (Naleidea Rivergleam)
+Gallery.VendorDetails[244346] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
+Gallery.VendorDetails[244348] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
+Gallery.VendorDetails[246779] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[250770] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[252043] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}  
+Gallery.VendorDetails[264485] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}   
+Gallery.VendorDetails[264719] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}   
+Gallery.VendorDetails[275853] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[275857] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[284353] = { [242398] = { price = { currencyID = 2803, amount = 500 }, displayZone = "Silvermoon City" }}   
+Gallery.VendorDetails[284355] = { [242398] = { price = { currencyID = 2803, amount = 150 }, displayZone = "Silvermoon City" }}    
+Gallery.VendorDetails[284362] = { [242398] = { price = { currencyID = 2803, amount = 1000 }, displayZone = "Silvermoon City" }}    
+end
+
+do -- 🏪 VENDOR NPC: 242399 (Telemancer Astrandis)
+Gallery.VendorDetails[244349] = { [242399] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[263994] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[263995] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[263996] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[264007] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[264008] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[264170] = { [242399] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[264175] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[264486] = { [242399] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }} 
+Gallery.VendorDetails[265033] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265386] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[267207] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272360] = { [242399] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[284357] = { [242399] = { price = { currencyID = 3316, amount = 600 }, displayZone = "Silvermoon City" }}  
+end
+
+do -- 🏪 VENDOR NPC: 242723 (Apprentice Diell)
 Gallery.VendorDetails[263224] = { [242723] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[263225] = { [242723] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
+end
 
+do -- 🏪 VENDOR NPC: 242724 (Ranger Allorn)
 Gallery.VendorDetails[263212] = { [242724] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[263216] = { [242724] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
+end
 
+do -- 🏪 VENDOR NPC: 242725 (Armorer Goldcrest)
 Gallery.VendorDetails[263203] = { [242725] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
+end
+
+do -- 🏪 VENDOR NPC: 242726 (Neriv)
 Gallery.VendorDetails[246692] = { [242726] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
 Gallery.VendorDetails[250772] = { [242726] = { price = { currencyID = 3379, amount = 150 }, displayZone = "Eversong Woods" }}
+end
+
+do -- 🏪 VENDOR NPC: 243350 (Lyna)
+Gallery.VendorDetails[264000] = { [243350] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 243353 (Deynna)
+Gallery.VendorDetails[264174] = { [243353] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 243359 (Melaris)
+Gallery.VendorDetails[263997] = { [243359] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 243555 (Lelorian)
+Gallery.VendorDetails[264004] = { [243555] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 246721 (Janey Forrest Alliance)
 Gallery.VendorDetails[252390] = { [246721] = { price = { currencyID = 1560, amount = 750 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252391] = { [246721] = { price = { currencyID = 1560, amount = 1000 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252393] = { [246721] = { price = { currencyID = 1560, amount = 800 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252404] = { [246721] = { price = { currencyID = 1560, amount = 600 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[258765] = { [246721] = { price = { currencyID = 1560, amount = 175 }, displayZone = "Tiragarde Sound" }}
---Void Researcher Anomander
+end
+
+do -- 🏪 VENDOR NPC: 248328 (Void Researcher Anomander)
 Gallery.VendorDetails[248964] = { [248328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
 Gallery.VendorDetails[262462] = { [248328] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
 Gallery.VendorDetails[262463] = { [248328] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
@@ -4562,10 +5447,16 @@ Gallery.VendorDetails[264341] = { [248328] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[264344] = { [248328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
 Gallery.VendorDetails[264351] = { [248328] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Voidstorm" }}
 Gallery.VendorDetails[264509] = { [248328] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
+end
+
+do -- 🏪 VENDOR NPC: 259922 (Void Researcher Aemely) 248328 (Void Researcher Anomander)
 Gallery.VendorDetails[267209] = {
 [248328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" },
 [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 248525 (Pascal-K1N6)
 Gallery.VendorDetails[254400] = { [248525] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[254401] = { [248525] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[254402] = { [248525] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
@@ -4583,16 +5474,25 @@ Gallery.VendorDetails[254413] = { [248525] = { price = { currencyID = 3363, amou
 Gallery.VendorDetails[254415] = { [248525] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[254416] = { [248525] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[254766] = { [248525] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 248594 (Sundries Merchant)
 Gallery.VendorDetails[244654] = { [248594] = { price = { currencyID = 1155, amount = 100 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Friendly" } }}
 Gallery.VendorDetails[244676] = { [248594] = { price = { currencyID = 1155, amount = 200 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Honored" } }}
 Gallery.VendorDetails[244677] = { [248594] = { price = { currencyID = 1155, amount = 300 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Revered" } }}
 Gallery.VendorDetails[244678] = { [248594] = { price = { currencyID = 1155, amount = 100 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Friendly" } }}
 Gallery.VendorDetails[246001] = { [248594] = { price = { currencyID = 1155, amount = 200 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Honored" } }}
 Gallery.VendorDetails[246002] = { [248594] = { price = { currencyID = 1155, amount = 300 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 253596 (The Last Architect Horde) 248854 (The Last Architect Alliance)
 Gallery.VendorDetails[262453] = {
 [253596] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores"},
 [248854] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Founder's Point"},
 }
+end
+
+do -- 🏪 VENDOR NPC: 249684 (Brother Dovetail)
 Gallery.VendorDetails[246686] = { [249684] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[246741] = { [249684] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[246838] = { [249684] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
@@ -4608,6 +5508,13 @@ Gallery.VendorDetails[251475] = { [249684] = { price = { currencyID = 3363, amou
 Gallery.VendorDetails[252039] = { [249684] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[252040] = { [249684] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[252041] = { [249684] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 249741 (Cousin Shortkaf)
+Gallery.VendorDetails[248404] = { [249741] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 250820 (Hordranin)
 Gallery.VendorDetails[250627] = { [250820] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[250694] = { [250820] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[250695] = { [250820] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
@@ -4620,13 +5527,25 @@ Gallery.VendorDetails[250701] = { [250820] = { price = { currencyID = 3363, amou
 Gallery.VendorDetails[250702] = { [250820] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[250703] = { [250820] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[250704] = { [250820] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 250982 (Dethelin)
 Gallery.VendorDetails[245284] = { [250982] = { price = { currencyID = 2815, amount = 3000 }, displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[245330] = { [250982] = { price = { currencyID = 2815, amount = 3000 }, displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[251997] = { [250982] = { price = { currencyID = 2815, amount = 5000 }, displayZone = "Silvermoon City" }}
+end
+
+do -- 🏪 VENDOR NPC: 251091 (Nael Silvertongue)
 Gallery.VendorDetails[257418] = { [251091] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City" }}
+end
+
+do -- 🏪 VENDOR NPC: 251259 (Mothkeeper Wew'tam)
 Gallery.VendorDetails[263038] = { [251259] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[264243] = { [251259] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[264245] = { [251259] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Harandar" }}
+end
+
+do -- 🏪 VENDOR NPC: 251911 (Stacks Topskimmer)
 Gallery.VendorDetails[243312] = { [251911] = { price = { currencyID = 2815, amount = 700 }, displayZone = "Undermine" }}
 Gallery.VendorDetails[243321] = { [251911] = { price = { currencyID = 2815, amount = 800 }, displayZone = "Undermine" }}
 Gallery.VendorDetails[245303] = { [251911] = { price = { currencyID = 2815, amount = 800 }, displayZone = "Undermine" }}
@@ -4639,6 +5558,9 @@ Gallery.VendorDetails[245319] = { [251911] = { price = { currencyID = 2815, amou
 Gallery.VendorDetails[245324] = { [251911] = { price = { currencyID = 2815, amount = 1500 }, displayZone = "Undermine" }}
 Gallery.VendorDetails[245325] = { [251911] = { price = { currencyID = 2815, amount = 1000 }, displayZone = "Undermine" }}
 Gallery.VendorDetails[260700] = { [251911] = { price = { currencyID = 2815, amount = 300 }, displayZone = "Undermine" }}
+end
+
+do -- 🏪 VENDOR NPC: 251921 (Arcanist Peroleth Horde)
 Gallery.VendorDetails[239606] = { [251921] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[241062] = { [251921] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[245463] = { [251921] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar" }}
@@ -4654,24 +5576,26 @@ Gallery.VendorDetails[245479] = { [251921] = { price = { currencyID = 1560, amou
 Gallery.VendorDetails[245480] = { [251921] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "The Honorbound", rank = "Honored" } }}
 Gallery.VendorDetails[245481] = { [251921] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "The Honorbound", rank = "Revered" } }}
 Gallery.VendorDetails[245483] = { [251921] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Zuldazar" }}
+end
+
+do -- 🏪 VENDOR NPC: 252043 (Halenthos Brightstride Horde)
 Gallery.VendorDetails[245411] = { [252043] = { priceText = "2000 ", displayZone = "Dalaran" }}
 Gallery.VendorDetails[253251] = { [252043] = { priceText = "200 ", displayZone = "Dalaran" }}
+end
 
-
-Gallery.VendorDetails[256168] = { [252312] = { price = { currencyID = 2003, amount = 10 }, displayZone = " Dornogal" }} --Draconic Sconce
-Gallery.VendorDetails[247908] = { [252312] = { price = { { priceText = "30" }, { currencyID = 1220, amount = 50 } }, displayZone = "Dornogal" }}--Nightborne Lantern
-Gallery.VendorDetails[253168] = { 
-[252312] = { priceText = "20 ", displayZone = "Dornogal" },
-[50488] = { priceText = "20 ", displayZone = "Orgrimmar" },
-	}--Earthen Storage Crate
+do -- 🏪 VENDOR NPC: 252312 (Second Chair Pawdo)
 Gallery.VendorDetails[245259] = { [252312] = { priceText = "50 ", displayZone = "Dornogal" }} --Small Val'sharah Bookcase
 Gallery.VendorDetails[246487] = { [252312] = { priceText = "75 ", displayZone = "Dornogal" }} --Gnomish Tesla Coil
 Gallery.VendorDetails[246601] = { [252312] = { price = { { itemID = 166846, amount = 10 } }, displayZone = "Dornogal" }} --Bolt Chair
+Gallery.VendorDetails[247908] = { [252312] = { price = { { priceText = "30" }, { currencyID = 1220, amount = 50 } }, displayZone = "Dornogal" }}--Nightborne Lantern
 Gallery.VendorDetails[247915] = { [252312] = { priceText = "100 ", displayZone = "Dornogal" }} --Square Suramar Table
 Gallery.VendorDetails[248116] = { [252312] = { priceText = "75 ", displayZone = "Dornogal" }} --Valdrakken Chandelier
 Gallery.VendorDetails[248934] = { [252312] = { priceText = "1500 ", displayZone = "Dornogal" }} --Golden Cloud Serpent Treasure Chest
 Gallery.VendorDetails[253173] = { [252312] = { priceText = "20 ", displayZone = "Dornogal" }} --Meadery Storage Barrel
+Gallery.VendorDetails[256168] = { [252312] = { price = { currencyID = 2003, amount = 10 }, displayZone = " Dornogal" }} --Draconic Sconce
+end
 
+do -- 🏪 VENDOR NPC: 252313 (Caspian Alliance)
 Gallery.VendorDetails[245984] = { [252313] = { price = { currencyID = 1560, amount = 350 }, displayZone = "Stormsong Valley" }}
 Gallery.VendorDetails[252394] = { [252313] = { price = { currencyID = 1560, amount = 550 }, displayZone = "Stormsong Valley", requirement = { type = "reputation", faction = "Storm's Wake", rank = "Revered" } }}
 Gallery.VendorDetails[252395] = { [252313] = { price = { currencyID = 1560, amount = 450 }, displayZone = "Stormsong Valley" }}
@@ -4679,8 +5603,14 @@ Gallery.VendorDetails[252396] = { [252313] = { price = { currencyID = 1560, amou
 Gallery.VendorDetails[252398] = { [252313] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Stormsong Valley", requirement = { type = "reputation", faction = "Storm's Wake", rank = "Honored" } }}
 Gallery.VendorDetails[252652] = { [252313] = { price = { currencyID = 1560, amount = 800 }, displayZone = "Stormsong Valley", requirement = { type = "reputation", faction = "Storm's Wake", rank = "Revered" } }}
 Gallery.VendorDetails[252655] = { [252313] = { price = { currencyID = 1560, amount = 175 }, displayZone = "Stormsong Valley" }}
+end
+
+do -- 🏪 VENDOR NPC: 252316 (Delphine)
 Gallery.VendorDetails[252392] = { [252316] = { price = { currencyID = 1560, amount = 250 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252405] = { [252316] = { price = { currencyID = 1560, amount = 250 }, displayZone = "Tiragarde Sound" }}
+end
+
+do -- 🏪 VENDOR NPC: 252326 (T'lama Horde)
 Gallery.VendorDetails[243113] = { [252326] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "Zandalari Empire", rank = "Honored" } }}
 Gallery.VendorDetails[243130] = { [252326] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "Zandalari Empire", rank = "Honored" } }}
 Gallery.VendorDetails[244325] = { [252326] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Zuldazar" }}
@@ -4700,6 +5630,9 @@ Gallery.VendorDetails[245521] = { [252326] = { price = { currencyID = 1560, amou
 Gallery.VendorDetails[245522] = { [252326] = { price = { currencyID = 1560, amount = 1200 }, displayZone = "Zuldazar" }}
 Gallery.VendorDetails[256919] = { [252326] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "Zandalari Empire", rank = "Revered" } }}
 Gallery.VendorDetails[257399] = { [252326] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Zuldazar", requirement = { type = "reputation", faction = "Zandalari Empire", rank = "Revered" } }}
+end
+
+do -- 🏪 VENDOR NPC: 252345 (Pearl Barlow Alliance)
 Gallery.VendorDetails[245271] = { [252345] = { price = { currencyID = 1560, amount = 800 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252386] = { [252345] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252400] = { [252345] = { price = { currencyID = 1560, amount = 500 }, displayZone = "Tiragarde Sound" }}
@@ -4708,8 +5641,14 @@ Gallery.VendorDetails[252406] = { [252345] = { price = { currencyID = 1560, amou
 Gallery.VendorDetails[252653] = { [252345] = { price = { currencyID = 1560, amount = 650 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252654] = { [252345] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Tiragarde Sound" }}
 Gallery.VendorDetails[252754] = { [252345] = { price = { currencyID = 1560, amount = 800 }, displayZone = "Tiragarde Sound" }}
+end
+
+do -- 🏪 VENDOR NPC: 252498 (Corbin Branbell)
 Gallery.VendorDetails[245615] = { [252498] = { price = { currencyID = 1220, amount = 350 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245616] = { [252498] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah" }}
+end
+
+do -- 🏪 VENDOR NPC: 252605 (Aeeshna)
 Gallery.VendorDetails[262664] = { [252605] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[262665] = { [252605] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[262666] = { [252605] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
@@ -4722,7 +5661,9 @@ Gallery.VendorDetails[263045] = { [252605] = { price = { currencyID = 3363, amou
 Gallery.VendorDetails[263046] = { [252605] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[263047] = { [252605] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[263048] = { [252605] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
---Morta Gage	
+end
+
+do -- 🏪 VENDOR NPC: 252873 (Morta Gage)
 Gallery.VendorDetails[253174] = { [252873] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Arcantina" }}
 Gallery.VendorDetails[253175] = { [252873] = { price = { currencyID = 3316, amount = 2500 }, displayZone = "Arcantina" }}
 Gallery.VendorDetails[253176] = { [252873] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Arcantina" }}
@@ -4734,27 +5675,35 @@ Gallery.VendorDetails[253543] = { [252873] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[253544] = { [252873] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Arcantina" }}
 Gallery.VendorDetails[253598] = { [252873] = { price = { currencyID = 3316, amount = 8000 }, displayZone = "Arcantina" }}
 Gallery.VendorDetails[253700] = { [252873] = { price = { currencyID = 3316, amount = 2500 }, displayZone = "Arcantina" }}
-Gallery.VendorDetails[278038] = { [252873] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Arcantina" }}
---Gallery.VendorDetails[278044] = { [252873] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Arcantina"}}  Removed currently
-Gallery.VendorDetails[278694] = { [252873] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Arcantina"}}
 Gallery.VendorDetails[269316] = { [252873] = { priceText = "10", displayZone = "Arcantina" }}
---Chert		
+Gallery.VendorDetails[278038] = { [252873] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Arcantina" }}
+Gallery.VendorDetails[278694] = { [252873] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Arcantina"}}
+--Gallery.VendorDetails[278044] = { [252873] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Arcantina"}}  Removed currently
+end
+
+do -- 🏪 VENDOR NPC: 252887 (Chert)
 Gallery.VendorDetails[253020] = { [252887] = { price = { currencyID = 2815, amount = 500 }, displayZone = "The Ringing Deeps" }}
 Gallery.VendorDetails[253040] = { [252887] = { price = { currencyID = 2815, amount = 650 }, displayZone = "The Ringing Deeps" }}
 Gallery.VendorDetails[253172] = { [252887] = { price = { currencyID = 2815, amount = 850 }, displayZone = "The Ringing Deeps" }}
+end
+
+do -- 🏪 VENDOR NPC: 252901 (Cinnabar)
 Gallery.VendorDetails[253021] = { [252901] = { price = { currencyID = 2815, amount = 400 }, displayZone = "Isle of Dorn" }}
 Gallery.VendorDetails[253035] = { [252901] = { price = { currencyID = 2815, amount = 300 }, displayZone = "Isle of Dorn" }}
 Gallery.VendorDetails[253166] = { [252901] = { price = { currencyID = 2815, amount = 1100 }, displayZone = "Isle of Dorn" }}
---Garnett
-Gallery.VendorDetails[253163] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[252757] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[253038] = { [252910] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[253037] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[253034] = { [252910] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[252756] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[253023] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
-Gallery.VendorDetails[268727] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+end
 
+do -- 🏪 VENDOR NPC: 252910 (Garnett)
+Gallery.VendorDetails[252756] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[252757] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[253023] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[253034] = { [252910] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[253037] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[253038] = { [252910] = { price = { currencyID = 2815, amount = 250 }, displayZone = "Dornogal" }}
+Gallery.VendorDetails[253163] = { [252910] = { price = { currencyID = 2815, amount = 350 }, displayZone = "Dornogal" }}
+end
+
+do -- 🏪 VENDOR NPC: 252915 (Corlen Hordralin)
 Gallery.VendorDetails[253602] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253603] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253604] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
@@ -4768,312 +5717,10 @@ Gallery.VendorDetails[253617] = { [252915] = { priceText = "5000 ", displayZone 
 Gallery.VendorDetails[253618] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253619] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253620] = { [252915] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
---256828 (Dennia Silvertongue 62) 261231 (Tuuran 54) 261262 (Gabbi 54)
-Gallery.VendorDetails[285216] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[281107] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[276873] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[268339] = { 
-[261231] = { priceText = "2000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "2000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "2000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[268337] = { 
-[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
-	}	
-Gallery.VendorDetails[268340] = { 
-[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[268722] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[268338] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}	
-Gallery.VendorDetails[280556] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[280554] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}	
+end
 
-Gallery.VendorDetails[274731] = { 
-[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[274734] = { 
-[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[274736] = { 
-[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
-	}
---collabs
-Gallery.VendorDetails[264396] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[264397] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[264281] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264282] = {
-[256828] = { priceText = "750 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "750 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "750 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264283] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264278] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[263383] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[264279] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-	}
-Gallery.VendorDetails[264280] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-	}	
---[[
---roofus items
-Gallery.VendorDetails[259046] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[259093] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[259044] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[259045] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[259094] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264275] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264276] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-Gallery.VendorDetails[264277] = {
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
-}
-]]
-Gallery.VendorDetails[244668] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[245939] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[246414] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[248809] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[252666] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[252667] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[252668] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[252669] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}	
-Gallery.VendorDetails[256764] = { 
-[261231] = { priceText = "500 ", displayZone = "Stormwind" },
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259070] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259069] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259068] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259067] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259066] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259065] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259064] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259063] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259062] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259061] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259060] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259059] = { 
-[261231] = { priceText = "250 ", displayZone = "Stormwind" },
-[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259058] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259057] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259056] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-}
-Gallery.VendorDetails[259055] = { 
-[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
-[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
-}
-	
---grrgles
-Gallery.VendorDetails[263294] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}	
-Gallery.VendorDetails[263298] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[263299] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[263301] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[265389] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[263303] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[265394] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
-}
-Gallery.VendorDetails[265545] = {
-[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
-[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
-[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
-}
-Gallery.VendorDetails[260785] = {
-[256828] = { priceText = "1500 ", displayZone = "Silvermoon City" },
-[261231] = { priceText = "1500 ", displayZone = "Stormwind City" },
-[261262] = { priceText = "1500 ", displayZone = "Orgrimmar"  },
-}
-
+do -- 🏪 VENDOR NPC: 252916 (Hesta Forlath)
 Gallery.VendorDetails[244656] = { [252916] = { priceText = "150 ", displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[253522] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253523] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253524] = { [252917] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253525] = { [252917] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253526] = { [252917] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253599] = { [252917] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253600] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[253601] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[253606] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253609] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253610] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
@@ -5082,7 +5729,21 @@ Gallery.VendorDetails[253612] = { [252916] = { priceText = "1500 ", displayZone 
 Gallery.VendorDetails[253613] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253704] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
 Gallery.VendorDetails[253705] = { [252916] = { priceText = "1500 ", displayZone = "Silvermoon City" }}
+end
+
+do -- 🏪 VENDOR NPC: 252917 (Hesta Forlath)
+Gallery.VendorDetails[253522] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253523] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253524] = { [252917] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253525] = { [252917] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253526] = { [252917] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253599] = { [252917] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253600] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[253601] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 Gallery.VendorDetails[254235] = { [252917] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 252969 (Jocenna)
 Gallery.VendorDetails[245448] = { [252969] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Suramar", requirement = { type = "reputation", faction = "The Nightfallen", rank = "Exalted" } }}
 Gallery.VendorDetails[245558] = { [252969] = { price = { currencyID = 1220, amount = 225 }, displayZone = "Suramar" }}
 Gallery.VendorDetails[247842] = { [252969] = { price = { currencyID = 1220, amount = 600 }, displayZone = "Suramar" }}
@@ -5091,72 +5752,52 @@ Gallery.VendorDetails[247911] = { [252969] = { price = { currencyID = 1220, amou
 Gallery.VendorDetails[247914] = { [252969] = { price = { currencyID = 1220, amount = 400 }, displayZone = "Suramar" }}
 Gallery.VendorDetails[247917] = { [252969] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Suramar" }}
 Gallery.VendorDetails[248009] = { [252969] = { price = { currencyID = 1220, amount = 175 }, displayZone = "Suramar" }}
+end
+
+do -- 🏪 VENDOR NPC: 253067 (Silvrath)
 Gallery.VendorDetails[246706] = { [253067] = { price = { currencyID = 2003, amount = 100 }, displayZone = "Valdrakken" }}
 Gallery.VendorDetails[247223] = { [253067] = { price = { currencyID = 2003, amount = 175 }, displayZone = "Valdrakken" }}
-Gallery.VendorDetails[248103] = {
-[253067] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 14" } },
-[193015] = { price = { currencyID = 2003, amount = 300 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 14" } },
-}
 Gallery.VendorDetails[248104] = { [253067] = { price = { currencyID = 2003, amount = 150 }, displayZone = "Valdrakken" } }
-Gallery.VendorDetails[248112] = {
-[253067] = { price = { currencyID = 2003, amount = 400 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 6" } },
-[193015] = { price = { currencyID = 2003, amount = 400 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 6" } },
-}
 Gallery.VendorDetails[248651] = { [253067] = { price = { currencyID = 2003, amount = 600 }, displayZone = "Valdrakken" }}
-Gallery.VendorDetails[248652] = {
-[253067] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 20" } },
-[193015] = { price = { currencyID = 2003, amount = 250 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 20" } },
-}
 Gallery.VendorDetails[248653] = { [253067] = { price = { currencyID = 2003, amount = 50 }, displayZone = "Valdrakken" }}
 Gallery.VendorDetails[248655] = { [253067] = { price = { currencyID = 2003, amount = 200 }, displayZone = "Valdrakken" }}
-Gallery.VendorDetails[256169] = {
-[253067] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 3" } },
-[193015] = { price = { currencyID = 2003, amount = 500 }, displayZone = "Valdrakken", requirement = { type = "reputation", faction = "Valdrakken Accord", rank = "Renown 3" } },
-}
 Gallery.VendorDetails[256429] = { [253067] = { price = { currencyID = 2003, amount = 200 }, displayZone = "Valdrakken" }}
+end
+
+do -- 🏪 VENDOR NPC: 253086 (Jolinth)
 Gallery.VendorDetails[248656] = { [253086] = { price = { currencyID = 2118, amount = 1500 }, displayZone = "The Forbidden Reach" }}
-Gallery.VendorDetails[246108] = {
-[253227] = { priceText = "2000 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Honored" } },
-[49386] = { priceText = "2000 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Honored" } },
-}
-Gallery.VendorDetails[246425] = {
-[253227] = { priceText = "400 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Friendly" } },
-[49386] = { priceText = "400 ", displayZone = "Twilight Highlands", requirement = { type = "reputation", faction = "Wildhammer Clan", rank = "Friendly" } },
-}
+end
+
+do -- 🏪 VENDOR NPC: 253227 (Breana Bitterbrand)
 Gallery.VendorDetails[246427] = { [253227] = { priceText = "1000 ", displayZone = "Twilight Highlands" }}
 Gallery.VendorDetails[246428] = { [253227] = { priceText = "1500 ", displayZone = "Twilight Highlands" }}
+end
+
+do -- 🏪 VENDOR NPC: 253232 (Inge Brightview Alliance)
 Gallery.VendorDetails[246411] = { [253232] = { priceText = "700 ", displayZone = "Dun Morogh" }}
 Gallery.VendorDetails[246412] = { [253232] = { priceText = "450 ", displayZone = "Dun Morogh" }}
+end
+
+do -- 🏪 VENDOR NPC: 253235 (Dedric Sleetshaper Alliance)
 Gallery.VendorDetails[245426] = { [253235] = { priceText = "700 ", displayZone = "Dun Morogh" }}
 Gallery.VendorDetails[245427] = { [253235] = { priceText = "1200 ", displayZone = "Dun Morogh" }}
 Gallery.VendorDetails[256425] = { [253235] = { priceText = "350 ", displayZone = "Dun Morogh" }}
-Gallery.VendorDetails[238859] = {
-[253387] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Exalted" } },
-[106901] = { price = { currencyID = 1220, amount = 2000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Exalted" } },
-}
-Gallery.VendorDetails[251494] = {
-[253387] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Friendly" } },
-[106901] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Friendly" } },
-}	
+end
+
+do -- 🏪 VENDOR NPC: 253387 (Selfira Ambergrove)
 Gallery.VendorDetails[238860] = { [253387] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah" }}
-Gallery.VendorDetails[238861] = {
-[253387] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
-[106901] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
-}
-Gallery.VendorDetails[245261] = {
-[253387] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Revered" } },
-[106901] = { price = { currencyID = 1220, amount = 1000 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Revered" } },
-}
 Gallery.VendorDetails[245697] = { [253387] = { price = { currencyID = 1220, amount = 950 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245700] = { [253387] = { price = { currencyID = 1220, amount = 250 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245702] = { [253387] = { price = { currencyID = 1220, amount = 450 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245703] = { [253387] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah" }}
 Gallery.VendorDetails[245739] = { [253387] = { price = { currencyID = 1220, amount = 600 }, displayZone = "Val'sharah" }}
-Gallery.VendorDetails[264168] = {
-[253387] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
-[106901] = { price = { currencyID = 1220, amount = 750 }, displayZone = "Val'sharah", requirement = { type = "reputation", faction = "Dreamweavers", rank = "Honored" } },
-}
+end
+
+do -- 🏪 VENDOR NPC: 253434 (Sileas Duskvine)
 Gallery.VendorDetails[245701] = { [253434] = { price = { currencyID = 1220, amount = 175 }, displayZone = "Suramar" }}
+end
+
+do -- 🏪 VENDOR NPC: 254603 (Riica Alliance)
 Gallery.VendorDetails[247740] = { [254603] = { price = { currencyID = 1792, amount = 2000 }, displayZone = "Stormwind City" }}
 Gallery.VendorDetails[247741] = { [254603] = { price = { currencyID = 1792, amount = 1000 }, displayZone = "Stormwind City" }}
 Gallery.VendorDetails[247744] = { [254603] = { price = { currencyID = 1792, amount = 1000 }, displayZone = "Stormwind City" }}
@@ -5173,12 +5814,17 @@ Gallery.VendorDetails[247768] = { [254603] = { itemID = 137642, amount = 5, disp
 Gallery.VendorDetails[247769] = { [254603] = { itemID = 137642, amount = 5, displayZone = "Stormwind City" }}
 Gallery.VendorDetails[247770] = { [254603] = { itemID = 137642, amount = 2, displayZone = "Stormwind City" }}
 Gallery.VendorDetails[256896] = { [254603] = { price = { currencyID = 1792, amount = 450 }, displayZone = "Stormwind City" }}
+end
+
+do -- 🏪 VENDOR NPC: 254606 (Joruh Horde)
 Gallery.VendorDetails[247727] = { [254606] = { price = { currencyID = 1792, amount = 5000 }, displayZone = "Orgrimmar" }}
 Gallery.VendorDetails[247745] = { [254606] = { price = { currencyID = 1792, amount = 1000 }, displayZone = "Orgrimmar" }}
 Gallery.VendorDetails[247747] = { [254606] = { price = { currencyID = 1792, amount = 800 }, displayZone = "Orgrimmar" }}
 Gallery.VendorDetails[247759] = { [254606] = { price = { currencyID = 1792, amount = 600 }, displayZone = "Orgrimmar" }}
 Gallery.VendorDetails[247760] = { [254606] = { price = { currencyID = 1792, amount = 1200 }, displayZone = "Orgrimmar" }}
---sawtusk
+end
+
+do -- 🏪 VENDOR NPC: 254944 (Tajaka Sawtusk)
 Gallery.VendorDetails[253469] = { [254944] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[255648] = { [254944] = { price = { currencyID = 3316, amount = 2500 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[256925] = { [254944] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Zul'Aman" }}
@@ -5192,13 +5838,25 @@ Gallery.VendorDetails[264480] = { [254944] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[264481] = { [254944] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[264715] = { [254944] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Zul'Aman" }}
 Gallery.VendorDetails[278691] = { [254944] = { price = {currencyID = 3316, amount = 250}, displayZone = "Zul'Aman"}}
+end
 
+do -- 🏪 VENDOR NPC: 255095 (Kuvahn)
 Gallery.VendorDetails[264173] = {
 [255095] = { priceText = "5 ", displayZone = "Zul'Aman" },
 [255095] = { priceText = "5 ", displayZone = "Silvermoon City" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 255098 (Jan'zel)
+Gallery.VendorDetails[264006] = { [255098] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 255101 (Mynde)
 Gallery.VendorDetails[257393] = { [255101] = { price = { currencyID = 1155, amount = 50 }, displayZone = "Suramar" }}
 Gallery.VendorDetails[257598] = { [255101] = { price = { currencyID = 1155, amount = 125 }, displayZone = "Suramar" }}
+end
+
+do -- 🏪 VENDOR NPC: 255114 (Maku)
 Gallery.VendorDetails[245535] = { [255114] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[246407] = { [255114] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[246415] = { [255114] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Harandar" }}
@@ -5222,6 +5880,561 @@ Gallery.VendorDetails[264262] = { [255114] = { price = { currencyID = 3316, amou
 Gallery.VendorDetails[264266] = { [255114] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[265792] = { [255114] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
 Gallery.VendorDetails[266259] = { [255114] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Harandar" }}
+end
+
+do -- 🏪 VENDOR NPC: 255325 ("High Tides" Ren Horde) 255203 (Xiao Dan Alliance)
+Gallery.VendorDetails[235633] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[235675] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[235677] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[236675] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[236676] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[236677] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[236678] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[239075] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[242255] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244530] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244531] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244664] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244665] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244666] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245267] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245268] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245334] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245335] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245336] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245352] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245353] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245354] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245355] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245356] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245358] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245370] = {
+[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245375] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245376] = {
+[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245383] = {
+[255325] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245384] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245392] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245547] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245548] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245556] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246101] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246103] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246243] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246245] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246246] = {
+[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246247] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246248] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246502] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246934] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246935] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250092] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252037] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252038] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252417] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252659] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253589] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253592] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253593] = {
+[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258570] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258670] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[262962] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266233] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266249] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266250] = {
+[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[268029] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[268030] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[272359] = {
+[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255325 ("High Tides" Ren Horde) 255278 (Gronthul Horde) 255222 ("High Tides" Ren Alliance) 255203 (Xiao Dan Alliance)
+Gallery.VendorDetails[245393] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+[255222] = { priceText = "100 ", displayZone = "Founder's Point" },
+[255278] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245394] = {
+[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
+[255222] = { priceText = "100 ", displayZone = "Founder's Point" },
+[255278] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[245395] = {
+[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
+[255222] = { priceText = "75 ", displayZone = "Founder's Point" },
+[255278] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255326 ("Len" Splinthoof Horde) 255325 ("High Tides" Ren Horde) 255213 (Faarden the Builder Alliance) 255203 (Xiao Dan Alliance)
+Gallery.VendorDetails[246106] = {
+[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
+[255326] = { priceText = "10 ", displayZone = "Razorwind Shores", hideInGallery = true },
+[255213] = { priceText = "10 ", displayZone = "Founder's Point", hideInGallery = true },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255326 ("Len" Splinthoof Horde) 255213 (Faarden the Builder Alliance)
+Gallery.VendorDetails[235523] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[242951] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[243334] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[244667] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245357] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245359] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245360] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245365] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245366] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245367] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245368] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245372] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245374] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245377] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245378] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245379] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245380] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245382] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245385] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245386] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245551] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245656] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245657] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245662] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246102] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246104] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246105] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246107] = {
+[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246109] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246219] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246588] = {
+[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246742] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246803] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246870] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246871] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246872] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246874] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246875] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246876] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[246877] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248400] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[249822] = {
+[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[249823] = {
+[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250095] = {
+[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250249] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250250] = {
+[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250251] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[250252] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252004] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252005] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252006] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252007] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252407] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252408] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252409] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252410] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252412] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252414] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[252416] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253018] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253590] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[253707] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258565] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258566] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258818] = {
+[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258819] = {
+[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[263025] = {
+[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[267084] = {
+[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255298 (Jehzar Starfall Horde) 255216 (Balen Starfinder Alliance)
 Gallery.VendorDetails[235994] = {
 [255216] = { priceText = "100 ", displayZone = "Founder's Point" },
 [255298] = { priceText = "100 ", displayZone = "Razorwind Shores" },
@@ -5253,6 +6466,14 @@ Gallery.VendorDetails[243242] = {
 Gallery.VendorDetails[243243] = {
 [255216] = { priceText = "75 ", displayZone = "Founder's Point" },
 [255298] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[243337] = {
+[255216] = { priceText = "50 ", displayZone = "Founder's Point" },
+[255298] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+}
+Gallery.VendorDetails[243338] = {
+[255216] = { priceText = "50 ", displayZone = "Founder's Point" },
+[255298] = { priceText = "50 ", displayZone = "Razorwind Shores" },
 }
 Gallery.VendorDetails[243495] = {
 [255216] = { priceText = "100 ", displayZone = "Founder's Point" },
@@ -5426,14 +6647,9 @@ Gallery.VendorDetails[267075] = {
 [255216] = { priceText = "75 ", displayZone = "Founder's Point" },
 [255298] = { priceText = "75 ", displayZone = "Razorwind Shores" },
 }
-Gallery.VendorDetails[243337] = {
-[255216] = { priceText = "50 ", displayZone = "Founder's Point" },
-[255298] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[243338] = {
-[255216] = { priceText = "50 ", displayZone = "Founder's Point" },
-[255298] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-}
+end
+
+do -- 🏪 VENDOR NPC: 255299 (Lefton Farrer Horde) 255218 (Argan Hammerfist Alliance)
 Gallery.VendorDetails[241623] = {
 [255218] = { priceText = "10 ", displayZone = "Founder's Point" },
 [255299] = { priceText = "10 ", displayZone = "Razorwind Shores" },
@@ -5490,6 +6706,203 @@ Gallery.VendorDetails[267202] = {
 [255218] = { priceText = "125 ", displayZone = "Founder's Point" },
 [255299] = { priceText = "125 ", displayZone = "Razorwind Shores" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 255319 ("Yen" Malone Horde) 255221 (Trevor Grenner Alliance)
+Gallery.VendorDetails[245298] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245299] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245300] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245327] = {
+[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245328] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245329] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245369] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245371] = {
+[255319] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "75 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245658] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245659] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245660] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[245661] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248635] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248639] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248640] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248641] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248642] = {
+[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248643] = {
+[255319] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248644] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248645] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248646] = {
+[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248647] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248648] = {
+[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248649] = {
+[255319] = { priceText = "125 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "125 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248802] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248803] = {
+[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[248811] = {
+[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[255644] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[255646] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258658] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[258659] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266239] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266240] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266241] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266242] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[266243] = {
+[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
+[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255319 ("Yen" Malone Horde) 255301 (Botanist Boh'an Horde) 255230 ("Yen" Malone Alliance) 255221 (Trevor Grenner Alliance)
+Gallery.VendorDetails[245301] = {
+[255319] = { priceText = "75 ", displayZone = "Razorwind Shores", hideInGallery = true },
+[255221] = { priceText = "75 ", displayZone = "Founder's Point" },
+[255230] = { priceText = "75 ", displayZone = "Founder's Point", hideInGallery = true },
+[255301] = { priceText = "75 ", displayZone = "Razorwind Shores" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255301 (Botanist Boh'an Horde) 255230 ("Yen" Malone Alliance) 255221 (Trevor Grenner Alliance)
+Gallery.VendorDetails[248337] = {
+[255221] = { priceText = "50 " },
+[255230] = { priceText = "50 ", hideInGallery = true },
+[255301] = { priceText = "50 " },
+}
+Gallery.VendorDetails[248338] = {
+[255221] = { priceText = "50 " },
+[255230] = { priceText = "50 ", hideInGallery = true },
+[255301] = { priceText = "50 " },
+}
+Gallery.VendorDetails[248339] = {
+[255221] = { priceText = "50 " },
+[255230] = { priceText = "50 ", hideInGallery = true },
+[255301] = { priceText = "50 " },
+}
+Gallery.VendorDetails[266244] = {
+[255221] = { priceText = "75 " },
+[255230] = { priceText = "75 ", hideInGallery = true },
+[255301] = { priceText = "75 " },
+}
+Gallery.VendorDetails[266245] = {
+[255221] = { priceText = "75 " },
+[255230] = { priceText = "75 ", hideInGallery = true },
+[255301] = { priceText = "75 " },
+}
+Gallery.VendorDetails[266443] = {
+[255221] = { priceText = "50 " },
+[255230] = { priceText = "50 ", hideInGallery = true },
+[255301] = { priceText = "50 " },
+}
+Gallery.VendorDetails[266444] = {
+[255221] = { priceText = "75 " },
+[255230] = { priceText = "75 ", hideInGallery = true },
+[255301] = { priceText = "75 " },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255278 (Gronthul Horde) 255222 ("High Tides" Ren Alliance)
 Gallery.VendorDetails[236653] = {
 [255222] = { priceText = "75 ", displayZone = "Founder's Point" },
 [255278] = { priceText = "75 ", displayZone = "Razorwind Shores" },
@@ -5810,6 +7223,16 @@ Gallery.VendorDetails[267088] = {
 [255222] = { priceText = "25 ", displayZone = "Founder's Point" },
 [255278] = { priceText = "25 ", displayZone = "Razorwind Shores" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 255325 ("High Tides" Ren Horde) 255222 ("High Tides" Ren Alliance)
+Gallery.VendorDetails[244778] = {
+[255325] = { priceText = "50", displayZone = "Razorwind Shores" },
+[255222] = { priceText = "50", displayZone = "Founder's Point" },
+}
+end
+
+do -- 🏪 VENDOR NPC: 255297 (Shon'ja Horde) 255228 ("Len" Splinthoof Alliance)
 Gallery.VendorDetails[244532] = {
 [255228] = { priceText = "10 ", displayZone = "Founder's Point" },
 [255297] = { priceText = "10 ", displayZone = "Razorwind Shores" },
@@ -6002,6 +7425,9 @@ Gallery.VendorDetails[268028] = {
 [255228] = { priceText = "10 ", displayZone = "Founder's Point" },
 [255297] = { priceText = "10 ", displayZone = "Razorwind Shores" },
 }
+end
+
+do -- 🏪 VENDOR NPC: 255301 (Botanist Boh'an Horde) 255230 ("Yen" Malone Alliance)
 Gallery.VendorDetails[248625] = {
 [255230] = { priceText = "150 ", displayZone = "Founder's Point" },
 [255301] = { priceText = "150 ", displayZone = "Razorwind Shores" },
@@ -6102,209 +7528,23 @@ Gallery.VendorDetails[266238] = {
 [255230] = { priceText = "150 ", displayZone = "Founder's Point" },
 [255301] = { priceText = "150 ", displayZone = "Razorwind Shores" },
 }
-Gallery.VendorDetails[245298] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245299] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245300] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245301] = {
-[255319] = { priceText = "75 ", displayZone = "Razorwind Shores", hideInGallery = true },
-[255221] = { priceText = "75 ", displayZone = "Founder's Point" },
-[255230] = { priceText = "75 ", displayZone = "Founder's Point", hideInGallery = true },
-[255301] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245327] = {
-[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245328] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245329] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245369] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245371] = {
-[255319] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245658] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245659] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245660] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245661] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248635] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248639] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248640] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248641] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248642] = {
-[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248643] = {
-[255319] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248644] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248645] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248646] = {
-[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248647] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248648] = {
-[255319] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248649] = {
-[255319] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248802] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248803] = {
-[255319] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248811] = {
-[255319] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[255644] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[255646] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258658] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258659] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266239] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266240] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266241] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266242] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266243] = {
-[255319] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255221] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
+end
 
+do -- 🏪 VENDOR NPC: 255495 (Rae'ana)
+Gallery.VendorDetails[271158] = { [255495] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 7 } }}
+Gallery.VendorDetails[273135] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+Gallery.VendorDetails[273142] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+Gallery.VendorDetails[273147] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+Gallery.VendorDetails[273157] = { [255495] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+Gallery.VendorDetails[273159] = { [255495] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Silvermoon City", requirement = { type = "renown", faction = "Ritual Sites", rank = 3 } }}
+Gallery.VendorDetails[276083] = { [255495] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" } }
+end
 
-
-
+do -- 🏪 VENDOR NPC: 256026 (Irodalmin)
 Gallery.VendorDetails[264003] = { [256026] = { priceText = "5 ", displayZone = "Silvermoon City" }}
-
-
-Gallery.VendorDetails[258262] = { [256783] = { price = { currencyID = 2815, amount = 350 }, displayZone = "The Ringing Deeps" }}
-Gallery.VendorDetails[258264] = { [256783] = { price = { currencyID = 2815, amount = 200 }, displayZone = "The Ringing Deeps" }}
-Gallery.VendorDetails[258265] = { [256783] = { price = { currencyID = 2815, amount = 1000 }, displayZone = "The Ringing Deeps" }}
-Gallery.VendorDetails[258267] = { [256783] = { price = { currencyID = 2815, amount = 750 }, displayZone = "The Ringing Deeps" }}
-
-Gallery.VendorDetails[258222] = { [256826] = { priceText = "100 ", displayZone = "Suramar" }}
-
-Gallery.VendorDetails[258742] = { [256946] = { priceText = "50 ", displayZone = "Talador" }}
-
-
-
-do--Thraxadar
-Gallery.VendorDetails[247785] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Revered" } }}
-Gallery.VendorDetails[264253] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Friendly" } }}
-Gallery.VendorDetails[264345] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Honored" } }}
 end
 
-do--Hawli
-Gallery.VendorDetails[264172] = { [258540] = { priceText = "5 ", displayZone = "Harandar" }}
-end
-
-do--Sathren Azuredawn
-Gallery.VendorDetails[243106] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[244538] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[244783] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[245282] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[245992] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[246458] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[251909] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[251911] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[251912] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[251914] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[253485] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[253488] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[254773] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[257367] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[262610] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[263211] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[263231] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[264248] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[264660] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[265106] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
-Gallery.VendorDetails[265631] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
-end
-
-do--Solelo
+do -- 🏪 VENDOR NPC: 256119 (Lonalo Horde) 256071 (Solelo Alliance)
 Gallery.VendorDetails[239177] = {
 [256071] = { priceText = "2000 ", displayZone = "Stormwind City" },
 [256119] = { priceText = "2000 ", displayZone = "Stormwind City" },
@@ -6331,1018 +7571,330 @@ Gallery.VendorDetails[246860] = {
 }
 end
 
-do--depthdiver
-Gallery.VendorDetails[258535] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
-Gallery.VendorDetails[258536] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
-Gallery.VendorDetails[258537] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
-Gallery.VendorDetails[258538] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
-Gallery.VendorDetails[264251] = { [260180] = { price = { currencyID = 3373, amount = 1000 }, displayZone = "Zul'Aman" }}
-Gallery.VendorDetails[264252] = { [260180] = { price = { currencyID = 3373, amount = 1000 }, displayZone = "Zul'Aman" }}
+do -- 🏪 VENDOR NPC: 256783 (Gabbun)
+Gallery.VendorDetails[258262] = { [256783] = { price = { currencyID = 2815, amount = 350 }, displayZone = "The Ringing Deeps" }}
+Gallery.VendorDetails[258264] = { [256783] = { price = { currencyID = 2815, amount = 200 }, displayZone = "The Ringing Deeps" }}
+Gallery.VendorDetails[258265] = { [256783] = { price = { currencyID = 2815, amount = 1000 }, displayZone = "The Ringing Deeps" }}
+Gallery.VendorDetails[258267] = { [256783] = { price = { currencyID = 2815, amount = 750 }, displayZone = "The Ringing Deeps" }}
 end
 
-do--Void Researcher Aemely
-Gallery.VendorDetails[262351] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[262472] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[262606] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[263240] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264340] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264493] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264508] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264656] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264657] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[264659] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
-Gallery.VendorDetails[267082] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+do -- 🏪 VENDOR NPC: 256826 (Mrgrgrl)
+Gallery.VendorDetails[258222] = { [256826] = { priceText = "100 ", displayZone = "Suramar" }}
 end
 
-do--random vendors
-
-Gallery.VendorDetails[244321] = {
-[86683] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86776] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86777] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86778] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86779] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
+do -- 🏪 VENDOR NPC: 261262 (Gabbi Horde) 261231 (Tuuran Alliance) 256828 (Dennia Silvertongue)
+Gallery.VendorDetails[256764] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
 }
-
-Gallery.VendorDetails[244322] = {
-[86683] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86776] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86777] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86778] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86779] = {
-price = { currencyID = 824, amount = 100 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
+Gallery.VendorDetails[259055] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
 }
-
-Gallery.VendorDetails[245444] = {
-[86683] = {
-price = { currencyID = 824, amount = 250 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86776] = {
-price = { currencyID = 824, amount = 250 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86777] = {
-price = { currencyID = 824, amount = 250 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86778] = {
-price = { currencyID = 824, amount = 250 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86779] = {
-price = { currencyID = 824, amount = 250 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
+Gallery.VendorDetails[259056] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
 }
-
-Gallery.VendorDetails[245445] = {
-[86683] = {
-price = { currencyID = 824, amount = 150 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86776] = {
-price = { currencyID = 824, amount = 150 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86777] = {
-price = { currencyID = 824, amount = 150 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86778] = {
-price = { currencyID = 824, amount = 150 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
-[86779] = {
-price = { currencyID = 824, amount = 150 },
-combineKey = "frostwall_rotating_garrison_vendor",
-combineLabel = "Frostwall rotating garrison vendor",
-combineZone = "Frostwall",
-},
+Gallery.VendorDetails[259057] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
 }
-
-Gallery.VendorDetails[246424] = { [13217] = { priceText = "1|Hitem:137642 " }}
-Gallery.VendorDetails[248337] = {
-[255221] = { priceText = "50 " },
-[255230] = { priceText = "50 ", hideInGallery = true },
-[255301] = { priceText = "50 " },
+Gallery.VendorDetails[259058] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[248338] = {
-[255221] = { priceText = "50 " },
-[255230] = { priceText = "50 ", hideInGallery = true },
-[255301] = { priceText = "50 " },
+Gallery.VendorDetails[259059] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[248339] = {
-[255221] = { priceText = "50 " },
-[255230] = { priceText = "50 ", hideInGallery = true },
-[255301] = { priceText = "50 " },
+Gallery.VendorDetails[259060] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[248796] = {
-[45417] = { priceText = "3000 ", hideInGallery = true  },
-[142115] = { priceText = "3000 " },
+Gallery.VendorDetails[259061] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[248808] = { [2483] = { priceText = "450 ", displayZone = "Northern Stranglethorn" }}
-Gallery.VendorDetails[255840] = {
-[68363] = { priceText = "8000 ", displayZone = "Deeprun Tram" },
-[68364] = { priceText = "8000 ", displayZone = "Brawl'gar Arena" },
+Gallery.VendorDetails[259062] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[256923] = { [241928] = { price = { currencyID = 3377, amount = 800 } }}
-Gallery.VendorDetails[259071] = {
-[68363] = { priceText = "4000 ", displayZone = "Deeprun Tram" },
-[68364] = { priceText = "4000 ", displayZone = "Brawl'gar Arena" },
+Gallery.VendorDetails[259063] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[263026] = {
-[68363] = { priceText = "500 ", displayZone = "Deeprun Tram" },
-[68364] = { priceText = "500 ", displayZone = "Brawl'gar Arena" },
+Gallery.VendorDetails[259064] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
 }
-Gallery.VendorDetails[263997] = { [243359] = { priceText = "5 " }}
-Gallery.VendorDetails[263998] = { [241451] = { priceText = "5 " }}
-Gallery.VendorDetails[263999] = { [257914] = { priceText = "5 " }}
-Gallery.VendorDetails[264000] = { [243350] = { priceText = "5 " }}
-Gallery.VendorDetails[264001] = { [241453] = { priceText = "5 " }}
-Gallery.VendorDetails[264002] = { [258507] = { priceText = "5 " }}
-Gallery.VendorDetails[264004] = { [243555] = { priceText = "5 " }}
-Gallery.VendorDetails[264005] = { [258480] = { priceText = "5 " }}
-Gallery.VendorDetails[264006] = { [255098] = { priceText = "5 " }}
-Gallery.VendorDetails[264174] = { [243353] = { priceText = "5 " }}
-Gallery.VendorDetails[264249] = { [241928] = { price = { currencyID = 3377, amount = 1600 } }}
-Gallery.VendorDetails[264254] = { [241928] = { price = { currencyID = 3377, amount = 800 } }}
+Gallery.VendorDetails[259065] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[259066] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[259067] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[259068] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[259069] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[259070] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+}
+Gallery.VendorDetails[260785] = {
+[256828] = { priceText = "1500 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1500 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1500 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[263294] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}	
+Gallery.VendorDetails[263298] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[263241] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[263299] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[263301] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[263303] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[263383] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[264278] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[264279] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[264280] = { 
+[261231] = { priceText = "250 ", displayZone = "Stormwind" },
+[256828] = { priceText = "250 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "250 ", displayZone = "Orgrimmar" },
+	}	
+Gallery.VendorDetails[264281] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264282] = {
+[256828] = { priceText = "750 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "750 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "750 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264283] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264396] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[264397] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[265389] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[265394] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
+}
+Gallery.VendorDetails[265545] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[268337] = { 
+[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
+	}	
+Gallery.VendorDetails[268338] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}	
+Gallery.VendorDetails[268339] = { 
+[261231] = { priceText = "2000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "2000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "2000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[268340] = { 
+[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[268722] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[274731] = { 
+[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[274734] = { 
+[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[274736] = { 
+[261231] = { priceText = "5000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "5000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "5000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[276873] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[280554] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}	
+Gallery.VendorDetails[280556] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[281107] = { 
+[261231] = { priceText = "500 ", displayZone = "Stormwind" },
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+	}
+Gallery.VendorDetails[285216] = { 
+[261231] = { priceText = "1000 ", displayZone = "Stormwind" },
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar" },
+	}
+--[[
+--roofus items
+Gallery.VendorDetails[259046] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[259093] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[259044] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[259045] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[259094] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264275] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264276] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+Gallery.VendorDetails[264277] = {
+[256828] = { priceText = "1000 ", displayZone = "Silvermoon City" },
+[261231] = { priceText = "1000 ", displayZone = "Stormwind City" },
+[261262] = { priceText = "1000 ", displayZone = "Orgrimmar"  },
+}
+]]
 end
 
-do-- Construct Ali'a
-Gallery.VendorDetails[278369] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278372] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278376] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278380] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[250868] = { [258181] = { price = { currencyID = 3392, amount = 350 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[250870] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[253449] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278123] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278126] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278130] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278134] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278145] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278148] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[278151] = { [258181] = { price = { currencyID = 3392, amount = 350 }, displayZone = "Silvermoon City" }}
+do -- 🏪 VENDOR NPC: 256828 (Dennia Silvertongue)
+Gallery.VendorDetails[244668] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[245939] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[246414] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[248809] = { [256828] = { priceText = "15000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[252666] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[252667] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[252668] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[252669] = { [256828] = { priceText = "5000 ", displayZone = "Silvermoon City" }}	
 end
 
-do--Construct Ali'a
-Gallery.VendorDetails[265681] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265682] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265683] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265684] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265685] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265686] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265687] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265688] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265689] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265690] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265691] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265692] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265694] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265797] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265796] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265795] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265696] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265697] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265698] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265699] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265700] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265701] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265702] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265703] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265704] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265705] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265706] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265707] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265708] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265794] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265798] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[265799] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+do -- 🏪 VENDOR NPC: 256946 (Duskcaller Erthix)
+Gallery.VendorDetails[258742] = { [256946] = { priceText = "50 ", displayZone = "Talador" }}
 end
 
-do--Disguised Decor Vendor
-Gallery.VendorDetails[268457] = { [264056] = { price = { currencyID = 3316, amount = 50 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[269613] = { [264056] = { price = { currencyID = 3316, amount = 30 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[269614] = { [264056] = { price = { currencyID = 3316, amount = 15 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[269636] = { [264056] = { price = { currencyID = 3316, amount = 15 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[269641] = { [264056] = { price = { currencyID = 3316, amount = 50 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[271162] = { [264056] = { price = { currencyID = 3316, amount = 120 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272441] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272442] = { [264056] = { price = { currencyID = 3316, amount = 20 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272443] = { [264056] = { price = { currencyID = 3316, amount = 20 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272444] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272445] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[272446] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
+do -- 🏪 VENDOR NPC: 257168 (Throska)
+Gallery.VendorDetails[247776] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[279455] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[279458] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
 end
 
-------------------------------------------------------------
----Coiled Isle Vendors
-------------------------------------------------------------
-do-- Firetender Zab'ni (The Coiled Isle) 58.6, 45.9
-
-Gallery.VendorDetails[263873] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[271851] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[279285] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[279292] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[280218] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[279452] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[279508] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}	
-Gallery.VendorDetails[271176] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[271609] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[248962] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[271175] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[281580] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[281582] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[244345] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
-end
-
-do -- Second Mate Sluggs
-Gallery.VendorDetails[277921] = { [257598] = { price = { currencyID = 3316, amount = 500 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Exalted" } } }
-Gallery.VendorDetails[277923] = { [257598] = { price = { currencyID = 3316, amount = 150 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Friendly" } } }
-Gallery.VendorDetails[277925] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Revered" } } }
-Gallery.VendorDetails[277927] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Friendly" } } }
-Gallery.VendorDetails[277929] = { [257598] = { price = { currencyID = 3316, amount = 500 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Revered" } } }
-Gallery.VendorDetails[277931] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Honored" } } }
-end
-
-do-- Jan'sari the Watchful (The Coiled Isle)
-Gallery.VendorDetails[271177] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
-Gallery.VendorDetails[269778] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
-Gallery.VendorDetails[269779] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
-Gallery.VendorDetails[276457] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
-Gallery.VendorDetails[276459] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
-Gallery.VendorDetails[264271] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
-Gallery.VendorDetails[267377] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
-Gallery.VendorDetails[264331] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
-Gallery.VendorDetails[263316] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
-Gallery.VendorDetails[277323] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
-Gallery.VendorDetails[249765] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
-Gallery.VendorDetails[277271] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
-Gallery.VendorDetails[277273] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
-Gallery.VendorDetails[277275] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
-Gallery.VendorDetails[277280] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
-end
-
-do--Er'Inye
-Gallery.VendorDetails[279919] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[279922] = { [272751] = { price = {currencyID = 3448, amount = 2500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[266169] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[253455] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[253473] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[271850] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[267378] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"   }}
-Gallery.VendorDetails[279917] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[275578] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[275628] = { [272751] = {price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle"  }}
-Gallery.VendorDetails[272362] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[269637] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[271358] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[271604] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"   }}
-Gallery.VendorDetails[281573] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[281620] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[280764] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
-Gallery.VendorDetails[281577] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle" }}
-end
-
-
------------------------------------------------------------
----Housing Vendors
-------------------------------------------------------------
-do--Trevor and Yen
-Gallery.VendorDetails[266244] = {
-[255221] = { priceText = "75 " },
-[255230] = { priceText = "75 ", hideInGallery = true },
-[255301] = { priceText = "75 " },
-}
-Gallery.VendorDetails[266245] = {
-[255221] = { priceText = "75 " },
-[255230] = { priceText = "75 ", hideInGallery = true },
-[255301] = { priceText = "75 " },
-}
-Gallery.VendorDetails[266443] = {
-[255221] = { priceText = "50 " },
-[255230] = { priceText = "50 ", hideInGallery = true },
-[255301] = { priceText = "50 " },
-}
-Gallery.VendorDetails[266444] = {
-[255221] = { priceText = "75 " },
-[255230] = { priceText = "75 ", hideInGallery = true },
-[255301] = { priceText = "75 " },
-}
-end
-
-do--Harlowe Marl
-Gallery.VendorDetails[264915] = { [257897] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264916] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264917] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264918] = { [257897] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264919] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264920] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264921] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264922] = { [257897] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264923] = { [257897] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264924] = { [257897] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[264925] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[265032] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[265541] = { [257897] = { price = { currencyID = 3363, amount = 1 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do--Klasa
-Gallery.VendorDetails[245400] = {
-[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
-[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245401] = {
-[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
-[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245402] = {
-[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
-[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245403] = {
-[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
-[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245404] = {
-[256750] = { priceText = "10 ", displayZone = "Founder's Point" },
-[240465] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-}
-
-end
-
-do-- high tides ren	
-Gallery.VendorDetails[235633] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[235675] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[235677] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[236675] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[236676] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[236677] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[236678] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[239075] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[242255] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244530] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244531] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244664] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244665] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244666] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244778] = {
-[255325] = { priceText = "50", displayZone = "Razorwind Shores" },
-[255222] = { priceText = "50", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245267] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245268] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245334] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245335] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245336] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245352] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245353] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245354] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245355] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245356] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245358] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245370] = {
-[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245375] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245376] = {
-[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245383] = {
-[255325] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245384] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245392] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245393] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-[255222] = { priceText = "100 ", displayZone = "Founder's Point" },
-[255278] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245394] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-[255222] = { priceText = "100 ", displayZone = "Founder's Point" },
-[255278] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245395] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-[255222] = { priceText = "75 ", displayZone = "Founder's Point" },
-[255278] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-}
-Gallery.VendorDetails[245547] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245548] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245556] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246101] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246103] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246106] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-[255326] = { priceText = "10 ", displayZone = "Razorwind Shores", hideInGallery = true },
-[255213] = { priceText = "10 ", displayZone = "Founder's Point", hideInGallery = true },
-}
-Gallery.VendorDetails[246243] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246245] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246246] = {
-[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246247] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246248] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246502] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246934] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246935] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250092] = {
-[255325] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252037] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252038] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252417] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252659] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253589] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253592] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253593] = {
-[255325] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258570] = {
-[255325] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258670] = {
-[255325] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[262962] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266233] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266249] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[266250] = {
-[255325] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[268029] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[268030] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[272359] = {
-[255325] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255203] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-end	
-
-do--len
-Gallery.VendorDetails[235523] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[242951] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[243334] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[244667] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245357] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245359] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245360] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245365] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245366] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245367] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245368] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245372] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245374] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245377] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245378] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245379] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245380] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245382] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245385] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245386] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245551] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245656] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245657] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[245662] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246102] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246104] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246105] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246107] = {
-[255326] = { priceText = "125 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "125 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246109] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246219] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246588] = {
-[255326] = { priceText = "150 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "150 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246742] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246803] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246870] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246871] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246872] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246874] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246875] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246876] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[246877] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[248400] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[249822] = {
-[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[249823] = {
-[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250095] = {
-[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250249] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250250] = {
-[255326] = { priceText = "10 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "10 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250251] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[250252] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252004] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252005] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252006] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252007] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252407] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252408] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252409] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252410] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252412] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252414] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[252416] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253018] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253590] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[253707] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258565] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258566] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258818] = {
-[255326] = { priceText = "75 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "75 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[258819] = {
-[255326] = { priceText = "25 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "25 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[263025] = {
-[255326] = { priceText = "100 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "100 ", displayZone = "Founder's Point" },
-}
-Gallery.VendorDetails[267084] = {
-[255326] = { priceText = "50 ", displayZone = "Razorwind Shores" },
-[255213] = { priceText = "50 ", displayZone = "Founder's Point" },
-}
-end
-
-do--cousin Shortkaf
-Gallery.VendorDetails[248404] = { [249741] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do-- Unquestionably Griftah
-Gallery.VendorDetails[276312] = { [267870] = {  price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[263875] = { [267870] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[244344] = { [267870] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do-- Agratha|Perry
-Gallery.VendorDetails[277121] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277142] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277144] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277149] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277160] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277163] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[277138] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
-Gallery.VendorDetails[263880] = {
-[267794] = { priceText = "50 ", displayZone = "Razorwind" },
-[267795] = { priceText = "50 ", displayZone = "Founders" },
-}
---[[Gallery.VendorDetails[276246] = {
-[267794] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind" },
-[267795] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founders" },
-}]]
-Gallery.VendorDetails[276230] = {
-[267794] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind" },
-[267795] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founders" },
-}
-end
-
-do--Devin Slatesmith and Merki
+do -- 🏪 VENDOR NPC: 257332 (Devin Slatesmith Alliance) 257257 (Merki Horde)
 Gallery.VendorDetails[280142] = {
 [257332] = { priceText = "25 ", displayZone = "Founders Point" },
 [257257] = { priceText = "25 ", displayZone = "Razorwind" },
@@ -7379,10 +7931,6 @@ Gallery.VendorDetails[280158] = {
 [257332] = { priceText = "25 ", displayZone = "Founders Point" },
 [257257] = { priceText = "25 ", displayZone = "Razorwind" },
 }
-Gallery.VendorDetails[280164] = {
-[257332] = { priceText = "75 ", displayZone = "Founders Point" },
-[257257] = { priceText = "75 ", displayZone = "Razorwind" },
-}
 Gallery.VendorDetails[280160] = {
 [257332] = { priceText = "100 ", displayZone = "Founders Point" },
 [257257] = { priceText = "100 ", displayZone = "Razorwind" },
@@ -7391,70 +7939,13 @@ Gallery.VendorDetails[280162] = {
 [257332] = { priceText = "75 ", displayZone = "Founders Point" },
 [257257] = { priceText = "75 ", displayZone = "Razorwind" },
 }
+Gallery.VendorDetails[280164] = {
+[257332] = { priceText = "75 ", displayZone = "Founders Point" },
+[257257] = { priceText = "75 ", displayZone = "Razorwind" },
+}
 end
 
-do--Throska
-Gallery.VendorDetails[279455] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[279458] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[247776] = { [257168] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do-- Griftah|
-Gallery.VendorDetails[263708] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274518] = { [260485] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274505] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274521] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274523] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274525] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274527] = { [260485] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[274529] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274531] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274533] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274535] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274537] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[274539] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[263317] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[255649] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do-- Taifa|
-Gallery.VendorDetails[280215] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280873] = { [268106] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280221] = { [268106] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280225] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280227] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point"  }}
-Gallery.VendorDetails[280230] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280232] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280234] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280236] = { [268106] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280238] = { [268106] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280240] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280242] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280244] = { [268106] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280846] = { [268106] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }} -- Beguiling Memories of the Sea
-Gallery.VendorDetails[280223] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point"  }}
-end
-
-do-- Timicky|
-Gallery.VendorDetails[280246] = { [271173] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280513] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280249] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280251] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280253] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280255] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280257] = { [271173] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"  }}
-Gallery.VendorDetails[280259] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280261] = { [271173] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280263] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280265] = { [271173] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280267] = { [271173] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
-Gallery.VendorDetails[280269] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280271] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280273] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
-Gallery.VendorDetails[280275] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
-end
-
-do--denightshade
+do -- 🏪 VENDOR NPC: 257321 (Fel'orei Moonstrider Alliance) 257303 (Den Nightshade Horde)
 Gallery.VendorDetails[280625] = {
     [257303] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores" },
 	[257321] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founder's Point" },
@@ -7462,6 +7953,22 @@ Gallery.VendorDetails[280625] = {
 Gallery.VendorDetails[280627] = {
     [257303] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores" },
 	[257321] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[280629] = {
+    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
+	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[280631] = {
+    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
+	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[280633] = {
+    [257303] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores" },
+	[257321] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founder's Point" },
+}
+Gallery.VendorDetails[280635] = {
+    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
+	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
 }
 Gallery.VendorDetails[280637] = {
     [257303] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores"},
@@ -7483,11 +7990,11 @@ Gallery.VendorDetails[280646] = {
     [257303] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores" },
 	[257321] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founder's Point" },
 }
-Gallery.VendorDetails[280633] = {
-    [257303] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores" },
-	[257321] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founder's Point" },
-}
 Gallery.VendorDetails[280650] = {
+    [257303] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores"},
+	[257321] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Founder's Point"},
+}
+Gallery.VendorDetails[280652] = {
     [257303] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores"},
 	[257321] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Founder's Point"},
 }
@@ -7499,27 +8006,460 @@ Gallery.VendorDetails[282347] = {
     [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
 	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
 }
-Gallery.VendorDetails[280635] = {
-    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
-	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
+end
+
+do -- 🏪 VENDOR NPC: 257598 (Second Mate Sluggs)
+Gallery.VendorDetails[277921] = { [257598] = { price = { currencyID = 3316, amount = 500 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Exalted" } } }
+Gallery.VendorDetails[277923] = { [257598] = { price = { currencyID = 3316, amount = 150 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Friendly" } } }
+Gallery.VendorDetails[277925] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Revered" } } }
+Gallery.VendorDetails[277927] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Friendly" } } }
+Gallery.VendorDetails[277929] = { [257598] = { price = { currencyID = 3316, amount = 500 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Revered" } } }
+Gallery.VendorDetails[277931] = { [257598] = { price = { currencyID = 3316, amount = 250 }, displayZone = "The Coiled Isle", requirement = { type = "reputation", faction = "Captain Tokka", rank = "Honored" } } }
+end
+
+do -- 🏪 VENDOR NPC: 257897 (Harlowe Marl)
+Gallery.VendorDetails[264915] = { [257897] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264916] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264917] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264918] = { [257897] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264919] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264920] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264921] = { [257897] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264922] = { [257897] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264923] = { [257897] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264924] = { [257897] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[264925] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[265032] = { [257897] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[265541] = { [257897] = { price = { currencyID = 3363, amount = 1 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 257914 (Quelis)
+Gallery.VendorDetails[263999] = { [257914] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 258181 (Construct Ali'a)
+Gallery.VendorDetails[250868] = { [258181] = { price = { currencyID = 3392, amount = 350 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[250870] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[253449] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265681] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265682] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265683] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265684] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265685] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265686] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265687] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265688] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265689] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265690] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265691] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265692] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265694] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265696] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265697] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265698] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265699] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265700] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265701] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265702] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265703] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265704] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265705] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265706] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265707] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265708] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265794] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265795] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265796] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265797] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265798] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[265799] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278123] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278126] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278130] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278134] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278145] = { [258181] = { price = { currencyID = 3392, amount = 200 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278148] = { [258181] = { price = { currencyID = 3392, amount = 100 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278151] = { [258181] = { price = { currencyID = 3392, amount = 350 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278369] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278372] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278376] = { [258181] = { price = { currencyID = 3392, amount = 600 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[278380] = { [258181] = { price = { currencyID = 3392, amount = 400 }, displayZone = "Silvermoon City" }}
+end
+
+do -- 🏪 VENDOR NPC: 258328 (Thraxadar)
+Gallery.VendorDetails[247785] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Revered" } }}
+Gallery.VendorDetails[264253] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Friendly" } }}
+Gallery.VendorDetails[264345] = { [258328] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Masters' Perch", requirement = { type = "reputation", faction = "Slayer's Duellum", rank = "Honored" } }}
+end
+
+do -- 🏪 VENDOR NPC: 258480 (Amwa'ana)
+Gallery.VendorDetails[264005] = { [258480] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 258507 (Mowaia)
+Gallery.VendorDetails[264002] = { [258507] = { priceText = "5 " }}
+end
+
+do -- 🏪 VENDOR NPC: 258540 (Hawli)
+Gallery.VendorDetails[264172] = { [258540] = { priceText = "5 ", displayZone = "Harandar" }}
+end
+
+do -- 🏪 VENDOR NPC: 259864 (Sathren Azuredawn)
+Gallery.VendorDetails[243106] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[244538] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[244783] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[245282] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[245992] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[246458] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[251909] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[251911] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[251912] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[251914] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[253485] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[253488] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[254773] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[257367] = { [259864] = { price = { currencyID = 3316, amount = 750 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[262610] = { [259864] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[263211] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[263231] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[264248] = { [259864] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[264660] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[265106] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
+Gallery.VendorDetails[265631] = { [259864] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Eversong Woods" }}
+end
+
+do -- 🏪 VENDOR NPC: 259922 (Void Researcher Aemely)
+Gallery.VendorDetails[262351] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[262472] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[262606] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[263240] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264340] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264493] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264508] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264656] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264657] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[264659] = { [259922] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Voidstorm" }}
+Gallery.VendorDetails[267082] = { [259922] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Voidstorm" }}
+end
+
+do -- 🏪 VENDOR NPC: 260180 (Depthdiver Tu'nakit)
+Gallery.VendorDetails[258535] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
+Gallery.VendorDetails[258536] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
+Gallery.VendorDetails[258537] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
+Gallery.VendorDetails[258538] = { [260180] = { price = { currencyID = 3373, amount = 750 }, displayZone = "Zul'Aman" }}
+Gallery.VendorDetails[264251] = { [260180] = { price = { currencyID = 3373, amount = 1000 }, displayZone = "Zul'Aman" }}
+Gallery.VendorDetails[264252] = { [260180] = { price = { currencyID = 3373, amount = 1000 }, displayZone = "Zul'Aman" }}
+end
+
+do -- 🏪 VENDOR NPC: 260485 (Griftah)
+Gallery.VendorDetails[255649] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[263317] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[263708] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274505] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274518] = { [260485] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274521] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274523] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274525] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274527] = { [260485] = { price = { currencyID = 3363, amount = 2 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[274529] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274531] = { [260485] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274533] = { [260485] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274535] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274537] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[274539] = { [260485] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 264056 (Decor Duel Vendor)
+Gallery.VendorDetails[268457] = { [264056] = { price = { currencyID = 3316, amount = 50 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[269613] = { [264056] = { price = { currencyID = 3316, amount = 30 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[269614] = { [264056] = { price = { currencyID = 3316, amount = 15 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[269636] = { [264056] = { price = { currencyID = 3316, amount = 15 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[269641] = { [264056] = { price = { currencyID = 3316, amount = 50 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[271162] = { [264056] = { price = { currencyID = 3316, amount = 120 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272441] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272442] = { [264056] = { price = { currencyID = 3316, amount = 20 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272443] = { [264056] = { price = { currencyID = 3316, amount = 20 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272444] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272445] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[272446] = { [264056] = { price = { currencyID = 3316, amount = 10 }, displayZone = "Silvermoon City" }}
+end
+
+do -- 🏪 VENDOR NPC: 265581 (Zuronar)
+Gallery.VendorDetails[267211] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
+Gallery.VendorDetails[276316] = { [265581] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Val or Naigtal" }}	
+Gallery.VendorDetails[276318] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
+Gallery.VendorDetails[276321] = { [265581] = { price = { currencyID = 3316, amount = 150 }, displayZone = "Val or Naigtal" }}	
+Gallery.VendorDetails[276429] = { [265581] = { price = { currencyID = 3316, amount = 250 }, displayZone = "Val or Naigtal" }}	
+Gallery.VendorDetails[276432] = { [265581] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Val or Naigtal" }}			
+end
+
+do -- 🏪 VENDOR NPC: 266188 (Estella Archtender)
+Gallery.VendorDetails[275865] = { [266188] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" }} 
+Gallery.VendorDetails[275867] = { [266188] = { price = { currencyID = 3316, amount = 350 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[275869] = { [266188] = { price = { currencyID = 3316, amount = 350 }, displayZone = "Silvermoon City" }} 
+Gallery.VendorDetails[275871] = { [266188] = { price = { currencyID = 3316, amount = 500 }, displayZone = "Silvermoon City" }}  
+Gallery.VendorDetails[275873] = { [266188] = { price = { currencyID = 3316, amount = 350 }, displayZone = "Silvermoon City" }}
+Gallery.VendorDetails[275879] = { [266188] = { price = { currencyID = 3316, amount = 350 }, displayZone = "Silvermoon City" }} 
+Gallery.VendorDetails[280050] = { [266188] = { price = { currencyID = 3316, amount = 1500 }, displayZone = "Silvermoon City" }}  
+end
+
+do -- 🏪 VENDOR NPC: 267795 (Perry Winkles Alliance) 267794 (Agratha Horde)
+Gallery.VendorDetails[263880] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
 }
-Gallery.VendorDetails[280631] = {
-    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
-	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
+Gallery.VendorDetails[276230] = {
+[267794] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind" },
+[267795] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founders" },
 }
-Gallery.VendorDetails[280629] = {
-    [257303] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores" },
-	[257321] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Founder's Point" },
+Gallery.VendorDetails[277121] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
 }
-Gallery.VendorDetails[280652] = {
-    [257303] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores"},
-	[257321] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Founder's Point"},
+Gallery.VendorDetails[277138] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+Gallery.VendorDetails[277142] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+Gallery.VendorDetails[277144] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+Gallery.VendorDetails[277149] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+Gallery.VendorDetails[277160] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+Gallery.VendorDetails[277163] = {
+[267794] = { priceText = "50 ", displayZone = "Razorwind" },
+[267795] = { priceText = "50 ", displayZone = "Founders" },
+}
+--[[Gallery.VendorDetails[276246] = {
+[267794] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind" },
+[267795] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Founders" },
+}]]
+end
+
+do -- 🏪 VENDOR NPC: 267870 (Special Griftah)
+Gallery.VendorDetails[244344] = { [267870] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[263875] = { [267870] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[276312] = { [267870] = {  price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 268106 (Taifa)
+Gallery.VendorDetails[280215] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280221] = { [268106] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280223] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point"  }}
+Gallery.VendorDetails[280225] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280227] = { [268106] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point"  }}
+Gallery.VendorDetails[280230] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280232] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280234] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280236] = { [268106] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280238] = { [268106] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280240] = { [268106] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280242] = { [268106] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280244] = { [268106] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280846] = { [268106] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }} -- Beguiling Memories of the Sea
+Gallery.VendorDetails[280873] = { [268106] = { price = { currencyID = 3363, amount = 5 }, displayZone = "Razorwind Shores or Founder's Point" }}
+end
+
+do -- 🏪 VENDOR NPC: 268228 (Jan'sari the Watchful)
+Gallery.VendorDetails[249765] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
+Gallery.VendorDetails[263316] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
+Gallery.VendorDetails[264271] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
+Gallery.VendorDetails[264331] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 3 } }}
+Gallery.VendorDetails[267377] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
+Gallery.VendorDetails[269778] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
+Gallery.VendorDetails[269779] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
+Gallery.VendorDetails[271177] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
+Gallery.VendorDetails[276457] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
+Gallery.VendorDetails[276459] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 15 } }}
+Gallery.VendorDetails[277271] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
+Gallery.VendorDetails[277273] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
+Gallery.VendorDetails[277275] = { [268228] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 11 } }}
+Gallery.VendorDetails[277280] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 7 } }}
+Gallery.VendorDetails[277323] = { [268228] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle", requirement = { type = "renown", faction = "Zul'jarra's Forces", rank = 18 } }}
+end
+
+do -- 🏪 VENDOR NPC: 270399 (Firetender Zab'ni)
+Gallery.VendorDetails[244345] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[248962] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[263873] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271175] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271176] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271609] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271851] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[279285] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[279292] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[279452] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[279508] = { [270399] = { price = {currencyID = 3316, amount = 500}, displayZone = "The Coiled Isle" }}	
+Gallery.VendorDetails[280218] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[281580] = { [270399] = { price = {currencyID = 3316, amount = 250}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[281582] = { [270399] = { price = {currencyID = 3316, amount = 150}, displayZone = "The Coiled Isle" }}
+end
+
+do -- 🏪 VENDOR NPC: 271173 (Timicky)
+Gallery.VendorDetails[280246] = { [271173] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280249] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280251] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280253] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280255] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280257] = { [271173] = { price = { currencyID = 3363, amount = 15 }, displayZone = "Razorwind Shores or Founder's Point"  }}
+Gallery.VendorDetails[280259] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280261] = { [271173] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280263] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280265] = { [271173] = { price = { currencyID = 3363, amount = 25 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280267] = { [271173] = { price = { currencyID = 3363, amount = 30 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280269] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280271] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280273] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point"}}
+Gallery.VendorDetails[280275] = { [271173] = { price = { currencyID = 3363, amount = 10 }, displayZone = "Razorwind Shores or Founder's Point" }}
+Gallery.VendorDetails[280513] = { [271173] = { price = { currencyID = 3363, amount = 20 }, displayZone = "Razorwind Shores or Founder's Point"}}
+end
+
+do -- 🏪 VENDOR NPC: 271604 (Holly Twinklebright Alliance) 271366 (Jolli Maxiboom Horde)
+Gallery.VendorDetails[248101] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[280335] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
+--[272042] = { priceText = "100" , displayZone = "Durotar" },
+--[272030] = { priceText = "100" , displayZone = "Dun Morogh" },
+}
+Gallery.VendorDetails[282051] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Simple Hallow's End Candle) 
+Gallery.VendorDetails[282072] = {
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Enchanted Hallow's End Candle) 
+Gallery.VendorDetails[282075] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Heartsbane Candle) 
+Gallery.VendorDetails[282077] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Spooky Scarecrow) 
+Gallery.VendorDetails[282081] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Candlelit Smiling Jack-o'-Lantern) "
+Gallery.VendorDetails[282083] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Unlit Smiling Jack-o'-Lantern) 
+Gallery.VendorDetails[282086] = { 
+[271604] = { priceText = "250" , displayZone = "Founders Point" },
+[271366] = { priceText = "250" , displayZone = "Razorwind Shores" },} -- W (Buckled Witch Hat) 
+Gallery.VendorDetails[282090] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Eternally Powered Glowskull) 
+Gallery.VendorDetails[282092] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" }, } -- W (Heartsbane Ritual Markings) 
+Gallery.VendorDetails[282095] = { 
+[271604] = { priceText = "500" , displayZone = "Founders Point" },
+[271366] = { priceText = "500" , displayZone = "Razorwind Shores" },} -- W (Ominous Heartsbane Banner) 
+Gallery.VendorDetails[282098] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, } -- W (Elaborate Heartsbane Doom Catcher)
+Gallery.VendorDetails[282100] = { 
+[271604] = { priceText = "100" , displayZone = "Founders Point" },
+[271366] = { priceText = "100" , displayZone = "Razorwind Shores" }, 
 }
 end
-------------------------------------------------------------
----PTR
-------------------------------------------------------------
-do--Mumples
+
+do -- 🏪 VENDOR NPC: 272751 (Skull of Er'inye)
+Gallery.VendorDetails[253455] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[253473] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[266169] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[267378] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"   }}
+Gallery.VendorDetails[269637] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271358] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[271604] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"   }}
+Gallery.VendorDetails[271850] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[272362] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[275578] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[275628] = { [272751] = {price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[279917] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[279919] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle"  }}
+Gallery.VendorDetails[279922] = { [272751] = { price = {currencyID = 3448, amount = 2500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[280764] = { [272751] = { price = {currencyID = 3448, amount = 750}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[281573] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[281577] = { [272751] = { price = {currencyID = 3448, amount = 500}, displayZone = "The Coiled Isle" }}
+Gallery.VendorDetails[281620] = { [272751] = { price = {currencyID = 3448, amount = 1500}, displayZone = "The Coiled Isle" }}
+end
+
+do -- 🏪 VENDOR NPC: 273472 (Cordula Wolfgang Alliance) 273470 (Spew Gutstout Horde) 273403 (Jack Alliance) 273402 (Echo Horde)
+Gallery.VendorDetails[282192] = { 
+[273402] = { price = { currencyID = 33226, amount = 20 }},
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273472] = { price = { currencyID = 33226, amount = 20 }},
+[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Candlelit Shrieking Jack-o'-Lantern) 
+Gallery.VendorDetails[282194] = { 
+[273402] = { price = { currencyID = 33226, amount = 20 }},
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273472] = { price = { currencyID = 33226, amount = 20 }},
+[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Candlelit Ogre Jack-o'-Lantern) 
+Gallery.VendorDetails[282196] = { 
+[273402] = { price = { currencyID = 33226, amount = 20 }},
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273472] = { price = { currencyID = 33226, amount = 20 }},
+[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Filled Candy Bucket) 
+Gallery.VendorDetails[282198] = { 
+[273402] = { price = { currencyID = 33226, amount = 20 }},
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273472] = { price = { currencyID = 33226, amount = 20 }},
+[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Unlit Shrieking Jack-o'-Lantern) 
+Gallery.VendorDetails[282200] = { 
+[273402] = { price = { currencyID = 33226, amount = 20 }},
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273472] = { price = { currencyID = 33226, amount = 20 }},
+[273470] = { price = { currencyID = 33226, amount = 20 }},} -- W (Unlit Ogre Jack-o'-Lantern) 
+Gallery.VendorDetails[282202] = { 
+[273402] = { price = { currencyID = 33226, amount = 15 }},
+[273403] = { price = { currencyID = 33226, amount = 15 }},
+[273472] = { price = { currencyID = 33226, amount = 15 }},
+[273470] = { price = { currencyID = 33226, amount = 15 }},} -- W (Elaborate Heartsbane Ritual Markings) 
+Gallery.VendorDetails[282204] = { 
+[273402] = { price = { currencyID = 33226, amount = 25 }},
+[273403] = { price = { currencyID = 33226, amount = 25 }},
+[273472] = { price = { currencyID = 33226, amount = 25 }},
+[273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Ominous Heartsbane Shrine) 
+Gallery.VendorDetails[282206] = { 
+[273402] = { price = { currencyID = 33226, amount = 15 }},
+[273403] = { price = { currencyID = 33226, amount = 15 }},
+[273472] = { price = { currencyID = 33226, amount = 15 }},
+[273470] = { price = { currencyID = 33226, amount = 15 }},} -- W (Heartsbane Stone Circle) 
+Gallery.VendorDetails[282208] = { 
+[273402] = { price = { currencyID = 33226, amount = 25 }},
+[273403] = { price = { currencyID = 33226, amount = 25 }},
+[273472] = { price = { currencyID = 33226, amount = 25 }},
+[273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Heartsbane Banner) 
+end
+
+do -- 🏪 VENDOR NPC: 273472 (Cordula Wolfgang Alliance) 273403 (Jack Alliance) 273402 (Echo Horde)
+Gallery.VendorDetails[282213] = { 
+[273402] = { price = { currencyID = 33226, amount = 25 }},
+[273403] = { price = { currencyID = 33226, amount = 25 }},
+[273472] = { price = { currencyID = 33226, amount = 25 }},
+[ 273470] = { price = { currencyID = 33226, amount = 25 }},} -- W (Looming Heartsbane Effigy) 
+end
+
+do -- 🏪 VENDOR NPC: 273403 (Jack Alliance) 273402 (Echo Horde)
+Gallery.VendorDetails[282289] = { 
+[273403] = { price = { currencyID = 33226, amount = 20 }},
+[273402] = { price = { currencyID = 33226, amount = 20 }},} -- W (Horrific Head of the Horseman) 
+end
+
+do -- 🏪 VENDOR NPC: 274062 (Mumples)
 Gallery.VendorDetails[282661] = { [274062] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }}
 Gallery.VendorDetails[282663] = { [274062] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }}
 Gallery.VendorDetails[282665] = { [274062] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }}
@@ -7541,221 +8481,7 @@ Gallery.VendorDetails[282695] = { [274062] = { price = { currencyID = 1813, amou
 Gallery.VendorDetails[282697] = { [274062] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }}
 end
 
-do--Acquirer Ta'gosh
-Gallery.VendorDetails[284216] = { [169524] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Oribos" }}  
-end
-
-do--Captain Lancy Revshon and  Sergeant De Vries 
-Gallery.VendorDetails[284223] = { 
-[49877] = { priceText = "250 ", displayZone = "Stormwind City" },
-[955] = { priceText = "250 ", displayZone = "Elwynn Forest" },
-}
-end
-
-do--Samia Inkling
-Gallery.VendorDetails[284579] = { [188623] = { price = { currencyID = 2003, amount = 500 }, displayZone = "The Waking Shores" }}
- end
- 
- do--Victor Esquivas
-Gallery.VendorDetails[284384] = { [143244] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Tiragarde Sound" }}
-end
-
-do--Adjutant Vortus
-Gallery.VendorDetails[281682] = { [127518] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Adjuta (Shielded Lightforged Pylon) 
-Gallery.VendorDetails[282024] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Decorative Lightforged Holo-Screen) 
-Gallery.VendorDetails[282113] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Tower) 
-Gallery.VendorDetails[282115] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Barricade) 
-Gallery.VendorDetails[282117] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Parapet) 
-Gallery.VendorDetails[282119] = { [127518] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Adjuta (Lightforged Holo-Shield) 
-Gallery.VendorDetails[282136] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Raw Argunite Supply) 
-Gallery.VendorDetails[282138] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Carved Argunite Supply) 
-Gallery.VendorDetails[282148] = { [127518] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Adjuta (Replica Crown of the Triumvirate) 
-Gallery.VendorDetails[282150] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Golden Argunite Crystal) 
-Gallery.VendorDetails[282152] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Celadon Argunite Crystal) 
-Gallery.VendorDetails[282154] = { [127518] = { price = { currencyID = 1220, amount = 150 }, displayZone = "Argus" }} -- Adjuta (Amethyst Argunite Crystal)
-Gallery.VendorDetails[282162] = { [127518] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Adjuta (Ceremonial Lightforged Standard) 
-end
-
-do--Vindicator Jaelaana
-Gallery.VendorDetails[282111] = { [127120] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Vi (Hanging Lightforged Standard) 
-Gallery.VendorDetails[282122] = { [127120] = { price = { currencyID = 1220, amount = 500 }, displayZone = "Argus" }} -- Vi (Gilded Stonework Altar) 
-Gallery.VendorDetails[282128] = { [127120] = { price = { currencyID = 1220, amount = 250 }, displayZone = "Argus" }} -- Vi (Argunite Sconce) 
-Gallery.VendorDetails[282130] = { [127120] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Vi (Standing Argunite Lamp) 
-Gallery.VendorDetails[282134] = { [127120] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Vi (Argunite Crystal Storage) 
-Gallery.VendorDetails[282142] = { [127120] = { price = { currencyID = 1220, amount = 250 }, displayZone = "Argus" }} -- Vi (Gleaming Lightforged Grindstone) 
-Gallery.VendorDetails[282146] = { [127120] = { price = { currencyID = 1220, amount = 300 }, displayZone = "Argus" }} -- Vi (Lightforged Control Console) 
-Gallery.VendorDetails[282156] = { [127120] = { price = { currencyID = 1220, amount = 200 }, displayZone = "Argus" }} -- Vi (Reinforced Empyrium Tile) 
-end
-
-do--Estella Archtender
-Gallery.VendorDetails[280050] = { [266188] = { price = { currencyID = 3316, amount = 1500 }, displayZone = "Silvermoon City" }}  
-Gallery.VendorDetails[275865] = { [266188] = { price = { currencyID = 3316, amount = 600 }, displayZone = "Silvermoon City" }} 
-Gallery.VendorDetails[275873] = { [266188] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[275879] = { [266188] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }} 
-Gallery.VendorDetails[275867] = { [266188] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }}
-Gallery.VendorDetails[275871] = { [266188] = { price = { currencyID = 3316, amount = 600 }, displayZone = "Silvermoon City" }}  
-Gallery.VendorDetails[275869] = { [266188] = { price = { currencyID = 3316, amount = 300 }, displayZone = "Silvermoon City" }} 
-end
-
-do--Fenwir
-Gallery.VendorDetails[284482] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Scarlet Drustvar Oak) 
-Gallery.VendorDetails[284484] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Scarlet Drustvar Thornwood) 
-Gallery.VendorDetails[284466] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Drustvar Glowcap Cluster) 
-Gallery.VendorDetails[284462] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Arching Crimson Ivy) 
-Gallery.VendorDetails[284474] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Snowbound Highroad Pine) 
-Gallery.VendorDetails[284476] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Lush Drustvar Witchfern)
-Gallery.VendorDetails[284478] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Withered Crimson Oak) 
-Gallery.VendorDetails[284480] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Tall Crimson Oak) 
-Gallery.VendorDetails[284486] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Short Drustvar Oak Stump) 
-Gallery.VendorDetails[284488] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Leaf Patch) 
-Gallery.VendorDetails[284490] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Leaf Clump) 
-Gallery.VendorDetails[284468] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Short Crimson Oak Stump) 
-Gallery.VendorDetails[284464] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Twisted Crimson Root) 
-Gallery.VendorDetails[284470] = { [274690] = { price = { currencyID = 1560, amount = 75 }, displayZone = "Drustvar" }} -- F (Withered Barrow-weed) 
-Gallery.VendorDetails[284472] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Shelfcap)
-end
-
-do--Hoarder Jena 
-Gallery.VendorDetails[283277] = { [135804] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Vol'dun" }} -- H (Wooden Vulpera Caravan) 
-Gallery.VendorDetails[283279] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Damaged Nomad's Makeshift Barricade) 
-Gallery.VendorDetails[283289] = { [135804] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- H (Nomad's Steel Lantern) 
-Gallery.VendorDetails[283297] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Vulpera Postbox) 
-Gallery.VendorDetails[283317] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Reinforced Nomad's Makeshift Barricade) 
-Gallery.VendorDetails[283319] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Vacant Buzzard Roost) 
-Gallery.VendorDetails[283323] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Nomad's Wooden Lamppost)
-Gallery.VendorDetails[283365] = { [135804] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Vol'dun" }} -- H (Caravan Smith's Anvil) 
-Gallery.VendorDetails[283305] = { [135804] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- H (Fortified Nomad's Makeshift Barricade) 
-end
-
-do--Jeni
-Gallery.VendorDetails[283269] = { [143325] = { price = { currencyID = 1560, amount = 300 }, displayZone = "Vol'dun" }} -- J (Vulpera War Banner) 
-Gallery.VendorDetails[283287] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Warped Water Gourd) 
-Gallery.VendorDetails[283293] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Serving Sundries) 
-Gallery.VendorDetails[283295] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Long Red Vulpera Cushion) 
-Gallery.VendorDetails[283307] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Mortar and Pestle) 
-Gallery.VendorDetails[283309] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Covered Serving Bowl) 
-Gallery.VendorDetails[283311] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Serving Bowl) 
-Gallery.VendorDetails[283313] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone == "Vol'dun" }} -- J (Nomad's Stone Pitcher) 
-Gallery.VendorDetails[283315] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Bowl Set) 
-Gallery.VendorDetails[283325] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Worn Water Gourd) 
-Gallery.VendorDetails[283327] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Water Gourd) 
-Gallery.VendorDetails[283329] = { [143325] = { price = { currencyID = 1560, amount = 200 }, displayZone = "Vol'dun" }} -- J (Nomad's Wooden Table) 
-Gallery.VendorDetails[283331] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Nomad's Stone Urn) 
-Gallery.VendorDetails[283333] = { [143325] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Vol'dun" }} -- J (Nomad's Refreshment Set) 
-Gallery.VendorDetails[283335] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Blue Vulpera Cushion) 
-Gallery.VendorDetails[283337] = { [143325] = { price = { currencyID = 1560, amount = 50 }, displayZone = "Vol'dun" }} -- J (Black Vulpera Cushion) 
-Gallery.VendorDetails[283343] = { [143325] = { price = { currencyID = 1560, amount = 400 }, displayZone = "Vol'dun" }} -- J (Ornate Vulpera Caravan) 
-end
-
-do--Mistress Mihaela
-Gallery.VendorDetails[284558] = { [156822] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} 
-Gallery.VendorDetails[284560] = { [156822] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} 
-Gallery.VendorDetails[284562] = { [156822] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} 
-Gallery.VendorDetails[284570] = { [156822] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }}
-  end
-  
- do--Verayn
-Gallery.VendorDetails[284554] = { [274686] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }} -- V (Confessor's Anima Jar) 
-Gallery.VendorDetails[284556] = { [274686] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} -- V (Sinfall Arched Bookcase) 
-Gallery.VendorDetails[284564] = { [274686] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} -- V (Venthyr Fence) 
-Gallery.VendorDetails[284566] = { [274686] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} -- V (Venthyr Fencepost) 
-Gallery.VendorDetails[284568] = { [274686] ={ price= { currencyID= 1813, amount= 300 }, displayZone= "Revendreth" }} -- V (Sinfall Dining Table)
-end
-
-do--Aithlyn
-Gallery.VendorDetails[283271] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Blooming Celestial Dreamleaf) 
-Gallery.VendorDetails[283275] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Small Shimmering Moonvine)
-Gallery.VendorDetails[283283] = { [158556] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Aithly (Fae Moonbough Cocoon) 
-Gallery.VendorDetails[283345] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Hanging Wildseed) 
-Gallery.VendorDetails[283370] = { [158556] = { price = { currencyID = 1813, amount = 650 }, displayZone = "Ardenweald" }} -- Aithly (Fae Moonbough Gate) 
-Gallery.VendorDetails[283376] = { [158556] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Aithly (Leaning Wildgrove Tree) 
-Gallery.VendorDetails[283265] = { [158556] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Aithly (Fae Lantern Blossom) 
-end
-
-do--Lunelle Ardenweld
-Gallery.VendorDetails[281670] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Anima-Infused Dreamcatcher) 
-Gallery.VendorDetails[283262] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Restored Night Fae Sigil) 
-Gallery.VendorDetails[283267] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Celestial Grovebush) 
-Gallery.VendorDetails[283273] = { [175419] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Ardenweald" }} -- Lu (Fae Moonbough Table) 
-Gallery.VendorDetails[283281] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Wildgrove Leaf Pile) 
-Gallery.VendorDetails[283285] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Lush Wildgrove Fern) 
-Gallery.VendorDetails[283339] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Starseed Sapling) 
-Gallery.VendorDetails[283341] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Dormant Wildseed) 
-Gallery.VendorDetails[282327] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Fae Animashroom)
-Gallery.VendorDetails[283381] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Lush Celestial Moonbough) 
-Gallery.VendorDetails[283383] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Leaning Celestial Orchid) 
-Gallery.VendorDetails[283385] = { [175419] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Ardenweald" }} -- Lu (Fae Animashroom Circle) 
-Gallery.VendorDetails[282714] = { [175419] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Ardenweald" }} -- Lu (Fae Anima Wall Lantern) 
-Gallery.VendorDetails[283379] = { [175419] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Ardenweald" }} -- Lu (Hanging Wildgrove Ivy) 
-end
-
-do--Nalcorn Talsen
-Gallery.VendorDetails[284498] = { [173003] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Maldraxxus" }} -- Nalc (Maldraxxi Anima Crystal) 
-Gallery.VendorDetails[284506] = { [173003] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Maldraxxus" }} -- Nalc (Suspended Lich Scroll) 
-end
-
-do--Collector Xorik 
-Gallery.VendorDetails[284492] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Open Bonewood Barrel) 
-Gallery.VendorDetails[284494] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Ossified Maldraxxi Spike) 
-Gallery.VendorDetails[284496] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Highback Bonewood Chair) 
-Gallery.VendorDetails[284500] = { [274682] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Maldraxxus" }} -- C (Maldraxxi Shielding Lattice) 
-Gallery.VendorDetails[284502] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Maldraxxi Horned Beast Skull) 
-end
-
-do--Curator IIlaris
-Gallery.VendorDetails[284508] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Lush Elysian Lotus) 
-Gallery.VendorDetails[284510] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Elysian Heart-Lotus) 
-Gallery.VendorDetails[284512] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Verdant Elysian Crownblossom) 
-Gallery.VendorDetails[284514] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Sparse Elysian Pondweed) 
-Gallery.VendorDetails[284516] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Skyplume) 
-Gallery.VendorDetails[284518] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Shrub) 
-Gallery.VendorDetails[284520] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Hanging Elysian Skyvy) 
-Gallery.VendorDetails[284522] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Lush Elysian Bellflower Bush) 
-Gallery.VendorDetails[284460] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone == "Bastion" }} --  (Kyrian Waymarker Plaque)
-Gallery.VendorDetails[284540] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Narrow Kyrian Drapes) 
-Gallery.VendorDetails[284542] = { [274668] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Bastion" }} --  (Kyrian Steward Effigy)
-Gallery.VendorDetails[284524] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Elysian Bulbflower) 
-Gallery.VendorDetails[284526] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Lush Elysian Lily) 
-Gallery.VendorDetails[284528] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Windswept Elysian Willow)
-Gallery.VendorDetails[284530] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Winged Elysian Spiralbloom) 
-Gallery.VendorDetails[284532] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Radiant Elysian Water Lily) 
-Gallery.VendorDetails[284534] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Grass) 
-Gallery.VendorDetails[284536] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Elysian Skyfrond) 
-Gallery.VendorDetails[284544] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Kyrian Waymarker) 
-Gallery.VendorDetails[284546] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Runic Kyrian Reliquary) 
-end
-
-do--Adjutant Nikos
-Gallery.VendorDetails[284538] = { [160470] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Anima-Powered Kyrian Oven) 
-Gallery.VendorDetails[284550] = { [160470] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Ornate Kyrian Glass Platform)
-end
-
-do--Curator IIlaris and Adjutant Nikos
-Gallery.VendorDetails[284548] = { 
-[160470] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" },
-[274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }, 
-}
-end
-
-do--Botanist Gril'ka
-Gallery.VendorDetails[284106] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Clover Cluster) 
-Gallery.VendorDetails[284108] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Wild Wheat) 
-Gallery.VendorDetails[284110] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Young Sentinel Tree) 
-Gallery.VendorDetails[284112] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Highmaul Sentinel Tree) 
-Gallery.VendorDetails[284118] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Spiritwood Oak Stump) 
-Gallery.VendorDetails[284120] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Sentinel Tree Root) 
-Gallery.VendorDetails[284122] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Stonecrag Sentinel Tree) 
-Gallery.VendorDetails[284126] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Aborius Pod Plant) 
-Gallery.VendorDetails[284128] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Gordawg Mossy Rock) 
-Gallery.VendorDetails[284130] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Heart Ivy) 
-Gallery.VendorDetails[284132] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Skysong Sentinel Tree) 
-Gallery.VendorDetails[284134] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Incineratus Grass Patch) 
-Gallery.VendorDetails[284116] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Mature Spiritwood Oak) 
-Gallery.VendorDetails[284114] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Wandering Sentinel Tree) 
-Gallery.VendorDetails[284124] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Kalandrios Lily)
-end
-
-do--Botanist Taania  
+do -- 🏪 VENDOR NPC: 274250 (Botanist Taania Alliance)
 Gallery.VendorDetails[283220] = { [274250] = { price = { currencyID = 824, amount = 200 }, displayZone = "Shadowmoon Valley" }} -- B (Small Shadowmoon Shadebrush) 
 Gallery.VendorDetails[283222] = { [274250] = { price = { currencyID = 824, amount = 200 }, displayZone = "Shadowmoon Valley" }} -- B (Overgrown Valuun Shrub) 
 Gallery.VendorDetails[283224] = { [274250] = { price = { currencyID = 824, amount = 200 }, displayZone = "Shadowmoon Valley" }} -- B (Verdant Mire Scale-Leaf) 
@@ -7772,10 +8498,81 @@ Gallery.VendorDetails[283244] = { [274250] = { price = { currencyID = 824, amoun
 Gallery.VendorDetails[283246] = { [274250] = { price = { currencyID = 824, amount = 400 }, displayZone = "Shadowmoon Valley" }} -- B (Verdant Shadowmoon Willow) 
 Gallery.VendorDetails[283248] = { [274250] = { price = { currencyID = 824, amount = 400 }, displayZone = "Shadowmoon Valley" }} -- B (Lunarfall Beech Tree)
 end
- 
-  
-  
-  
-  
-  
+
+do -- 🏪 VENDOR NPC: 274291 (Botanist Gril'ka Horde)
+Gallery.VendorDetails[284106] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Clover Cluster) 
+Gallery.VendorDetails[284108] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Wild Wheat) 
+Gallery.VendorDetails[284110] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Young Sentinel Tree) 
+Gallery.VendorDetails[284112] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Highmaul Sentinel Tree) 
+Gallery.VendorDetails[284114] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Wandering Sentinel Tree) 
+Gallery.VendorDetails[284116] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Mature Spiritwood Oak) 
+Gallery.VendorDetails[284118] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Spiritwood Oak Stump) 
+Gallery.VendorDetails[284120] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Sentinel Tree Root) 
+Gallery.VendorDetails[284122] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Stonecrag Sentinel Tree) 
+Gallery.VendorDetails[284124] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Kalandrios Lily)
+Gallery.VendorDetails[284126] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Aborius Pod Plant) 
+Gallery.VendorDetails[284128] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Gordawg Mossy Rock) 
+Gallery.VendorDetails[284130] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Nagrand Heart Ivy) 
+Gallery.VendorDetails[284132] = { [274291] = { price = { { priceText = "400" }, { currencyID = 824, amount = 400 } }, displayZone = "Nagrand" } } -- B (Skysong Sentinel Tree) 
+Gallery.VendorDetails[284134] = { [274291] = { price = { { priceText = "200" }, { currencyID = 824, amount = 200 } }, displayZone = "Nagrand" } } -- B (Incineratus Grass Patch) 
+end
+
+do -- 🏪 VENDOR NPC: 274668 (Curator Ilaros)
+Gallery.VendorDetails[284460] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone == "Bastion" }} --  (Kyrian Waymarker Plaque)
+Gallery.VendorDetails[284508] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Lush Elysian Lotus) 
+Gallery.VendorDetails[284510] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Elysian Heart-Lotus) 
+Gallery.VendorDetails[284512] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Verdant Elysian Crownblossom) 
+Gallery.VendorDetails[284514] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Sparse Elysian Pondweed) 
+Gallery.VendorDetails[284516] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Skyplume) 
+Gallery.VendorDetails[284518] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Shrub) 
+Gallery.VendorDetails[284520] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Hanging Elysian Skyvy) 
+Gallery.VendorDetails[284522] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Lush Elysian Bellflower Bush) 
+Gallery.VendorDetails[284524] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Elysian Bulbflower) 
+Gallery.VendorDetails[284526] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Lush Elysian Lily) 
+Gallery.VendorDetails[284528] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Windswept Elysian Willow)
+Gallery.VendorDetails[284530] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Winged Elysian Spiralbloom) 
+Gallery.VendorDetails[284532] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Radiant Elysian Water Lily) 
+Gallery.VendorDetails[284534] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Windswept Elysian Grass) 
+Gallery.VendorDetails[284536] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Elysian Skyfrond) 
+Gallery.VendorDetails[284540] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Narrow Kyrian Drapes) 
+Gallery.VendorDetails[284542] = { [274668] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Bastion" }} --  (Kyrian Steward Effigy)
+Gallery.VendorDetails[284544] = { [274668] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Bastion" }} --  (Kyrian Waymarker) 
+Gallery.VendorDetails[284546] = { [274668] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Bastion" }} --  (Runic Kyrian Reliquary) 
+end
+
+do -- 🏪 VENDOR NPC: 274682 (Collector Xorik)
+Gallery.VendorDetails[284492] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Open Bonewood Barrel) 
+Gallery.VendorDetails[284494] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Ossified Maldraxxi Spike) 
+Gallery.VendorDetails[284496] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Highback Bonewood Chair) 
+Gallery.VendorDetails[284500] = { [274682] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Maldraxxus" }} -- C (Maldraxxi Shielding Lattice) 
+Gallery.VendorDetails[284502] = { [274682] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Maldraxxus" }} -- C (Maldraxxi Horned Beast Skull) 
+end
+
+do -- 🏪 VENDOR NPC: 274686 (Verayn)
+Gallery.VendorDetails[284554] = { [274686] = { price = { currencyID = 1813, amount = 200 }, displayZone = "Revendreth" }} -- V (Confessor's Anima Jar) 
+Gallery.VendorDetails[284556] = { [274686] = { price = { currencyID = 1813, amount = 500 }, displayZone = "Revendreth" }} -- V (Sinfall Arched Bookcase) 
+Gallery.VendorDetails[284564] = { [274686] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} -- V (Venthyr Fence) 
+Gallery.VendorDetails[284566] = { [274686] = { price = { currencyID = 1813, amount = 300 }, displayZone = "Revendreth" }} -- V (Venthyr Fencepost) 
+Gallery.VendorDetails[284568] = { [274686] = { price = { currencyID = 1813, amount= 300 }, displayZone= "Revendreth" }} -- V (Sinfall Dining Table)
+end
+
+do -- 🏪 VENDOR NPC: 274690 (Fenwir Alliance)
+Gallery.VendorDetails[284462] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Arching Crimson Ivy) 
+Gallery.VendorDetails[284464] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Twisted Crimson Root) 
+Gallery.VendorDetails[284466] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Drustvar Glowcap Cluster) 
+Gallery.VendorDetails[284468] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Short Crimson Oak Stump) 
+Gallery.VendorDetails[284470] = { [274690] = { price = { currencyID = 1560, amount = 75 }, displayZone = "Drustvar" }} -- F (Withered Barrow-weed) 
+Gallery.VendorDetails[284472] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Shelfcap)
+Gallery.VendorDetails[284474] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Snowbound Highroad Pine) 
+Gallery.VendorDetails[284476] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Lush Drustvar Witchfern)
+Gallery.VendorDetails[284478] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Withered Crimson Oak) 
+Gallery.VendorDetails[284480] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Tall Crimson Oak) 
+Gallery.VendorDetails[284482] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Scarlet Drustvar Oak) 
+Gallery.VendorDetails[284484] = { [274690] = { price = { currencyID = 1560, amount = 150 }, displayZone = "Drustvar" }} -- F (Scarlet Drustvar Thornwood) 
+Gallery.VendorDetails[284486] = { [274690] = { price = { currencyID = 1560, amount = 100 }, displayZone = "Drustvar" }} -- F (Short Drustvar Oak Stump) 
+Gallery.VendorDetails[284488] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Leaf Patch) 
+Gallery.VendorDetails[284490] = { [274690] = { price = { currencyID = 1560, amount = 10 }, displayZone = "Drustvar" }} -- F (Drustvar Leaf Clump) 
+end
+
+
 end)(...);
