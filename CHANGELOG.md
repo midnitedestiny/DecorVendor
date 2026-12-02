@@ -1,5 +1,14 @@
 # Decor Vendor Changelog
 
+### Version 2.32
+
+* **Fixed:** Removed all  minBuild = 120107 from the files post Launch
+* **Fixed:** Added noxp = true to two neighborhood vendors
+
+### Version 2.30.2
+
+* **Fixed: Winter Veil:** Replaced Unreleased = True to nothing so they show up after launch
+
 ### Version 2.30.1
 
 * **Fixed: Slash Command Taint:** Removed a line in the localization loader that assigned to Blizzard's `SlashCmdList` global (`SlashCmdList = SlashCmdList or {}`), which could taint slash command handling. The `/dvlocale` command itself is unchanged and works exactly as before.

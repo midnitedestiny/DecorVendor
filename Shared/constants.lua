@@ -159,7 +159,7 @@ Gallery.Shared = Shared
 
 C.ADDON_PREFIX = C.ADDON_PREFIX or "|cff00ccff[Decor Vendor]|r "
 C.VERSION_TEXT = C.VERSION_TEXT or "Current Version %s"
-C.VERSION = C.VERSION or "2.30.1"
+C.VERSION = C.VERSION or "2.32"
 ------------------------------------------------
 -- Command Configuration
 -------------------------------------------------

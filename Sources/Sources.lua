@@ -460,17 +460,13 @@ end
 -- 12.1.7 vendors 
 -------------------------------------------------
 do
-DVD.npcs[277593] = {zone = "Founders Point", model3D = 148923, title = "Burlee Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x=54.4, y=32.7, mapID = 2352, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true  }
-DVD.npcs[277592] = {zone = "Razorwind Shores", model3D = 148925, title = "Roz Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x=52.4, y=54.3, mapID = 2351, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true   }
-DVD.npcs[277026] = {zone = "Ironforge", model3D = 148931, title = "T.J. Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x = 34.5, y = 69.0, mapID = 87, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true  }
-DVD.npcs[277030] = {zone = "Orgrimmar", model3D = 148926, title = "Max Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x = 52.2, y = 77.8, mapID = 85, worldEventID = 141, eventName = "Winter Veil", category = "holiday", unreleased = true   }
+DVD.npcs[277593] = {zone = "Founders Point", model3D = 148923, title = "Burlee Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x=54.4, y=32.7, mapID = 2352, worldEventID = 141, eventName = "Winter Veil", category = "holiday" }
+DVD.npcs[277592] = {zone = "Razorwind Shores", model3D = 148925, title = "Roz Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x=52.4, y=54.3, mapID = 2351, worldEventID = 141, eventName = "Winter Veil", category = "holiday"  }
+DVD.npcs[277026] = {zone = "Ironforge", model3D = 148931, title = "T.J. Jinglepocket", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "alliance", x = 34.5, y = 69.0, mapID = 87, worldEventID = 141, eventName = "Winter Veil", category = "holiday" }
+DVD.npcs[277030] = {zone = "Orgrimmar", model3D = 148926, title = "Max Copperpinch", expansion = 12, zoneGroup = "Strictly Winter Veil Vendors", faction = "horde", x = 52.2, y = 77.8, mapID = 85, worldEventID = 141, eventName = "Winter Veil", category = "holiday"  }
 
-
-
-
-
-DVD.npcs[275126] = { zone = "Postmasters office", model3D = 148124, title = "Sellemental", expansion = 7, zoneGroup = "Dalaran", faction = "neutral", x=38.5, y=41.6, mapID = 627, note = "Find the Lost mail to even access this vendor", minBuild = 120107}
-DVD.npcs[248599] = {zone = "Quillgrave", model3D = 131642, title = "Nib", expansion = 12, zoneGroup = "Quillgrave", faction = "neutral", noWaypoint = true, note = "Talebound Shop - addons do not run in Talebound, track in Midnight", minBuild = 120107}
+DVD.npcs[275126] = { zone = "Postmasters office", model3D = 148124, title = "Sellemental", expansion = 7, zoneGroup = "Dalaran", faction = "neutral", x=38.5, y=41.6, mapID = 627, note = "Find the Lost mail to even access this vendor"}
+DVD.npcs[248599] = {zone = "Quillgrave", model3D = 131642, title = "Nib", expansion = 12, zoneGroup = "Quillgrave", faction = "neutral", noWaypoint = true, note = "Talebound Shop - addons do not run in Talebound, track in Midnight"}
 
 
 end

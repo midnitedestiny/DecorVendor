@@ -2,7 +2,7 @@
 
 ## Title: |cffff0000D|r|cffff7f00e|r|cffffff00c|r|cff00ff00o|r|cff00bfffr|r |cffbf5af2V|r|cffff0000e|r|cffff7f00n|r|cffffff00d|r|cff00ff00o|r|cff00bfffr|r
 ## Author: MidniteDestiny
-## Version: 2.30.1
+## Version: 2.32
 
 ## Notes: Tracks vendors that sell housing decor!
 ## IconTexture: Interface\AddOns\DecorVendor\Assets\decorvendoricon.tga
