@@ -632,6 +632,8 @@ L["VENDOR_LINE_CHECKMARKS_DESC"] = "Shows checkmarks in the item popup when clic
 L["VENDOR_PROGRESS_RESET"] = "Vendor progress reset."
 L["VENDORS"] = "Vendors"
 L["WAYPOINT"] = "Waypoint"
+-- DVD_SUPPORT_WEBSITE_V1
+L["WEBSITE"] = "Website"
 L["WORLD_QUEST"] = "World Quest"
 L["ZONE"] = "Zone: "
 L["ZONE_LABEL"] = "Zone: "

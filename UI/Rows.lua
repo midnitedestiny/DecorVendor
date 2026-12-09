@@ -4067,9 +4067,19 @@ for npcID, vendor in pairs(DVD.npcs or {}) do
     -- STEP 2: LOOP AND FILTER THE VISIBLE ROWS
     -- ========================================================
     for _, group in ipairs(groups) do
-        local passesExpansion =
-            not hasExpansionFilter
-            or expSel[group.expansion]
+        -- DVD_TW_EXPANSION_FILTER_V1: a group passes if ANY vendor in it
+        -- matches the picked expansion. The old check used the group's
+        -- single stamped expansion (first vendor in), so a mixed group
+        -- like "Timewalking Vendors" only ever matched one era.
+        local passesExpansion = not hasExpansionFilter
+        if not passesExpansion then
+            for _, v in ipairs(group.vendors or {}) do
+                if expSel[DVD.GetExpansionName(v.expansion or "Classic")] then
+                    passesExpansion = true
+                    break
+                end
+            end
+        end
 
         if passesExpansion then
             local visibleVendors = {}
@@ -4089,6 +4099,17 @@ for npcID, vendor in pairs(DVD.npcs or {}) do
 
                 if includeVendor and not passesFaction then
                     includeVendor = false
+                end
+
+                -- DVD_TW_EXPANSION_FILTER_V1: Expansion filter, per vendor.
+                -- The group check above only decides whether the group is
+                -- considered at all; each vendor is judged by its own
+                -- expansion line here.
+                if includeVendor and hasExpansionFilter then
+                    local vendorExpansion = DVD.GetExpansionName(vendor.expansion or "Classic")
+                    if not expSel[vendorExpansion] then
+                        includeVendor = false
+                    end
                 end
 
                 -- Category / requirement filter
@@ -4664,6 +4685,54 @@ local rootCategory = Settings.RegisterCanvasLayoutCategory(configFrame, "Decor V
     descEvents:SetText(
         "Watch |cff00ccff4 hours|r of eligible World of Warcraft Blizzcon content on Twitch while Drops are active " ..
         "to earn the |cffe4c562Cuddly Seafoam Grrgle|r housing decor item."
+    )
+
+    -- DVD_SAPPHIRE_GRRGLE_V1: Battle.net 30th Anniversary Timewalking event.
+    -- Same layout as the Twitch Drop block above: header, start/end, desc.
+    -- The -120 gap clears the wrapped Twitch description above; nudge it
+    -- if the two blocks ever overlap.
+    y = y - 120
+
+    local anniversaryHeader = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontNormal")
+    anniversaryHeader:SetPoint("TOPLEFT", 16, y)
+    anniversaryHeader:SetText("Battle.net 30th Anniversary")
+    anniversaryHeader:SetTextColor(unpack(C.COLORS.TEXT_PRIMARY))
+
+    y = y - Sizing.EventsHeaderGap
+
+    local anniversaryStartText = eventsFrame:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    anniversaryStartText:SetPoint("TOPLEFT", 16, y)
+    anniversaryStartText:SetText("Start Time:")
+    anniversaryStartText:SetTextColor(1, 0.82, 0)
+
+    local anniversaryStartValue = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontHighlight")
+    anniversaryStartValue:SetPoint("LEFT", anniversaryStartText, "RIGHT", 6, 0)
+    anniversaryStartValue:SetText("December 8, 2026")
+    anniversaryStartValue:SetTextColor(0.3, 1, 0.3)
+
+    y = y - 20
+
+    local anniversaryEndText = eventsFrame:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    anniversaryEndText:SetPoint("TOPLEFT", 16, y)
+    anniversaryEndText:SetText("End Time:")
+    anniversaryEndText:SetTextColor(1, 0.82, 0)
+
+    local anniversaryEndValue = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontHighlight")
+    anniversaryEndValue:SetPoint("LEFT", anniversaryEndText, "RIGHT", 6, 0)
+    anniversaryEndValue:SetText("January 5, 2027")
+    anniversaryEndValue:SetTextColor(0.3, 1, 0.3)
+
+    y = y - 30
+
+    local anniversaryDesc = DVD:CreateFontString(eventsFrame, "ARTWORK", "GameFontHighlight")
+    anniversaryDesc:SetPoint("TOPLEFT", 16, y)
+    anniversaryDesc:SetPoint("TOPRIGHT", -16, y)
+    anniversaryDesc:SetJustifyH("LEFT")
+    anniversaryDesc:SetJustifyV("TOP")
+    anniversaryDesc:SetWordWrap(true)
+    anniversaryDesc:SetText(
+        "Visit the Timewalking page on Battle.net, view your Battle.net account stats, and share your recap " ..
+        "with friends to earn the |cffe4c562Cuddly Sapphire Grrgle|r housing decor item."
     )
 
     
@@ -5284,6 +5353,14 @@ Settings.RegisterAddOnCategory(tipsCategory)
         supportFrame,
         DVD.L["CURSEFORGE"],
         "https://www.curseforge.com/wow/addons/decor-vendor",
+        ySupport
+    )
+
+    -- DVD_SUPPORT_WEBSITE_V1: website button on the Support page.
+    ySupport = AddSupportLink(
+        supportFrame,
+        DVD.L["WEBSITE"],
+        "https://midnitedestiny.com",
         ySupport
     )
 

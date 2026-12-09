@@ -5059,7 +5059,10 @@ end
 function Gallery.GetAvailableItemCount()
     local total = 0
     for _, item in ipairs(Gallery.items or {}) do
-        if not DVD.IsDataAvailableForClient or DVD.IsDataAvailableForClient(item) then
+        -- DVD_GALLERY_COUNT_GATE_V1: use the grid's check, which looks at the
+        -- item's real data -- minBuild lives on item.data, so the old check
+        -- on the wrapper could not see it and gated items were counted.
+        if not Gallery.IsItemAvailableForClient or Gallery.IsItemAvailableForClient(item) then
             total = total + 1
         end
     end
@@ -5107,7 +5110,10 @@ function Gallery.RebuildSidebarCountCache()
     local cache = Gallery.sidebarCountCache
     local availableTotal = 0
     for _, item in ipairs(Gallery.items or {}) do
-        if DVD.IsDataAvailableForClient and not DVD.IsDataAvailableForClient(item) then
+        -- DVD_GALLERY_COUNT_GATE_V1: same fix -- check the item's real data,
+        -- not the wrapper, or gated items get counted and their source
+        -- checkbox (e.g. Housing Catalog) shows on live.
+        if Gallery.IsItemAvailableForClient and not Gallery.IsItemAvailableForClient(item) then
             -- Skip future/unreleased items in sidebar counts.
         else
             availableTotal = availableTotal + 1
@@ -6654,7 +6660,8 @@ function Gallery.RefreshGrid()
         if not availableTotal then
             availableTotal = 0
             for _, item in ipairs(Gallery.items or {}) do
-                if not DVD.IsDataAvailableForClient or DVD.IsDataAvailableForClient(item) then
+                -- DVD_GALLERY_COUNT_GATE_V1: same fix as above.
+                if not Gallery.IsItemAvailableForClient or Gallery.IsItemAvailableForClient(item) then
                     availableTotal = availableTotal + 1
                 end
             end

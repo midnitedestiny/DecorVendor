@@ -159,7 +159,7 @@ Gallery.Shared = Shared
 
 C.ADDON_PREFIX = C.ADDON_PREFIX or "|cff00ccff[Decor Vendor]|r "
 C.VERSION_TEXT = C.VERSION_TEXT or "Current Version %s"
-C.VERSION = C.VERSION or "2.32"
+C.VERSION = C.VERSION or "2.34"
 ------------------------------------------------
 -- Command Configuration
 -------------------------------------------------
@@ -2554,7 +2554,7 @@ C.GALLERY_FILTER_SECTIONS = C.GALLERY_FILTER_SECTIONS or {
         title = "Promos",
         defaultCollapsed = true,
         options = {            
-            { key = "promo", label = "Twitch Grrgles", type = "source", hideWhenZero = true },            
+            { key = "promo", label = "Grrgles", type = "source", hideWhenZero = true }, -- DVD_SAPPHIRE_GRRGLE_V1: was "Twitch Grrgles"; the Sapphire Grrgle is a Battle.net promo, not a Twitch drop.
             { key = "collab", label = "Current Collabs", type = "source", hideWhenZero = true },
 			{ key = "expiredcollab", label = "Expired Collabs", type = "source", hideWhenZero = true },		
         },

@@ -535,6 +535,14 @@ footerLine2:SetPoint("TOP", footerLine1, "BOTTOM", 0, -Sizing.FooterLine2Gap)
 footerLine2:SetText("|cffde9b6b" .. DVD.L["GALLERY_FIRST_LOAD_NOTE"] .. "|r")
 footerLine2:SetJustifyH("CENTER")
 
+-- DVD_HOME_CALENDAR_TIP_V1: calendar tip on the home panel, under the
+-- Gallery first-load note. Same pattern as footerLine2 above.
+local footerLine3 = panel:CreateFontString(nil, "OVERLAY")
+footerLine3:SetFont(STANDARD_TEXT_FONT, Sizing.FooterLine3FontSize, "OUTLINE")
+footerLine3:SetPoint("TOP", footerLine2, "BOTTOM", 0, -Sizing.FooterLine3Gap)
+footerLine3:SetText("|cffde9b6bTip: Open the in-game calendar once after logging in so event vendors show their Active/Inactive status.|r")
+footerLine3:SetJustifyH("CENTER")
+
 -------------------------------------------------
 -- Resize the panel to hug its actual content
 -- (recalculates every time, so adding a Favorites
@@ -557,6 +565,7 @@ local function ResizeHomePanelToContent()
 
     local footer1Height = footerLine1:GetStringHeight() or 14
     local footer2Height = footerLine2:GetStringHeight() or 12
+    local footer3Height = footerLine3:GetStringHeight() or 11 -- DVD_HOME_CALENDAR_TIP_V1
 
     local footerBottomY =
         cardsBottomY
@@ -564,6 +573,8 @@ local function ResizeHomePanelToContent()
         - footer1Height
         - Sizing.FooterLine2Gap
         - footer2Height
+        - Sizing.FooterLine3Gap
+        - footer3Height
 
     local totalHeight = (-footerBottomY) + Sizing.FooterBottomPadding
 
@@ -3583,6 +3594,8 @@ end
 
                 if TomTom and TomTom.AddWaypoint then
                     TomTom:AddWaypoint(mapID, nx, ny, { title = title, persistent = false, minimap = true, world = true })
+                    -- DVD_HOLIDAY_NOTACTIVE_V2: print like right-click does.
+                    print("|cff00ccffDecor Vendor:|r TomTom waypoint added for " .. title .. ".")
                 elseif C_Map and C_Map.SetUserWaypoint and UiMapPoint then
                     local mapPoint = UiMapPoint.CreateFromCoordinates and UiMapPoint.CreateFromCoordinates(mapID, nx, ny)
                     if mapPoint then
@@ -3591,6 +3604,8 @@ end
                             C_SuperTrack.SetSuperTrackedUserWaypoint(true)
                         end
                         if C_Map.OpenWorldMap then C_Map.OpenWorldMap(mapID) end
+                        -- DVD_HOLIDAY_NOTACTIVE_V2: print like right-click does.
+                        print("|cff00ccffDecor Vendor:|r Map waypoint added for " .. title .. ".")
                     end
                 end
             end)

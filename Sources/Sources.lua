@@ -472,6 +472,17 @@ DVD.npcs[248599] = {zone = "Quillgrave", model3D = 131642, title = "Nib", expans
 end
 
 -------------------------------------------------
+-- 12.2 vendors (DVD_122_V1)
+-- model3D unknown for all three (not in the export; add after targeting
+-- on the PTR). Faction assumed neutral -- verify in game.
+-- minBuild = 120200 hides these cards on live via IsDataAvailable.
+-------------------------------------------------
+do
+DVD.npcs[267987] = {zone = "The Mantle Vault", model3D = 145224, title = "Surveyor Drazein", expansion = 12, zoneGroup = "The Mantle Vault", faction = "neutral", x=51.4, y=73.0, mapID = 2587, minBuild = 120200 }
+DVD.npcs[279927] = {zone = "The Mantle Vault", model3D = 149932,title = "Barnadaz", expansion = 12, zoneGroup = "The Mantle Vault", faction = "neutral", x=52.2, y=83.1, mapID = 2587, minBuild = 120200 }
+DVD.npcs[261464] = {zone = "The Mantle Vault", model3D = 142896, title = "Acquisant Mordenn", expansion = 12, zoneGroup = "The Mantle Vault", faction = "neutral", x=54.3, y=82.9, mapID = 2587, minBuild = 120200 }
+end
+-------------------------------------------------
 -- QUESTS
 -------------------------------------------------
 DVD.quests = DVD.quests or {}
@@ -2105,7 +2116,7 @@ Gallery.ItemDetails[263303] = { source = "promo", promotionType = "Twitch Drop",
 Gallery.ItemDetails[263294] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "PREVIOUS", promotionName = "October 2026 Drop"}
 
 Gallery.ItemDetails[263241] = { source = "promo", promotionType = "Twitch Drop", promotionStatus = "Active", promotionName = "December 2026 Drop"}
-
+Gallery.ItemDetails[264689] = { source = "promo", promotionType = "Timewalking", promotionStatus = "Active", promotionName = "Battle.net 30th Anniversary" }
 
 -------------------------------------------------
 -- Shop
@@ -7695,6 +7706,11 @@ Gallery.VendorDetails[263301] = {
 [261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
 }
 Gallery.VendorDetails[263303] = {
+[256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
+[261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
+[261231] = { priceText = "500 ", displayZone = "Stormwind City" },		
+}
+Gallery.VendorDetails[264689] = {
 [256828] = { priceText = "500 ", displayZone = "Silvermoon City" },
 [261262] = { priceText = "500 ", displayZone = "Orgrimmar" },
 [261231] = { priceText = "500 ", displayZone = "Stormwind City" },		

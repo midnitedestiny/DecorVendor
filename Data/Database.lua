@@ -2818,6 +2818,8 @@ DVD.ActiveItems[265394] = { decorID = 16818, model3D = 7531449, noxp = true, sol
 DVD.ActiveItems[265545] = { decorID = 16965, model3D = 7525444, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"}}-- Cuddly Void Grrgle	
 DVD.ActiveItems[265389] = { decorID = 16813, model3D = 7525412, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"}}-- Cuddly Cotton Candy Grrgle
 DVD.ActiveItems[263303] = { decorID = 15153, model3D = 7493975, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"}}  -- Cuddly Blue Grrgle
+DVD.ActiveItems[264689] = { decorID = 16036, model3D = 7516149, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"} } -- Cuddly Sapphire Grrgle
+
 
 DVD.ActiveItems[263294] = { decorID = 15144, model3D = 7493557, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"} } -- Cuddly Gold-Colored Grrgle
 DVD.ActiveItems[263241] = { decorID = 15072, model3D = 7493558, noxp = true, soldBy = {256828, 261231, 261262}, sources = {"vendor", "promo"}} -- Cuddly Seafoam Grrgle
@@ -4252,25 +4254,25 @@ end
 -------------------------------------------------
 -- Winterveil Holiday
 -------------------------------------------------
-DVD.ActiveItems[288769] = { decorID = 31617, model3D = 3209343, sourceAction = "Greatfeather Pepe", source = "winterveil"} -- Greatfeather Pepe
+DVD.ActiveItems[288769] = { decorID = 31617, model3D = 3209343, sourceAction = "Greatfeather Pepe", source = "winterveil", unreleased = true} -- Greatfeather Pepe
 
 do -- 🏪 VENDOR NPC: 277593 Burlee Jinglepocket (alliance) and 277592 Roz Copperpinch (horde)
-DVD.ActiveItems[288042] = { decorID = 31623, model3D = 4913603, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Cany Cane Rope Pole
-DVD.ActiveItems[288044] = { decorID = 31627, model3D = 5012240, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Cany Cane Rope Line
-DVD.ActiveItems[288059] = { decorID = 31826, model3D = 8519364, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Purple and Gold Bow
-DVD.ActiveItems[288057] = { decorID = 31825, model3D = 8519363, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Black and Gold Present
-DVD.ActiveItems[288055] = { decorID = 31824, model3D = 8519362, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Black and Gold Present with Purple Bow
-DVD.ActiveItems[288050] = { decorID = 31626, model3D = 5012063, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Winter Veil Wreath
-DVD.ActiveItems[288048] = { decorID = 31625, model3D = 4919060, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Ornate Winter Sled
-DVD.ActiveItems[288046] = { decorID = 31624, model3D = 4913605, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Green and White Striped Stocking
-DVD.ActiveItems[288017] = { decorID = 31621, model3D = 4913592, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Red Winter Veil Present with White Bow
-DVD.ActiveItems[288010] = { decorID = 31618, model3D = 4913589, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Green Winter Veil Present with Red Bow
-DVD.ActiveItems[288012] = { decorID = 31619, model3D = 4913590, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Red Winter Veil Present with Green Bow
-DVD.ActiveItems[288007] = { decorID = 31583, model3D = 5012235, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Small Candy Cane
-DVD.ActiveItems[288063] = { decorID = 31580, model3D = 4904629, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Winter Veil Mistletoe
-DVD.ActiveItems[288000] = { decorID = 31570, model3D = 4913599, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Long Strand of Winter Veil Lights
-DVD.ActiveItems[265637] = { decorID = 17299, model3D = 7538522, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Star-Touched Winter Veil Pine Tree
-DVD.ActiveItems[265635] = { decorID = 17297, model3D = 7538520, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil"} -- Pristine Winter Veil Pine Tree
+DVD.ActiveItems[288042] = { decorID = 31623, model3D = 4913603, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Cany Cane Rope Pole
+DVD.ActiveItems[288044] = { decorID = 31627, model3D = 5012240, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Cany Cane Rope Line
+DVD.ActiveItems[288059] = { decorID = 31826, model3D = 8519364, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Purple and Gold Bow
+DVD.ActiveItems[288057] = { decorID = 31825, model3D = 8519363, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Black and Gold Present
+DVD.ActiveItems[288055] = { decorID = 31824, model3D = 8519362, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Black and Gold Present with Purple Bow
+DVD.ActiveItems[288050] = { decorID = 31626, model3D = 5012063, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Winter Veil Wreath
+DVD.ActiveItems[288048] = { decorID = 31625, model3D = 4919060, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Ornate Winter Sled
+DVD.ActiveItems[288046] = { decorID = 31624, model3D = 4913605, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Green and White Striped Stocking
+DVD.ActiveItems[288017] = { decorID = 31621, model3D = 4913592, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Red Winter Veil Present with White Bow
+DVD.ActiveItems[288010] = { decorID = 31618, model3D = 4913589, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Green Winter Veil Present with Red Bow
+DVD.ActiveItems[288012] = { decorID = 31619, model3D = 4913590, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Red Winter Veil Present with Green Bow
+DVD.ActiveItems[288007] = { decorID = 31583, model3D = 5012235, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Small Candy Cane
+DVD.ActiveItems[288063] = { decorID = 31580, model3D = 4904629, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Winter Veil Mistletoe
+DVD.ActiveItems[288000] = { decorID = 31570, model3D = 4913599, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Long Strand of Winter Veil Lights
+DVD.ActiveItems[265637] = { decorID = 17299, model3D = 7538522, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Star-Touched Winter Veil Pine Tree
+DVD.ActiveItems[265635] = { decorID = 17297, model3D = 7538520, soldBy = {277593, 277592, 277026, 277030}, source = "winterveil", unreleased = true} -- Pristine Winter Veil Pine Tree
 
 end
 
@@ -4284,7 +4286,7 @@ DVD.ActiveItems[288005] = { decorID = 31582, model3D = 4913604, soldBy = {271604
 DVD.ActiveItems[287997] = { decorID = 31434, model3D = 4913598, soldBy = {271604, 271366, 277026, 277030}, source = "winterveil"} -- Strand of Winter Veil Lights
 DVD.ActiveItems[288499] = { decorID = 31584, model3D = 5282325, soldBy = {271604, 271366, 277026, 277030}, source = "winterveil" } -- Festive Red Candle
 
-DVD.ActiveItems[287093] = { decorID = 31574, model3D = 8490227, soldBy = {271604, 271366, 277026, 277030}, source = "winterveil" } -- The Ornament of Midnight
+DVD.ActiveItems[287093] = { decorID = 31574, model3D = 8490227, soldBy = {271604, 271366, 277026, 277030}, source = "winterveil", unreleased = true } -- The Ornament of Midnight
 end
 
 -------------------------------------------------
@@ -4369,5 +4371,274 @@ DVD.ActiveItems[287910] = { decorID = 31940, model3D = 1950199, soldBy = { 24859
 DVD.ActiveItems[272134] = { decorID = 21878, model3D = 3855976, soldBy = { 248599 }, source = "talebound"} -- Watchman's Iron Torch
 
 end
+
+end)(...);
+
+
+-- ------------------------------------------------------------
+-- SECTION: Data/PTR.lua
+-- ------------------------------------------------------------
+(function(...)
+-- ============================================================
+-- Decor Vendor Data
+-- Expansions/ActiveItems.lua
+-- Combined ActiveItems database
+--minInterface = 120007
+-- ============================================================
+-- Total Compiled Items: 2121
+--232 soldby
+
+local addonName, DVD = ...
+
+DVD.ActiveItems = DVD.ActiveItems or {}
+
+do -- 🏪 VENDOR NPC: 267987 Surveyor Drazein MapID 2587 The Mantle Vault 51.4 73.0
+DVD.ActiveItems[292004] = { decorID = 34727, model3D = 7390226, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Azerite Crystal Rubble
+DVD.ActiveItems[292002] = { decorID = 34726, model3D = 7390223, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Azerite Crystal Rocks
+DVD.ActiveItems[291996] = { decorID = 34778, model3D = 8466647, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Small Azerite Wound
+DVD.ActiveItems[291998] = { decorID = 34736, model3D = 8466648, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Large Azerite Wound
+DVD.ActiveItems[292010] = { decorID = 34730, model3D = 7415623, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Large Azerite Shards
+DVD.ActiveItems[292012] = { decorID = 34722, model3D = 7345447, soldBy = {267987}, source = "achievement", minBuild = 120200} -- Azerite Crystal Cluster
+end
+
+do -- 🏪 VENDOR NPC: 279927 Barnadaz MapID 2587 The Mantle Vault 52.2 83.1
+DVD.ActiveItems[291354] = { decorID = 34766, model3D = 5464694, soldBy = {279927}, source = "quest", minBuild = 120200} -- Earthen Defense Artillery Secure the area QuestUD 95725
+DVD.ActiveItems[291359] = { decorID = 34764, model3D = 4288968, soldBy = {279927}, source = "quest", minBuild = 120200} -- Antique Titan Floor Lamp Tracking like  Titans QuestID 95760
+DVD.ActiveItems[291350] = { decorID = 34614, model3D = 5386316, soldBy = {279927}, source = "quest", minBuild = 120200} -- Readied Earthen Weapon Rack Tether to the past QuestID 95764
+DVD.ActiveItems[291070] = { decorID = 34716, model3D = 4293667, soldBy = {279927}, source = "quest", minBuild = 120200} -- Ancient Titan Bench In the wake of the void QuestID 95652
+DVD.ActiveItems[291381] = { decorID = 34771, model3D = 7516757, soldBy = {279927}, source = "quest", minBuild = 120200} -- Deepskar Blueflame Brazier End of Communication QuestID 95532
+DVD.ActiveItems[288189] = { decorID = 30752, model3D = 7390218, soldBy = {279927}, source = "quest", minBuild = 120200} -- Smooth Azerite Crystal sECRETS ARE IN ORDER qUESTid 95704
+DVD.ActiveItems[291347] = { decorID = 34763, model3D = 4288967, soldBy = {279927}, source = "quest", minBuild = 120200} -- Antique Titan Wall Sconce As it should be QuestID 95659
+DVD.ActiveItems[291769] = { decorID = 34813, model3D = 8643895, soldBy = {279927}, source = "vendor", minBuild = 120200} -- Chipped Titan Orb  46.1 39.1 treasure
+DVD.ActiveItems[291067] = { decorID = 34765, model3D = 4485606, soldBy = {279927}, source = "quest", minBuild = 120200} -- Recovered Titan Orb The Mist QuestID 95733
+
+
+end
+
+do -- 🏪 VENDOR NPC: 261464 Acquisant Mordenn MapID 2587 The Mantle Vault 54.3 82.9
+DVD.ActiveItems[292018] = { decorID = 34724, model3D = 7374465, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Small Azerite Gem Disc renown 3
+DVD.ActiveItems[292016] = { decorID = 34720, model3D = 7342422, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Iridescent Mantle Geode renown 3
+DVD.ActiveItems[292014] = { decorID = 34718, model3D = 7284138, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Cracked Fractalite Boulder renown 3
+DVD.ActiveItems[292020] = { decorID = 34732, model3D = 7516744, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Deepskar Banner
+DVD.ActiveItems[292022] = { decorID = 34774, model3D = 7557636, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Deepskar Blueflame Sconce
+DVD.ActiveItems[292024] = { decorID = 34775, model3D = 7557642, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Deepskar Storage Wagon
+DVD.ActiveItems[291994] = { decorID = 34612, model3D = 4902727, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Earthen Barricade
+DVD.ActiveItems[292026] = { decorID = 34779, model3D = 8637043, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Earthen Shield
+DVD.ActiveItems[291992] = { decorID = 34615, model3D = 5858411, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Machineguard Banner
+DVD.ActiveItems[292000] = { decorID = 34725, model3D = 7390221, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Azerite Crystal Boulder
+DVD.ActiveItems[292006] = { decorID = 34728, model3D = 7413776, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Tall Azerite Crystal
+DVD.ActiveItems[292008] = { decorID = 34729, model3D = 7415622, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Small Azerite Shards
+DVD.ActiveItems[292028] = { decorID = 34719, model3D = 7299712, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Titan Energy Crate
+DVD.ActiveItems[292030] = { decorID = 23891, model3D = 7299721, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Powered Titan Vent
+DVD.ActiveItems[292641] = { decorID = 35757, model3D = 7299713, soldBy = {261464}, source = "vendor", minBuild = 120200} -- Titan Energy Barrel
+end
+
+do--	🏪 VENDOR NPC: 242398 Naleidea Rivergleam
+DVD.ActiveItems[291889] = { decorID = 34773, model3D = 7557634, soldBy = {242398}, source = "vendor", minBuild = 120200} -- Deepskar Crafting Workbench
+DVD.ActiveItems[291989] = { decorID = 34731, model3D = 7427837, soldBy = {242398}, source = "vendor", minBuild = 120200} -- Adorned Deepskar Banner
+DVD.ActiveItems[255653] = { decorID = 10863, model3D = 6654717, soldBy = {242398}, source = "vendor", minBuild = 120200} -- Primitive Fruit Bowl
+DVD.ActiveItems[264346] = { decorID = 15586, model3D = 7495889, soldBy = {242398}, source = "vendor", minBuild = 120200} -- Primitive Horned Skull
+
+end
+
+do -- achievements
+DVD.ActiveItems[272013] = { decorID = 21862, model3D = 7299756, source = "achievement", minBuild = 120200} -- Titan Forge One for the Mantle
+end
+
+do -- Dungeons and Raids
+DVD.ActiveItems[293004] = { decorID = 34715, model3D = 3184575, source = "catalog", minBuild = 120200} -- Bloodwax Candle Cluster General Kaal Sanguin Depths
+DVD.ActiveItems[293010] = { decorID = 34710, model3D = 314500, source = "drop", minBuild = 120200} -- Twilight Ritual Lamp High Priest Azil The Stonecore
+DVD.ActiveItems[293007] = { decorID = 34942, model3D = 8648095, source = "drop", minBuild = 120200} -- Decaying Sporebush Unbound Abomination The Underrot
+DVD.ActiveItems[293001] = { decorID = 34717, model3D = 4298409, source = "catalog", minBuild = 120200} -- Vase of the Keepers Chrono Lord Deios Uldaman Legacy of Tyr
+DVD.ActiveItems[286418] = { decorID = 30753, model3D = 7390222, source = "drop", minBuild = 120200} -- Massive Azerite Shard Stenvarg Thraegars Stand
+
+end
+
+DVD.ActiveItems[264270] = { decorID = 15505, model3D = 6795071, source = "achievement", minBuild = 120200} -- Fifty Shades of Prey
+DVD.ActiveItems[289556] = { decorID = 32712, model3D = 8281592, source = "achievement", minBuild = 120200} -- Permanent Arcantina Portal
+
+
+
+
+DVD.ActiveItems[289742] = { decorID = 32760, model3D = 197982, source = "quest", minBuild = 120200} -- Tattered Scarlet Crusade Banner
+DVD.ActiveItems[289744] = { decorID = 32761, model3D = 534850, source = "quest", minBuild = 120200} -- Brewing in the West
+DVD.ActiveItems[250869] = { decorID = 7833, model3D = 7259017, source = "catalog", minBuild = 120200} -- Crimson Crystal Core
+DVD.ActiveItems[289770] = { decorID = 32794, model3D = 1267030, source = "quest", minBuild = 120200} -- Silver Hand Standard
+DVD.ActiveItems[289803] = { decorID = 32564, model3D = 2467625, source = "catalog", minBuild = 120200} -- Azsh'ari Orrery
+DVD.ActiveItems[289805] = { decorID = 32563, model3D = 2432869, source = "catalog", minBuild = 120200} -- Azsh'ari Brazier
+DVD.ActiveItems[289807] = { decorID = 32602, model3D = 2387352, source = "catalog", minBuild = 120200} -- Azsh'ari Table
+DVD.ActiveItems[289810] = { decorID = 32603, model3D = 2387353, source = "catalog", minBuild = 120200} -- Tall Azsh'ari Chair
+DVD.ActiveItems[289812] = { decorID = 32604, model3D = 2432879, source = "catalog", minBuild = 120200} -- Azsh'ari Fountain
+DVD.ActiveItems[289814] = { decorID = 32605, model3D = 2737658, source = "catalog", minBuild = 120200} -- Azsh'ari Barrel
+DVD.ActiveItems[290839] = { decorID = 32814, model3D = 8230086, source = "catalog", minBuild = 120200} -- Lovely Opulent Gazebo
+DVD.ActiveItems[289816] = { decorID = 32606, model3D = 2747023, source = "catalog", minBuild = 120200} -- Hanging Shirakess Light
+DVD.ActiveItems[289818] = { decorID = 32607, model3D = 2966167, source = "catalog", minBuild = 120200} -- Azsh'ari Scrying Bowl
+DVD.ActiveItems[289822] = { decorID = 32616, model3D = 2565400, source = "catalog", minBuild = 120200} -- Azsh'ari Gazebo
+DVD.ActiveItems[289824] = { decorID = 32617, model3D = 2620661, source = "catalog", minBuild = 120200} -- Statue of Queen Azshara
+DVD.ActiveItems[289826] = { decorID = 32618, model3D = 2821927, source = "catalog", minBuild = 120200} -- Shirakess Power Cell
+DVD.ActiveItems[289828] = { decorID = 32619, model3D = 2825549, source = "catalog", minBuild = 120200} -- Zanj'ir Barricade Post
+DVD.ActiveItems[289830] = { decorID = 32620, model3D = 2825550, source = "catalog", minBuild = 120200} -- Zanj'ir Barricade Wall
+DVD.ActiveItems[253465] = { decorID = 1146, model3D = 6036072, source = "quest", minBuild = 120200} -- Regal Sin'dorei Monument
+DVD.ActiveItems[286765] = { decorID = 29109, model3D = 8122742, source = "quest", minBuild = 120200} -- Cherished Companion's Memorial
+DVD.ActiveItems[286770] = { decorID = 26493, model3D = 5512811, source = "quest", minBuild = 120200} -- Familiar Alien Starfish
+DVD.ActiveItems[253477] = { decorID = 1152, model3D = 6055099, source = "quest", minBuild = 120200} -- Sacred Ruutani Birthing Pod
+DVD.ActiveItems[253483] = { decorID = 1156, model3D = 6036348, source = "quest", minBuild = 120200} -- Blood Knight Marker
+DVD.ActiveItems[292956] = { decorID = 35758, model3D = 7299714, source = "drop", minBuild = 120200} -- Opulent Titan Chest
+DVD.ActiveItems[289905] = { decorID = 32648, model3D = 1102345, source = "vendor", minBuild = 120200} -- Twin Leyblossom
+DVD.ActiveItems[289907] = { decorID = 32647, model3D = 1100255, source = "vendor", minBuild = 120200} -- Leybriar Bush
+DVD.ActiveItems[289909] = { decorID = 32653, model3D = 1519489, source = "vendor", minBuild = 120200} -- Curved Karazhan Bookshelf
+DVD.ActiveItems[289911] = { decorID = 32652, model3D = 1514722, source = "vendor", minBuild = 120200} -- Straightened Karazhan Bookshelf
+DVD.ActiveItems[289913] = { decorID = 32650, model3D = 1270937, source = "vendor", minBuild = 120200} -- Magemade Curved Display
+DVD.ActiveItems[289916] = { decorID = 32651, model3D = 1347698, source = "vendor", minBuild = 120200} -- Magemade Display Case
+DVD.ActiveItems[289918] = { decorID = 32668, model3D = 1108691, source = "vendor", minBuild = 120200} -- Imported Mana Chunk
+DVD.ActiveItems[289920] = { decorID = 32667, model3D = 1108690, source = "vendor", minBuild = 120200} -- Imported Mana Shard
+DVD.ActiveItems[289923] = { decorID = 32670, model3D = 1389448, source = "vendor", minBuild = 120200} -- Imported Mana Cluster
+DVD.ActiveItems[289925] = { decorID = 32669, model3D = 1329847, source = "vendor", minBuild = 120200} -- Dalaran Sewer Grate
+DVD.ActiveItems[289927] = { decorID = 32672, model3D = 1536508, source = "vendor", minBuild = 120200} -- Respectable Spellbook Stack
+DVD.ActiveItems[289929] = { decorID = 32673, model3D = 1536515, source = "vendor", minBuild = 120200} -- Distinguished Spellbook Stack
+DVD.ActiveItems[289931] = { decorID = 32671, model3D = 1522793, source = "vendor", minBuild = 120200} -- Arcane Oscillator
+DVD.ActiveItems[290959] = { decorID = 32565, model3D = 8230081, source = "catalog", minBuild = 120200} -- Lovely Opulent Chandelier
+DVD.ActiveItems[291984] = { decorID = 34769, model3D = 7516749, source = "drop", minBuild = 120200} -- Deepskar Ritual Shrine
+DVD.ActiveItems[290961] = { decorID = 32844, model3D = 8230079, source = "catalog", minBuild = 120200} -- Lovely Plush Bed
+DVD.ActiveItems[290963] = { decorID = 32846, model3D = 8613291, source = "catalog", minBuild = 120200} -- Lovely Opulent Rug
+DVD.ActiveItems[291987] = { decorID = 34776, model3D = 7557643, source = "drop", minBuild = 120200} -- Deepskar Storage Cart
+DVD.ActiveItems[290965] = { decorID = 32815, model3D = 8230090, source = "catalog", minBuild = 120200} -- Lovely Glass Vase of Roses
+DVD.ActiveItems[290967] = { decorID = 32317, model3D = 8230087, source = "catalog", minBuild = 120200} -- Lovely Opulent Chest
+DVD.ActiveItems[290969] = { decorID = 32813, model3D = 8230083, source = "catalog", minBuild = 120200} -- Lovely Plush Side Chair
+DVD.ActiveItems[290971] = { decorID = 32847, model3D = 8613292, source = "catalog", minBuild = 120200} -- Lovely Perfume Jar
+DVD.ActiveItems[290973] = { decorID = 32848, model3D = 8613293, source = "catalog", minBuild = 120200} -- Lovely Opulent Perfume Bottle
+DVD.ActiveItems[290975] = { decorID = 32849, model3D = 8613294, source = "catalog", minBuild = 120200} -- Lovely Decadent Perfume Bottle
+DVD.ActiveItems[290977] = { decorID = 32812, model3D = 8230082, source = "catalog", minBuild = 120200} -- Lovely Perfume Collection
+DVD.ActiveItems[290979] = { decorID = 32472, model3D = 8230091, source = "catalog", minBuild = 120200} -- Lovely Flower-Strewn Pergola
+DVD.ActiveItems[289956] = { decorID = 32851, model3D = 8597287, source = "catalog", minBuild = 120200} -- Preystalker's Seething Bust
+DVD.ActiveItems[290981] = { decorID = 32470, model3D = 8230078, source = "catalog", minBuild = 120200} -- Lovely Plush Pet Bed
+DVD.ActiveItems[289958] = { decorID = 32852, model3D = 8597288, source = "catalog", minBuild = 120200} -- Preystalker's Seething Effigy
+DVD.ActiveItems[290983] = { decorID = 32471, model3D = 8230089, source = "catalog", minBuild = 120200} -- Lovely Heart-Shaped Bush
+DVD.ActiveItems[289961] = { decorID = 32853, model3D = 8597289, source = "catalog", minBuild = 120200} -- Preystalker's Malice Bust
+DVD.ActiveItems[290985] = { decorID = 32857, model3D = 8613295, source = "catalog", minBuild = 120200} -- Lovely Plush Stool
+DVD.ActiveItems[289963] = { decorID = 32854, model3D = 8597290, source = "catalog", minBuild = 120200} -- Preystalker's Malice Effigy
+DVD.ActiveItems[290987] = { decorID = 32675, model3D = 8230080, source = "catalog", minBuild = 120200} -- Lovely Opulent Vanity
+DVD.ActiveItems[289965] = { decorID = 32855, model3D = 8597291, source = "catalog", minBuild = 120200} -- Preystalker's Vengeance Bust
+DVD.ActiveItems[290989] = { decorID = 32322, model3D = 8230088, source = "catalog", minBuild = 120200} -- Lovely Writing Desk
+DVD.ActiveItems[289967] = { decorID = 32856, model3D = 8597292, source = "catalog", minBuild = 120200} -- Preystalker's Vengeance Effigy
+DVD.ActiveItems[258142] = { decorID = 11869, model3D = 7277020, source = "catalog", minBuild = 120200} -- Nazjatar Framing Post
+DVD.ActiveItems[258143] = { decorID = 11870, model3D = 7277021, source = "catalog", minBuild = 120200} -- Spirit Anemones
+DVD.ActiveItems[291006] = { decorID = 34711, model3D = 1019064, source = "catalog", minBuild = 120200} -- Alliance Ceremonial Standard
+DVD.ActiveItems[291008] = { decorID = 34712, model3D = 1029341, source = "catalog", minBuild = 120200} -- Horde Ceremonial Standard
+DVD.ActiveItems[291010] = { decorID = 34713, model3D = 2428547, source = "catalog", minBuild = 120200} -- Alliance Battlefield Banner
+DVD.ActiveItems[291012] = { decorID = 34714, model3D = 2428548, source = "catalog", minBuild = 120200} -- Horde Battlefield Banner
+DVD.ActiveItems[291052] = { decorID = 34780, model3D = 8230085, source = "catalog", minBuild = 120200} -- Lovely Opulent Fountain
+DVD.ActiveItems[285969] = { decorID = 23890, model3D = 7299720, source = "vendor", minBuild = 120200} -- Titanic Thermal Vent
+DVD.ActiveItems[285972] = { decorID = 30748, model3D = 7284134, source = "vendor", minBuild = 120200} -- Fractalite Pentagonal Boulder
+DVD.ActiveItems[285974] = { decorID = 30749, model3D = 7342421, source = "vendor", minBuild = 120200} -- Mantle Vault Geode Fragment
+DVD.ActiveItems[285976] = { decorID = 30750, model3D = 7345448, source = "vendor", minBuild = 120200} -- Azerite Crystal Bloom
+DVD.ActiveItems[285978] = { decorID = 30751, model3D = 7373455, source = "vendor", minBuild = 120200} -- Azerite Gem Disc
+DVD.ActiveItems[285980] = { decorID = 30755, model3D = 7881333, source = "vendor", minBuild = 120200} -- Fractalite Diamond Rubble
+DVD.ActiveItems[285982] = { decorID = 30756, model3D = 7889249, source = "vendor", minBuild = 120200} -- Fractalite Cube Rock
+DVD.ActiveItems[285988] = { decorID = 30759, model3D = 7967020, source = "vendor", minBuild = 120200} -- Shattered Void Cluster
+DVD.ActiveItems[285990] = { decorID = 24513, model3D = 7299759, source = "vendor", minBuild = 120200} -- Titanic Rack
+DVD.ActiveItems[264496] = { decorID = 15760, model3D = 7132477, source = "quest", minBuild = 120200} -- Sacred Witherbark Elemental Lantern
+DVD.ActiveItems[289072] = { decorID = 32625, model3D = 576627, source = "vendor", minBuild = 120200} -- Stormstout's Recovered Notes
+DVD.ActiveItems[264511] = { decorID = 15771, model3D = 7334609, source = "vendor", minBuild = 120200} -- Singularity Core
+DVD.ActiveItems[258230] = { decorID = 11914, model3D = 2737661, source = "catalog", minBuild = 120200} -- Shirakess Satchel
+DVD.ActiveItems[258232] = { decorID = 11915, model3D = 2903129, source = "catalog", minBuild = 120200} -- Azshara's Eternal Prize
+DVD.ActiveItems[258234] = { decorID = 11916, model3D = 2911922, source = "catalog", minBuild = 120200} -- Azsharan Brazier
+DVD.ActiveItems[288130] = { decorID = 31947, model3D = 974176, source = "vendor", minBuild = 120200} -- Dawnseeker's High Seat
+DVD.ActiveItems[288133] = { decorID = 31946, model3D = 967730, source = "vendor", minBuild = 120200} -- Skettis Golden Feather Post
+DVD.ActiveItems[288135] = { decorID = 31951, model3D = 8522078, source = "vendor", minBuild = 120200} -- Sun-Sage's Library Lamp
+DVD.ActiveItems[288137] = { decorID = 31952, model3D = 8522080, source = "vendor", minBuild = 120200} -- Sun-Sage's Light Globe
+DVD.ActiveItems[288139] = { decorID = 31953, model3D = 8522081, source = "vendor", minBuild = 120200} -- Suramar Hanging Lantern
+DVD.ActiveItems[288141] = { decorID = 31948, model3D = 1361061, source = "vendor", minBuild = 120200} -- Grand Ancient Mana Font
+DVD.ActiveItems[288143] = { decorID = 31949, model3D = 1361856, source = "vendor", minBuild = 120200} -- Suramar City Carriage
+DVD.ActiveItems[288145] = { decorID = 31950, model3D = 1367346, source = "vendor", minBuild = 120200} -- Leyweaver's Scroll Pouch
+DVD.ActiveItems[269740] = { decorID = 21304, model3D = 7241284, source = "vendor", minBuild = 120200} -- Titanic Power Generator
+DVD.ActiveItems[290239] = { decorID = 32933, model3D = 2467623, source = "catalog", minBuild = 120200} -- Azsh'ari Weathervane
+DVD.ActiveItems[290242] = { decorID = 32929, model3D = 2739860, source = "catalog", minBuild = 120200} -- Wide Azsh'ari Chair
+DVD.ActiveItems[258291] = { decorID = 11937, model3D = 6683997, source = "drop", minBuild = 120200} -- Latched Primitive Ritual Effigy
+DVD.ActiveItems[258293] = { decorID = 11939, model3D = 6697866, source = "drop", minBuild = 120200} -- Brown Primitive Banner
+DVD.ActiveItems[265709] = { decorID = 17476, model3D = 6033618, source = "quest", minBuild = 120200} -- Gilded Heirloom Sunstrider Tongs
+DVD.ActiveItems[290306] = { decorID = 32928, model3D = 1100254, source = "vendor", minBuild = 120200} -- Leybriar Sapling
+DVD.ActiveItems[290308] = { decorID = 32927, model3D = 1108688, source = "vendor", minBuild = 120200} -- Imported Mana Crystal
+DVD.ActiveItems[290310] = { decorID = 32932, model3D = 801479, source = "vendor", minBuild = 120200} -- Historic Kirin Tor Banner
+DVD.ActiveItems[285193] = { decorID = 25285, model3D = 6005279, source = "vendor", minBuild = 120200} -- Opened Silvermoon Crate
+DVD.ActiveItems[285195] = { decorID = 25281, model3D = 6081190, source = "vendor", minBuild = 120200} -- Stack of Weathered Scrolls
+DVD.ActiveItems[285197] = { decorID = 25280, model3D = 6050863, source = "vendor", minBuild = 120200} -- Mysterious Sin'dorei Candelabra
+DVD.ActiveItems[285199] = { decorID = 25309, model3D = 1383908, source = "vendor", minBuild = 120200} -- Coagulated Anguish Fragment
+DVD.ActiveItems[285201] = { decorID = 25310, model3D = 1383944, source = "vendor", minBuild = 120200} -- Coagulated Anguish Crystal
+DVD.ActiveItems[285203] = { decorID = 25283, model3D = 6209620, source = "vendor", minBuild = 120200} -- Folded Silvermoon Drapes
+DVD.ActiveItems[285205] = { decorID = 25282, model3D = 6209618, source = "vendor", minBuild = 120200} -- Flowing Silvermoon Drapes
+DVD.ActiveItems[285207] = { decorID = 25273, model3D = 4496832, source = "vendor", minBuild = 120200} -- Brass Sin'dorei Compass
+DVD.ActiveItems[278044] = { decorID = 26201, model3D = 5503816, source = "quest", minBuild = 120200} -- Kobold's Hanging Kandles
+DVD.ActiveItems[254776] = { decorID = 10543, model3D = 7361279, source = "quest", minBuild = 120200} -- Silvermoon Unity Chandelier
+DVD.ActiveItems[290454] = { decorID = 31091, model3D = 8282778, source = "vendor", minBuild = 120200} -- Tall Round Metallic Column
+DVD.ActiveItems[290456] = { decorID = 30893, model3D = 8282779, source = "vendor", minBuild = 120200} -- Short Round Metallic Column
+DVD.ActiveItems[290458] = { decorID = 30943, model3D = 8282784, source = "vendor", minBuild = 120200} -- Spiral Metallic Stairs
+DVD.ActiveItems[290460] = { decorID = 30944, model3D = 8282785, source = "vendor", minBuild = 120200} -- Counterspiral Metallic Stairs
+DVD.ActiveItems[290462] = { decorID = 30891, model3D = 8282771, source = "vendor", minBuild = 120200} -- Tall Square Metallic Column
+DVD.ActiveItems[290464] = { decorID = 30892, model3D = 8282775, source = "vendor", minBuild = 120200} -- Short Square Metallic Column
+DVD.ActiveItems[290466] = { decorID = 30888, model3D = 8282767, source = "vendor", minBuild = 120200} -- Small Metallic Floor Tile
+DVD.ActiveItems[290468] = { decorID = 30887, model3D = 8282766, source = "vendor", minBuild = 120200} -- Large Metallic Floor Tile
+DVD.ActiveItems[290470] = { decorID = 30894, model3D = 8282780, source = "vendor", minBuild = 120200} -- Small Metallic Wall Tile
+DVD.ActiveItems[290472] = { decorID = 30895, model3D = 8282781, source = "vendor", minBuild = 120200} -- Large Metallic Wall Tile
+DVD.ActiveItems[289449] = { decorID = 32626, model3D = 8569044, source = "vendor", minBuild = 120200} -- Scale of the Black Prince
+DVD.ActiveItems[290474] = { decorID = 31107, model3D = 8424730, source = "vendor", minBuild = 120200} -- Tiny Metallic Tile
+DVD.ActiveItems[290476] = { decorID = 31092, model3D = 8282783, source = "vendor", minBuild = 120200} -- Wide Metallic Staircase
+DVD.ActiveItems[290478] = { decorID = 30890, model3D = 8282770, source = "vendor", minBuild = 120200} -- Small Triangular Metallic Tile
+DVD.ActiveItems[290480] = { decorID = 30889, model3D = 8282769, source = "vendor", minBuild = 120200} -- Large Triangular Metallic Tile
+DVD.ActiveItems[290482] = { decorID = 31099, model3D = 8282792, source = "vendor", minBuild = 120200} -- Tall Round Stone Column
+DVD.ActiveItems[290484] = { decorID = 31100, model3D = 8282793, source = "vendor", minBuild = 120200} -- Short Round Stone Column
+DVD.ActiveItems[290486] = { decorID = 31103, model3D = 8282798, source = "vendor", minBuild = 120200} -- Spiral Stone Stairs
+DVD.ActiveItems[290488] = { decorID = 31104, model3D = 8282799, source = "vendor", minBuild = 120200} -- Counterspiral Stone Stairs
+DVD.ActiveItems[290490] = { decorID = 31097, model3D = 8282790, source = "vendor", minBuild = 120200} -- Tall Square Stone Column
+DVD.ActiveItems[290492] = { decorID = 31098, model3D = 8282791, source = "vendor", minBuild = 120200} -- Short Square Stone Column
+DVD.ActiveItems[290494] = { decorID = 31094, model3D = 8282787, source = "vendor", minBuild = 120200} -- Small Stone Floor Tile
+DVD.ActiveItems[290498] = { decorID = 31101, model3D = 8282794, source = "vendor", minBuild = 120200} -- Small Stone Wall Tile
+DVD.ActiveItems[290500] = { decorID = 31440, model3D = 8282795, source = "vendor", minBuild = 120200} -- Large Stone Wall Tile
+DVD.ActiveItems[290502] = { decorID = 31108, model3D = 8454516, source = "vendor", minBuild = 120200} -- Tiny Stone Tile
+DVD.ActiveItems[290504] = { decorID = 31102, model3D = 8282797, source = "vendor", minBuild = 120200} -- Wide Stone Staircase
+DVD.ActiveItems[290506] = { decorID = 31096, model3D = 8282789, source = "vendor", minBuild = 120200} -- Small Triangular Stone Tile
+DVD.ActiveItems[290508] = { decorID = 31095, model3D = 8282788, source = "vendor", minBuild = 120200} -- Large Triangular Stone Tile
+DVD.ActiveItems[289528] = { decorID = 32711, model3D = 4689412, source = "catalog", minBuild = 120200} -- Wide Deepskar Leather Awning
+DVD.ActiveItems[289530] = { decorID = 32710, model3D = 4689404, source = "catalog", minBuild = 120200} -- Deepskar Campfire Grill
+DVD.ActiveItems[289532] = { decorID = 32679, model3D = 4689413, source = "catalog", minBuild = 120200} -- Clay Deepskar Kiln
+DVD.ActiveItems[289534] = { decorID = 32680, model3D = 4860712, source = "catalog", minBuild = 120200} -- Earthen Mineral Sconce
+DVD.ActiveItems[292607] = { decorID = 34777, model3D = 8209629, source = "drop", minBuild = 120200} -- Void-Suffused Titan Orb
+DVD.ActiveItems[289536] = { decorID = 32682, model3D = 7557635, source = "catalog", minBuild = 120200} -- Deepskar Blueflame Torch
+DVD.ActiveItems[292609] = { decorID = 34721, model3D = 7344951, source = "drop", minBuild = 120200} -- Energized Titan Conduit
+DVD.ActiveItems[289538] = { decorID = 32681, model3D = 7516750, source = "catalog", minBuild = 120200} -- Deepskar Enchanter's Shrine
+DVD.ActiveItems[292611] = { decorID = 25322, model3D = 7241285, source = "drop", minBuild = 120200} -- Inscrutable Titan Console
+DVD.ActiveItems[289540] = { decorID = 24892, model3D = 7299727, source = "catalog", minBuild = 120200} -- Titan Energy Pylon
+DVD.ActiveItems[292613] = { decorID = 34735, model3D = 8297174, source = "drop", minBuild = 120200} -- Gate of the Titans
+DVD.ActiveItems[289542] = { decorID = 32709, model3D = 1277051, source = "catalog", minBuild = 120200} -- Drogbar Shellmonger's Stall
+DVD.ActiveItems[292615] = { decorID = 34734, model3D = 7967019, source = "drop", minBuild = 120200} -- Coalesced Void Cluster
+DVD.ActiveItems[289544] = { decorID = 32674, model3D = 1982790, source = "catalog", minBuild = 120200} -- Mortar of Pulverized Azerite
+DVD.ActiveItems[264661] = { decorID = 15896, model3D = 6701019, source = "quest", minBuild = 120200} -- Crowned Ren'dorei Tent
+DVD.ActiveItems[289772] = { decorID = 32795, model3D = 1267051, source = "quest", minBuild = 120200} -- Silver Hand Candelabra
+DVD.ActiveItems[285986] = { decorID = 30758, model3D = 7966210, source = "vendor", minBuild = 120200} -- Tall Azerite Waterfall
+DVD.ActiveItems[285984] = { decorID = 30757, model3D = 7930123, source = "vendor", minBuild = 120200} -- Wide Azerite Waterfall
+DVD.ActiveItems[289630] = { decorID = 25277, model3D = 7932539, source = "catalog", minBuild = 120200} -- Grand Architect's Prize
+DVD.ActiveItems[290669] = { decorID = 32178, model3D = 5143660, source = "catalog", minBuild = 120200} -- Lovely Picnic Basket
+DVD.ActiveItems[290671] = { decorID = 32179, model3D = 5143662, source = "catalog", minBuild = 120200} -- Lovely Picnic Blanket
+DVD.ActiveItems[290673] = { decorID = 32180, model3D = 5143663, source = "catalog", minBuild = 120200} -- Lovely Floral Arch
+DVD.ActiveItems[286579] = { decorID = 25290, model3D = 6739469, source = "vendor", minBuild = 120200} -- Bound Preystalker's Tome
+DVD.ActiveItems[290675] = { decorID = 32181, model3D = 5143669, source = "catalog", minBuild = 120200} -- Lovely Cologne Bottle
+DVD.ActiveItems[289653] = { decorID = 28112, model3D = 5933740, source = "vendor", minBuild = 120200} -- Gathering Goblins Game Spread
+DVD.ActiveItems[290677] = { decorID = 32182, model3D = 5143672, source = "catalog", minBuild = 120200} -- Lovely Perfume Bottle
+DVD.ActiveItems[290679] = { decorID = 32183, model3D = 5143673, source = "catalog", minBuild = 120200} -- Lovely Vase of Roses
+DVD.ActiveItems[290681] = { decorID = 32184, model3D = 5143676, source = "catalog", minBuild = 120200} -- Lovely Floral Wall Banner
+DVD.ActiveItems[290683] = { decorID = 32185, model3D = 5143677, source = "catalog", minBuild = 120200} -- Lovely Floral Streamer
+DVD.ActiveItems[290685] = { decorID = 32186, model3D = 5143678, source = "catalog", minBuild = 120200} -- Lovely Set of Floral Streamers
+DVD.ActiveItems[290687] = { decorID = 32187, model3D = 5143679, source = "catalog", minBuild = 120200} -- Lovely Standing Floral Wreath
+DVD.ActiveItems[290689] = { decorID = 32188, model3D = 5143681, source = "catalog", minBuild = 120200} -- Lovely Candle-Lit Bouquet
+DVD.ActiveItems[290691] = { decorID = 32189, model3D = 5143682, source = "catalog", minBuild = 120200} -- Lovely Floral Heart Wreath
+DVD.ActiveItems[290693] = { decorID = 32190, model3D = 5143684, source = "catalog", minBuild = 120200} -- Lovely Floral Picnic Umbrella
+DVD.ActiveItems[290695] = { decorID = 32191, model3D = 5404364, source = "catalog", minBuild = 120200} -- Lovely Sealed Crate
+DVD.ActiveItems[290697] = { decorID = 32192, model3D = 5489503, source = "catalog", minBuild = 120200} -- Lovely Candle
+DVD.ActiveItems[290699] = { decorID = 32196, model3D = 8524547, source = "catalog", minBuild = 120200} -- Lovely Opened Crate
+DVD.ActiveItems[290701] = { decorID = 32197, model3D = 8524550, source = "catalog", minBuild = 120200} -- Lovely Crate Lid
+DVD.ActiveItems[289901] = { decorID = 32649, model3D = 1102495, source = "vendor", minBuild = 120200} -- Leyblossom
+DVD.ActiveItems[290496] = { decorID = 31093, model3D = 8282786, source = "vendor", minBuild = 120200} -- Large Stone Floor Tile
+DVD.ActiveItems[292604] = { decorID = 34723, model3D = 7345449, source = "drop", minBuild = 120200} -- Flowing Azerite Crystal Formation
+DVD.ActiveItems[292617] = { decorID = 34812, model3D = 8540005, source = "drop", minBuild = 120200} -- Pristine Titan Projector
 
 end)(...);

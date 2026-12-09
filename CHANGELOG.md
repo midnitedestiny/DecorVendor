@@ -1,5 +1,23 @@
 # Decor Vendor Changelog
 
+### Version 2.34
+
+* **Fixed: Timewalking vendors:** Ticking an expansion in the filter now shows only that era's Timewalking vendors — before, the whole Timewalking Vendors group only ever matched Burning Crusade, so ticking Wrath showed nobody and ticking Burning Crusade showed all eight.
+* **Fixed: Gallery counts:** The "Housing Catalog" filter no longer appears on live when everything in it is from a future patch, and the "Showing X of Y" total at the bottom of the Gallery now matches the items actually shown.
+* **Added: Cuddly Sapphire Grrgle:** The Battle.net 30th Anniversary Timewalking reward is now listed — visit the Timewalking page on Battle.net, view your account stats, and share your recap to earn it (available through January 5, 2027). Extra copies can be bought from Dennia Silvertongue in Silvermoon City, Tuuran in Stormwind, and Gabbi in Orgrimmar.
+* **Added: Events page:** The Settings > Decor Vendor > Events page now lists the Battle.net 30th Anniversary event alongside the December Twitch Drop.
+* **Changed: Filter label:** The Promos section checkbox now reads "Grrgles" instead of "Twitch Grrgles", since not every Grrgle comes from Twitch anymore.
+* **In progress: Patch 12.2 decor:** New housing decor for Patch 12.2 is being added in the background — it stays hidden until Patch 12.2 goes live.
+* **Added: Calendar tip on the home panel:** The home panel now reminds you to open the in-game calendar once after logging in, so event vendors show their Active/Inactive status correctly.
+
+
+### Version 2.33
+
+* **Fixed: Winter Veil:** The Ornament of Midnight is hidden until the Feast of Winter Veil begins on Dec 15 — it wasn't showing up on Holly Twinklebright yet even though it's a gold item, so it stays hidden instead of showing something you can't buy yet.
+* **Fixed: Winter Veil:** The 16 event-vendor items from Burlee Jinglepocket and Roz Copperpinch, plus Greatfeather Pepe, are hidden until the Feast of Winter Veil begins on Dec 15 — they can't be bought or earned until the event starts.
+* **Added: Website Button:** The Support page (Donations tab in Settings) now has a Website button linking to midnitedestiny.com.
+
+
 ### Version 2.32
 
 * **Fixed:** Removed all  minBuild = 120107 from the files post Launch
